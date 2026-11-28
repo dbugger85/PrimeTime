@@ -5043,5 +5043,43 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {}
+ "golfHeat": {},
+ "tablesPending": {
+  "fb-401874977": {
+   "comp": "ita.1",
+   "teams": [
+    "Internazionale",
+    "Genoa"
+   ],
+   "played": [
+    12,
+    12
+   ],
+   "at": "2026-11-28T21:40:51.005Z"
+  },
+  "fb-401876390": {
+   "comp": "fra.1",
+   "teams": [
+    "Le Mans",
+    "Lille"
+   ],
+   "played": [
+    11,
+    11
+   ],
+   "at": "2026-11-28T21:40:51.005Z"
+  },
+  "fb-401876388": {
+   "comp": "fra.1",
+   "teams": [
+    "Nice",
+    "Troyes"
+   ],
+   "played": [
+    11,
+    11
+   ],
+   "at": "2026-11-28T21:40:51.005Z"
+  }
+ }
 }
