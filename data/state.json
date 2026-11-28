@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-11-28T17:15:37.893Z",
+ "lastFull": "2026-11-28T20:10:45.597Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -1141,21 +1141,9 @@
    "code": "title",
    "start": "2026-11-29T17:00Z"
   },
-  "fb-401874994": {
-   "code": "title",
-   "start": "2026-11-29T19:45Z"
-  },
-  "fb-401875019": {
-   "code": "title",
-   "start": "2026-11-30T19:45Z"
-  },
   "fb-401874984": {
    "code": "title",
    "start": "2026-12-04T19:45Z"
-  },
-  "fb-401874975": {
-   "code": "title",
-   "start": "2026-12-05T14:00Z"
   },
   "fb-401875023": {
    "code": "title",
@@ -1170,7 +1158,7 @@
    "start": "2026-12-06T17:00Z"
   },
   "fb-401874995": {
-   "code": "title",
+   "code": "relegation",
    "start": "2026-12-06T19:45Z"
   },
   "fb-401875011": {
@@ -1192,10 +1180,6 @@
   "fb-401874982": {
    "code": "relegation",
    "start": "2026-12-12T17:00Z"
-  },
-  "fb-401874821": {
-   "code": "title",
-   "start": "2026-12-12T19:45Z"
   },
   "fb-401876394": {
    "code": "relegation",
@@ -1308,6 +1292,10 @@
   "fb-401882771": {
    "code": "relegation",
    "start": "2026-12-12T13:00Z"
+  },
+  "fb-401876371": {
+   "code": "europe",
+   "start": "2026-12-12T19:45Z"
   }
  },
  "calTeams": {
@@ -3487,6 +3475,42 @@
    "tv2play": {
     "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/arsenal-real-madrid-hjr221yx"
    }
+  },
+  "fb-401915368": {
+   "start": "2026-12-09T20:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/dortmund-inter-bmnwtkjq"
+   }
+  },
+  "fb-401915281": {
+   "start": "2026-12-09T20:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/lask-fenerbahce-0jeky8et"
+   }
+  },
+  "fb-401915370": {
+   "start": "2026-12-09T20:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/lens-bodoe-glimt-c8spr4gc"
+   }
+  },
+  "fb-401915369": {
+   "start": "2026-12-09T20:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/liverpool-porto-44a4ny74"
+   }
+  },
+  "fb-401915366": {
+   "start": "2026-12-09T20:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/psv-atletico-qrfe74xz"
+   }
+  },
+  "fb-401915365": {
+   "start": "2026-12-09T20:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/stuttgart-lille-11w0xjad"
+   }
   }
  },
  "ratings": {
@@ -3770,13 +3794,13 @@
     "Chelsea": 1.3333333333333333,
     "Everton": 1.4545454545454546,
     "Tottenham Hotspur": 1.3636363636363635,
+    "Aston Villa": 1.25,
     "Hull City": 1.2727272727272727,
-    "Aston Villa": 1.2727272727272727,
     "Newcastle United": 1.1818181818181819,
     "Nottingham Forest": 1,
+    "Ipswich Town": 1,
     "Coventry City": 1,
     "Fulham": 1,
-    "Ipswich Town": 1,
     "Sunderland": 0.8181818181818182,
     "Manchester United": 0.6666666666666666,
     "Crystal Palace": 0.6363636363636364
@@ -3822,9 +3846,9 @@
    "nor.1": {
     "Bodo/Glimt": 2.4285714285714284,
     "Viking FK": 2.2962962962962963,
+    "Rosenborg": 1.7857142857142858,
     "Lillestrom": 1.7777777777777777,
-    "Rosenborg": 1.7407407407407407,
-    "Molde": 1.6296296296296295,
+    "Molde": 1.5714285714285714,
     "Tromso": 1.5925925925925926,
     "SK Brann": 1.3333333333333333,
     "Vålerenga": 1.1851851851851851,
@@ -3839,8 +3863,8 @@
    },
    "esp.1": {
     "Barcelona": 2.769230769230769,
+    "Atlético Madrid": 2.4285714285714284,
     "Real Madrid": 2.5384615384615383,
-    "Atlético Madrid": 2.3846153846153846,
     "Real Betis": 1.9285714285714286,
     "Real Sociedad": 1.6923076923076923,
     "Racing Santander": 1.4285714285714286,
@@ -3856,7 +3880,7 @@
     "Levante": 0.8571428571428571,
     "Valencia": 0.9230769230769231,
     "Getafe": 0.9230769230769231,
-    "Elche": 0.8461538461538461,
+    "Elche": 0.7857142857142857,
     "Málaga": 0.35714285714285715
    },
    "ger.1": {
@@ -3866,10 +3890,10 @@
     "RB Leipzig": 2.1,
     "Bayer Leverkusen": 1.9,
     "Werder Bremen": 1.7272727272727273,
-    "Eintracht Frankfurt": 1.5,
+    "Eintracht Frankfurt": 1.4545454545454546,
+    "VfB Stuttgart": 1.2727272727272727,
     "FC Cologne": 1.1818181818181819,
     "SC Paderborn 07": 1.1818181818181819,
-    "VfB Stuttgart": 1.3,
     "Mainz": 1.1818181818181819,
     "SV Elversberg": 1.1818181818181819,
     "Hamburg SV": 1.1818181818181819,
@@ -3880,7 +3904,7 @@
     "Borussia Mönchengladbach": 0.45454545454545453
    },
    "ita.1": {
-    "Lazio": 2.6666666666666665,
+    "Lazio": 2.6923076923076925,
     "AS Roma": 2.5,
     "Internazionale": 2.4166666666666665,
     "AC Milan": 2.25,
@@ -3892,7 +3916,7 @@
     "Genoa": 1.3333333333333333,
     "Cagliari": 1.3333333333333333,
     "Atalanta": 1.25,
-    "Torino": 1.1666666666666667,
+    "Torino": 1.0769230769230769,
     "Monza": 0.8333333333333334,
     "Lecce": 0.8333333333333334,
     "Fiorentina": 0.75,
@@ -3908,17 +3932,17 @@
     "Lille": 1.9090909090909092,
     "Lyon": 1.8181818181818181,
     "Marseille": 1.6363636363636365,
+    "Lens": 1.4166666666666667,
     "Nice": 1.5454545454545454,
     "AS Monaco": 1.5454545454545454,
     "Stade Rennais": 1.5454545454545454,
     "Lorient": 1.4545454545454546,
-    "Lens": 1.2727272727272727,
     "Toulouse": 1.2727272727272727,
     "Le Mans": 1,
     "Troyes": 1,
     "AJ Auxerre": 1,
     "Strasbourg": 0.9090909090909091,
-    "Angers": 0.7272727272727273,
+    "Angers": 0.6666666666666666,
     "Le Havre AC": 0.18181818181818182
    },
    "eng.2": {
