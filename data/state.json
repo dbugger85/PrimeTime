@@ -5021,17 +5021,17 @@
  },
  "golfHeat": {},
  "tablesPending": {
-  "fb-401874826": {
-   "comp": "ita.1",
+  "fb-401843497": {
+   "comp": "nor.1",
    "teams": [
-    "Torino",
-    "Lazio"
+    "Rosenborg",
+    "Molde"
    ],
    "played": [
-    12,
-    12
+    27,
+    27
    ],
-   "at": "2026-11-28T18:55:32.309Z"
+   "at": "2026-11-28T19:01:04.046Z"
   }
  }
 }
