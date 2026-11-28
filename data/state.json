@@ -4973,17 +4973,29 @@
  },
  "golfHeat": {},
  "tablesPending": {
-  "fb-401880132": {
+  "fb-401843492": {
+   "comp": "nor.1",
+   "teams": [
+    "Bodo/Glimt",
+    "KFUM Oslo"
+   ],
+   "played": [
+    27,
+    27
+   ],
+   "at": "2026-11-28T16:55:34.277Z"
+  },
+  "fb-401880130": {
    "comp": "eng.2",
    "teams": [
-    "Millwall",
-    "Burnley"
+    "Queens Park Rangers",
+    "Sheffield United"
    ],
    "played": [
     17,
     17
    ],
-   "at": "2026-11-28T16:50:39.714Z"
+   "at": "2026-11-28T16:55:34.277Z"
   }
  }
 }
