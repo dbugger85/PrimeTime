@@ -5019,5 +5019,19 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {}
+ "golfHeat": {},
+ "tablesPending": {
+  "fb-401874826": {
+   "comp": "ita.1",
+   "teams": [
+    "Torino",
+    "Lazio"
+   ],
+   "played": [
+    12,
+    12
+   ],
+   "at": "2026-11-28T18:55:32.309Z"
+  }
+ }
 }
