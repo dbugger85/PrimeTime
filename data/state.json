@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-11-28T11:30:59.160Z",
+ "lastFull": "2026-11-28T14:25:33.072Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -3419,6 +3419,36 @@
    "tv2play": {
     "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/kristiansund-lillestroem-4jz1nmtv"
    }
+  },
+  "fb-401843499": {
+   "start": "2026-12-06T16:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/tromsoe-start-ckvqg5aj"
+   }
+  },
+  "fb-401843505": {
+   "start": "2026-12-06T18:15Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/hamkam-sandefjord-j80ywzvw"
+   }
+  },
+  "fb-401915290": {
+   "start": "2026-12-08T17:45Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/viking-feyenoord-cjvt4abm"
+   }
+  },
+  "fb-401915372": {
+   "start": "2026-12-08T17:45Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/villarreal-sabah-zmac4hcf"
+   }
+  },
+  "fb-401915289": {
+   "start": "2026-12-08T20:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/aek-galatasaray-dnh5vgcf"
+   }
   }
  },
  "ratings": {
@@ -3855,8 +3885,8 @@
    },
    "eng.2": {
     "Middlesbrough": 1.9444444444444444,
+    "Wolverhampton Wanderers": 1.9444444444444444,
     "Stoke City": 2.0588235294117645,
-    "Wolverhampton Wanderers": 2,
     "Birmingham City": 1.8823529411764706,
     "West Bromwich Albion": 1.8823529411764706,
     "Southampton": 1.7222222222222223,
@@ -3873,8 +3903,8 @@
     "Cardiff City": 1.0588235294117647,
     "Millwall": 1.0588235294117647,
     "Bolton Wanderers": 1.0588235294117647,
+    "Lincoln City": 0.8888888888888888,
     "Watford": 0.8823529411764706,
-    "Lincoln City": 0.8823529411764706,
     "Preston North End": 0.7058823529411765,
     "Burnley": 0.6470588235294118,
     "Derby County": 0.5882352941176471
@@ -4941,5 +4971,19 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {}
+ "golfHeat": {},
+ "tablesPending": {
+  "fb-401880135": {
+   "comp": "eng.2",
+   "teams": [
+    "Blackburn Rovers",
+    "Charlton Athletic"
+   ],
+   "played": [
+    17,
+    17
+   ],
+   "at": "2026-11-28T14:25:33.072Z"
+  }
+ }
 }
