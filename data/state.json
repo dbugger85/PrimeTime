@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-11-28T14:25:33.072Z",
+ "lastFull": "2026-11-28T17:15:37.893Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -1057,10 +1057,6 @@
    "code": "title",
    "start": "2026-12-09T20:00Z"
   },
-  "fb-401882849": {
-   "code": "relegation",
-   "start": "2026-12-09T19:00Z"
-  },
   "fb-401915511": {
    "code": "playoff",
    "start": "2026-12-10T17:45Z"
@@ -1116,10 +1112,6 @@
   "fb-401882788": {
    "code": "europe",
    "start": "2026-11-29T20:00Z"
-  },
-  "fb-401882767": {
-   "code": "relegation",
-   "start": "2026-12-12T15:15Z"
   },
   "fb-401882770": {
    "code": "title",
@@ -1286,7 +1278,7 @@
    "start": "2026-12-12T12:30Z"
   },
   "fb-401880093": {
-   "code": "relegation",
+   "code": "title",
    "start": "2026-12-12T12:30Z"
   },
   "fb-401880091": {
@@ -1312,6 +1304,10 @@
   "fb-401880089": {
    "code": "title",
    "start": "2026-12-12T15:00Z"
+  },
+  "fb-401882771": {
+   "code": "relegation",
+   "start": "2026-12-12T13:00Z"
   }
  },
  "calTeams": {
@@ -3449,6 +3445,48 @@
    "tv2play": {
     "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/aek-galatasaray-dnh5vgcf"
    }
+  },
+  "fb-401915285": {
+   "start": "2026-12-08T20:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/barcelona-manchester-city-t8dhx0je"
+   }
+  },
+  "fb-401915371": {
+   "start": "2026-12-08T20:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/manchester-united-leipzig-1kr1e04n"
+   }
+  },
+  "fb-401915287": {
+   "start": "2026-12-08T20:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/napoli-club-brugge-tmqnahrh"
+   }
+  },
+  "fb-401915288": {
+   "start": "2026-12-08T20:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/roma-sporting-cp-5689ca6f"
+   }
+  },
+  "fb-401915283": {
+   "start": "2026-12-09T17:45Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/real-betis-como-jcyc4r4e"
+   }
+  },
+  "fb-401915282": {
+   "start": "2026-12-09T17:45Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/slovan-bratislava-shakhtar-vqwhmzke"
+   }
+  },
+  "fb-401915367": {
+   "start": "2026-12-09T20:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/arsenal-real-madrid-hjr221yx"
+   }
   }
  },
  "ratings": {
@@ -3726,9 +3764,9 @@
     "Brighton & Hove Albion": 2,
     "Manchester City": 2,
     "Liverpool": 1.9090909090909092,
+    "Brentford": 1.6666666666666667,
+    "Leeds United": 1.6666666666666667,
     "AFC Bournemouth": 1.6363636363636365,
-    "Brentford": 1.5454545454545454,
-    "Leeds United": 1.5454545454545454,
     "Chelsea": 1.3333333333333333,
     "Everton": 1.4545454545454546,
     "Tottenham Hotspur": 1.3636363636363635,
@@ -3736,11 +3774,11 @@
     "Aston Villa": 1.2727272727272727,
     "Newcastle United": 1.1818181818181819,
     "Nottingham Forest": 1,
-    "Coventry City": 1.0909090909090908,
+    "Coventry City": 1,
     "Fulham": 1,
     "Ipswich Town": 1,
     "Sunderland": 0.8181818181818182,
-    "Manchester United": 0.7272727272727273,
+    "Manchester United": 0.6666666666666666,
     "Crystal Palace": 0.6363636363636364
    },
    "uefa.champions": {
@@ -3782,7 +3820,7 @@
     "Slovan Bratislava": 0
    },
    "nor.1": {
-    "Bodo/Glimt": 2.4074074074074074,
+    "Bodo/Glimt": 2.4285714285714284,
     "Viking FK": 2.2962962962962963,
     "Lillestrom": 1.7777777777777777,
     "Rosenborg": 1.7407407407407407,
@@ -3791,9 +3829,9 @@
     "SK Brann": 1.3333333333333333,
     "Vålerenga": 1.1851851851851851,
     "Sarpsborg FK": 1.1481481481481481,
-    "KFUM Oslo": 1.1481481481481481,
     "Hamarkameratene": 1.1481481481481481,
     "Fredrikstad": 1.1481481481481481,
+    "KFUM Oslo": 1.1071428571428572,
     "Sandefjord": 1.0740740740740742,
     "Kristiansund BK": 1,
     "Aalesund": 0.9259259259259259,
@@ -3803,42 +3841,42 @@
     "Barcelona": 2.769230769230769,
     "Real Madrid": 2.5384615384615383,
     "Atlético Madrid": 2.3846153846153846,
-    "Real Betis": 2.076923076923077,
+    "Real Betis": 1.9285714285714286,
     "Real Sociedad": 1.6923076923076923,
     "Racing Santander": 1.4285714285714286,
+    "Athletic Club": 1.4615384615384615,
     "Sevilla": 1.4615384615384615,
-    "Athletic Club": 1.3333333333333333,
     "Alavés": 1.2307692307692308,
     "Villarreal": 1.1538461538461537,
     "Espanyol": 1.1538461538461537,
     "Deportivo": 1.1538461538461537,
+    "Rayo Vallecano": 1.1538461538461537,
     "Osasuna": 1.1538461538461537,
     "Celta Vigo": 1,
     "Levante": 0.8571428571428571,
-    "Rayo Vallecano": 1,
     "Valencia": 0.9230769230769231,
     "Getafe": 0.9230769230769231,
     "Elche": 0.8461538461538461,
-    "Málaga": 0.38461538461538464
+    "Málaga": 0.35714285714285715
    },
    "ger.1": {
     "Borussia Dortmund": 2.4,
-    "Bayern Munich": 2.2,
+    "Bayern Munich": 2.090909090909091,
     "SC Freiburg": 2.2,
     "RB Leipzig": 2.1,
     "Bayer Leverkusen": 1.9,
     "Werder Bremen": 1.7272727272727273,
     "Eintracht Frankfurt": 1.5,
+    "FC Cologne": 1.1818181818181819,
+    "SC Paderborn 07": 1.1818181818181819,
     "VfB Stuttgart": 1.3,
-    "SV Elversberg": 1.3,
+    "Mainz": 1.1818181818181819,
+    "SV Elversberg": 1.1818181818181819,
+    "Hamburg SV": 1.1818181818181819,
     "FC Augsburg": 1.2,
     "TSG Hoffenheim": 1.2,
-    "Hamburg SV": 1.2,
-    "Mainz": 1,
-    "FC Cologne": 1,
-    "SC Paderborn 07": 1,
-    "Schalke 04": 0.7,
-    "1. FC Union Berlin": 0.7,
+    "Schalke 04": 0.6363636363636364,
+    "1. FC Union Berlin": 0.6363636363636364,
     "Borussia Mönchengladbach": 0.45454545454545453
    },
    "ita.1": {
@@ -3847,8 +3885,8 @@
     "Internazionale": 2.4166666666666665,
     "AC Milan": 2.25,
     "Como": 2.1666666666666665,
+    "Frosinone": 1.7692307692307692,
     "Juventus": 1.75,
-    "Frosinone": 1.6666666666666667,
     "Bologna": 1.4615384615384615,
     "Napoli": 1.5,
     "Genoa": 1.3333333333333333,
@@ -3858,8 +3896,8 @@
     "Monza": 0.8333333333333334,
     "Lecce": 0.8333333333333334,
     "Fiorentina": 0.75,
-    "Parma": 0.6666666666666666,
     "Sassuolo": 0.6666666666666666,
+    "Parma": 0.6153846153846154,
     "Venezia": 0.5384615384615384,
     "Udinese": 0.5
    },
@@ -3886,28 +3924,28 @@
    "eng.2": {
     "Middlesbrough": 1.9444444444444444,
     "Wolverhampton Wanderers": 1.9444444444444444,
-    "Stoke City": 2.0588235294117645,
-    "Birmingham City": 1.8823529411764706,
-    "West Bromwich Albion": 1.8823529411764706,
+    "West Bromwich Albion": 1.9444444444444444,
+    "Stoke City": 1.9444444444444444,
+    "Birmingham City": 1.7777777777777777,
     "Southampton": 1.7222222222222223,
-    "Queens Park Rangers": 1.6470588235294117,
+    "Queens Park Rangers": 1.6111111111111112,
+    "Blackburn Rovers": 1.5555555555555556,
+    "West Ham United": 1.5,
+    "Sheffield United": 1.5,
     "Swansea City": 1.588235294117647,
-    "Sheffield United": 1.5294117647058822,
-    "Portsmouth": 1.5294117647058822,
-    "Norwich City": 1.4705882352941178,
-    "Blackburn Rovers": 1.4705882352941178,
-    "West Ham United": 1.411764705882353,
-    "Wrexham": 1.2941176470588236,
-    "Charlton Athletic": 1.1764705882352942,
-    "Bristol City": 1.1176470588235294,
+    "Norwich City": 1.4444444444444444,
+    "Portsmouth": 1.4444444444444444,
+    "Wrexham": 1.3888888888888888,
+    "Bolton Wanderers": 1.1666666666666667,
+    "Charlton Athletic": 1.1111111111111112,
+    "Bristol City": 1.0555555555555556,
     "Cardiff City": 1.0588235294117647,
-    "Millwall": 1.0588235294117647,
-    "Bolton Wanderers": 1.0588235294117647,
+    "Millwall": 1,
+    "Watford": 0.8888888888888888,
     "Lincoln City": 0.8888888888888888,
-    "Watford": 0.8823529411764706,
-    "Preston North End": 0.7058823529411765,
-    "Burnley": 0.6470588235294118,
-    "Derby County": 0.5882352941176471
+    "Burnley": 0.7777777777777778,
+    "Preston North End": 0.7222222222222222,
+    "Derby County": 0.6111111111111112
    },
    "uefa.europa": {
     "AFC Bournemouth": 3,
@@ -4794,6 +4832,16 @@
    "start": "2026-11-28T12:10:00.000Z",
    "disc": "SR",
    "name": "Single mixed relay"
+  },
+  "BT2627SWRLCP01SWSP": {
+   "start": "2026-11-29T15:15:00.000Z",
+   "disc": "SP",
+   "name": "Women's 7.5 km sprint"
+  },
+  "BT2627SWRLCP01SMSP": {
+   "start": "2026-11-29T12:00:00.000Z",
+   "disc": "SP",
+   "name": "Men's 10 km sprint"
   }
  },
  "golfSkip": [
