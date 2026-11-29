@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-11-29T13:25:28.817Z",
+ "lastFull": "2026-11-29T16:15:38.703Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -1334,12 +1334,24 @@
    "start": "2026-12-13T17:00Z"
   },
   "fb-401876368": {
-   "code": "europe",
+   "code": "top4",
    "start": "2026-12-13T19:45Z"
   },
   "fb-401880096": {
    "code": "relegation",
    "start": "2026-12-13T14:00Z"
+  },
+  "fb-401880123": {
+   "code": "title",
+   "start": "2026-12-05T12:30Z"
+  },
+  "fb-401880108": {
+   "code": "title",
+   "start": "2026-12-08T19:45Z"
+  },
+  "fb-401880097": {
+   "code": "title",
+   "start": "2026-12-12T15:00Z"
   }
  },
  "calTeams": {
@@ -3567,6 +3579,42 @@
    "tv2play": {
     "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/brann-aalesund-9g1r3f74"
    }
+  },
+  "fb-401843509": {
+   "start": "2026-12-13T16:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/fredrikstad-molde-syzedezv"
+   }
+  },
+  "fb-401843514": {
+   "start": "2026-12-13T16:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/lillestroem-tromsoe-0b910zwr"
+   }
+  },
+  "fb-401843511": {
+   "start": "2026-12-13T16:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/rosenborg-kfum-oslo-gczc52kk"
+   }
+  },
+  "fb-401843512": {
+   "start": "2026-12-13T16:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/sandefjord-vaalerenga-q0q1am97"
+   }
+  },
+  "fb-401843513": {
+   "start": "2026-12-13T16:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/start-kristiansund-qaf3qfat"
+   }
+  },
+  "fb-401843510": {
+   "start": "2026-12-13T16:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/viking-hamkam-4gsaw1sg"
+   }
   }
  },
  "ratings": {
@@ -3841,25 +3889,25 @@
   "ppg": {
    "eng.1": {
     "Arsenal": 2.5454545454545454,
-    "Brighton & Hove Albion": 2,
+    "Brighton & Hove Albion": 1.8333333333333333,
     "Manchester City": 2,
-    "Liverpool": 1.9090909090909092,
+    "Liverpool": 1.8333333333333333,
+    "AFC Bournemouth": 1.75,
     "Brentford": 1.6666666666666667,
     "Leeds United": 1.6666666666666667,
-    "AFC Bournemouth": 1.6363636363636365,
+    "Tottenham Hotspur": 1.5,
+    "Hull City": 1.4166666666666667,
+    "Everton": 1.4166666666666667,
     "Chelsea": 1.3333333333333333,
-    "Everton": 1.4545454545454546,
-    "Tottenham Hotspur": 1.3636363636363635,
+    "Newcastle United": 1.3333333333333333,
     "Aston Villa": 1.25,
-    "Hull City": 1.2727272727272727,
-    "Newcastle United": 1.1818181818181819,
     "Nottingham Forest": 1,
     "Ipswich Town": 1,
     "Coventry City": 1,
-    "Fulham": 1,
-    "Sunderland": 0.8181818181818182,
+    "Fulham": 0.9166666666666666,
+    "Sunderland": 0.75,
     "Manchester United": 0.6666666666666666,
-    "Crystal Palace": 0.6363636363636364
+    "Crystal Palace": 0.5833333333333334
    },
    "uefa.champions": {
     "Real Madrid": 3,
@@ -3907,14 +3955,14 @@
     "Molde": 1.5714285714285714,
     "Tromso": 1.5925925925925926,
     "SK Brann": 1.3333333333333333,
+    "Fredrikstad": 1.2142857142857142,
     "Vålerenga": 1.1851851851851851,
     "Sarpsborg FK": 1.1481481481481481,
     "Hamarkameratene": 1.1481481481481481,
-    "Fredrikstad": 1.1481481481481481,
     "KFUM Oslo": 1.1071428571428572,
     "Sandefjord": 1.0740740740740742,
     "Kristiansund BK": 1,
-    "Aalesund": 0.9259259259259259,
+    "Aalesund": 0.8928571428571429,
     "IK Start": 0.8148148148148148
    },
    "esp.1": {
@@ -3927,14 +3975,14 @@
     "Athletic Club": 1.4615384615384615,
     "Alavés": 1.3571428571428572,
     "Sevilla": 1.4615384615384615,
+    "Osasuna": 1.1428571428571428,
     "Villarreal": 1.1538461538461537,
     "Espanyol": 1.1538461538461537,
     "Deportivo": 1.1538461538461537,
     "Rayo Vallecano": 1.1538461538461537,
-    "Osasuna": 1.1538461538461537,
     "Celta Vigo": 1,
+    "Valencia": 0.9285714285714286,
     "Levante": 0.8571428571428571,
-    "Valencia": 0.9230769230769231,
     "Getafe": 0.9230769230769231,
     "Elche": 0.7857142857142857,
     "Málaga": 0.35714285714285715
@@ -3967,28 +4015,28 @@
     "Como": 2.1666666666666665,
     "Frosinone": 1.7692307692307692,
     "Juventus": 1.75,
+    "Napoli": 1.4615384615384615,
     "Bologna": 1.4615384615384615,
-    "Napoli": 1.5,
     "Cagliari": 1.3333333333333333,
     "Genoa": 1.2307692307692308,
     "Atalanta": 1.25,
     "Torino": 1.0769230769230769,
     "Monza": 0.8333333333333334,
     "Lecce": 0.8333333333333334,
-    "Fiorentina": 0.75,
-    "Sassuolo": 0.6666666666666666,
+    "Fiorentina": 0.6923076923076923,
+    "Udinese": 0.6923076923076923,
+    "Sassuolo": 0.6923076923076923,
     "Parma": 0.6153846153846154,
-    "Venezia": 0.5384615384615384,
-    "Udinese": 0.5
+    "Venezia": 0.5384615384615384
    },
    "fra.1": {
     "Paris Saint-Germain": 2.4166666666666665,
     "Paris FC": 1.9166666666666667,
+    "Marseille": 1.75,
     "Brest": 1.75,
     "Lille": 1.75,
     "Lyon": 1.8181818181818181,
     "Nice": 1.6666666666666667,
-    "Marseille": 1.6363636363636365,
     "Lens": 1.4166666666666667,
     "AS Monaco": 1.5454545454545454,
     "Stade Rennais": 1.5454545454545454,
@@ -3996,8 +4044,8 @@
     "Toulouse": 1.2727272727272727,
     "Le Mans": 1.1666666666666667,
     "Strasbourg": 1.0833333333333333,
-    "AJ Auxerre": 1,
     "Troyes": 0.9166666666666666,
+    "AJ Auxerre": 0.9166666666666666,
     "Angers": 0.6666666666666666,
     "Le Havre AC": 0.16666666666666666
    },
@@ -4008,19 +4056,19 @@
     "Stoke City": 1.9444444444444444,
     "Birmingham City": 1.7777777777777777,
     "Southampton": 1.7222222222222223,
+    "Swansea City": 1.6666666666666667,
     "Queens Park Rangers": 1.6111111111111112,
     "Blackburn Rovers": 1.5555555555555556,
     "West Ham United": 1.5,
     "Sheffield United": 1.5,
-    "Swansea City": 1.588235294117647,
     "Norwich City": 1.4444444444444444,
     "Portsmouth": 1.4444444444444444,
     "Wrexham": 1.3888888888888888,
     "Bolton Wanderers": 1.1666666666666667,
     "Charlton Athletic": 1.1111111111111112,
     "Bristol City": 1.0555555555555556,
-    "Cardiff City": 1.0588235294117647,
     "Millwall": 1,
+    "Cardiff City": 1,
     "Watford": 0.8888888888888888,
     "Lincoln City": 0.8888888888888888,
     "Burnley": 0.7777777777777778,
