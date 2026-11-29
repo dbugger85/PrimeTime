@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-11-29T10:30:53.099Z",
+ "lastFull": "2026-11-29T13:25:28.817Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -3554,6 +3554,18 @@
    "start": "2026-12-09T20:00Z",
    "tv2play": {
     "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/stuttgart-lille-11w0xjad"
+   }
+  },
+  "fb-401843507": {
+   "start": "2026-12-13T16:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/bodoe-glimt-sarpsborg-08-7zztr6b6"
+   }
+  },
+  "fb-401843508": {
+   "start": "2026-12-13T16:00Z",
+   "tv2play": {
+    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/brann-aalesund-9g1r3f74"
    }
   }
  },
