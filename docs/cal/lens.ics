@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Oslo
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:fb-401876420@primetime
-DTSTAMP:20261030T200500Z
-DTSTART:20261030T200500Z
-DTEND:20261030T220500Z
-SUMMARY:Lille – Lens
-LOCATION:Viaplay
-DESCRIPTION:Ligue 1\nWatch on Viaplay\nhttps://dbugger85.github.io/PrimeTim
- e/
-URL:https://dbugger85.github.io/PrimeTime/
-END:VEVENT
-BEGIN:VEVENT
 UID:fb-401915305@primetime
 DTSTAMP:20261104T200000Z
 DTSTART:20261104T200000Z
@@ -102,8 +91,8 @@ DTSTART:20261212T194500Z
 DTEND:20261212T214500Z
 SUMMARY:Nice – Lens
 LOCATION:Viaplay
-DESCRIPTION:Ligue 1 · European spots\nWatch on Viaplay\nhttps://dbugger85.
- github.io/PrimeTime/
+DESCRIPTION:Ligue 1\nWatch on Viaplay\nhttps://dbugger85.github.io/PrimeTim
+ e/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
 END:VCALENDAR
