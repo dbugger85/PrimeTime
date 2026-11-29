@@ -5099,31 +5099,5 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {},
- "tablesPending": {
-  "fb-401876393": {
-   "comp": "fra.1",
-   "teams": [
-    "AJ Auxerre",
-    "Marseille"
-   ],
-   "played": [
-    11,
-    11
-   ],
-   "at": "2026-11-29T16:00:58.881Z"
-  },
-  "fb-401879231": {
-   "comp": "eng.1",
-   "teams": [
-    "Brighton & Hove Albion",
-    "Newcastle United"
-   ],
-   "played": [
-    11,
-    11
-   ],
-   "at": "2026-11-29T16:00:58.881Z"
-  }
- }
+ "golfHeat": {}
 }
