@@ -5099,5 +5099,19 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {}
+ "golfHeat": {},
+ "tablesPending": {
+  "fb-401880128": {
+   "comp": "eng.2",
+   "teams": [
+    "Swansea City",
+    "Cardiff City"
+   ],
+   "played": [
+    17,
+    17
+   ],
+   "at": "2026-11-29T13:55:29.881Z"
+  }
+ }
 }
