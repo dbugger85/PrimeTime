@@ -95,4 +95,15 @@ DESCRIPTION:Europa League\nWatch on Viaplay\nhttps://dbugger85.github.io/Pr
  imeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
+BEGIN:VEVENT
+UID:fb-401843514@primetime
+DTSTAMP:20261213T160000Z
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
+SUMMARY:Lillestrom – Tromso
+LOCATION:TV 2 Play
+DESCRIPTION:Eliteserien\nWatch on TV 2 Play\nhttps://dbugger85.github.io/Pr
+ imeTime/
+URL:https://dbugger85.github.io/PrimeTime/
+END:VEVENT
 END:VCALENDAR

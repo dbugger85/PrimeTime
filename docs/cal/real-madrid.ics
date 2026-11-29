@@ -106,4 +106,15 @@ DESCRIPTION:Champions League\nWatch on TV 2 Play\nhttps://dbugger85.github.
  io/PrimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
+BEGIN:VEVENT
+UID:fb-401882769@primetime
+DTSTAMP:20261213T200000Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Real Madrid – Osasuna
+LOCATION:TV 2 Play
+DESCRIPTION:La Liga · Title race\nWatch on TV 2 Play\nhttps://dbugger85.gi
+ thub.io/PrimeTime/
+URL:https://dbugger85.github.io/PrimeTime/
+END:VEVENT
 END:VCALENDAR

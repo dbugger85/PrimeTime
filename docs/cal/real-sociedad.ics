@@ -106,4 +106,15 @@ DESCRIPTION:Europa League\nWatch on Viaplay\nhttps://dbugger85.github.io/Pr
  imeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
+BEGIN:VEVENT
+UID:fb-401882768@primetime
+DTSTAMP:20261213T173000Z
+DTSTART:20261213T173000Z
+DTEND:20261213T193000Z
+SUMMARY:Real Sociedad – Getafe
+LOCATION:TV 2 Play
+DESCRIPTION:La Liga · Relegation battle\nWatch on TV 2 Play\nhttps://dbugg
+ er85.github.io/PrimeTime/
+URL:https://dbugger85.github.io/PrimeTime/
+END:VEVENT
 END:VCALENDAR
