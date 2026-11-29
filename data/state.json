@@ -5099,5 +5099,19 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {}
+ "golfHeat": {},
+ "tablesPending": {
+  "fb-401874992": {
+   "comp": "ita.1",
+   "teams": [
+    "Sassuolo",
+    "Napoli"
+   ],
+   "played": [
+    12,
+    12
+   ],
+   "at": "2026-11-29T15:55:29.635Z"
+  }
+ }
 }
