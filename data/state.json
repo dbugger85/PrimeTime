@@ -5151,5 +5151,19 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {}
+ "golfHeat": {},
+ "tablesPending": {
+  "fb-401884727": {
+   "comp": "ger.1",
+   "teams": [
+    "Borussia Dortmund",
+    "Bayer Leverkusen"
+   ],
+   "played": [
+    10,
+    10
+   ],
+   "at": "2026-11-29T20:25:29.614Z"
+  }
+ }
 }
