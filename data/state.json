@@ -5101,17 +5101,29 @@
  },
  "golfHeat": {},
  "tablesPending": {
-  "fb-401874992": {
-   "comp": "ita.1",
+  "fb-401876393": {
+   "comp": "fra.1",
    "teams": [
-    "Sassuolo",
-    "Napoli"
+    "AJ Auxerre",
+    "Marseille"
    ],
    "played": [
-    12,
-    12
+    11,
+    11
    ],
-   "at": "2026-11-29T15:55:29.635Z"
+   "at": "2026-11-29T16:00:58.881Z"
+  },
+  "fb-401879231": {
+   "comp": "eng.1",
+   "teams": [
+    "Brighton & Hove Albion",
+    "Newcastle United"
+   ],
+   "played": [
+    11,
+    11
+   ],
+   "at": "2026-11-29T16:00:58.881Z"
   }
  }
 }
