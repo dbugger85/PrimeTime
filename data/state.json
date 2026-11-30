@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-11-30T18:10:39.700Z",
+ "lastFull": "2026-11-30T21:01:01.715Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -3630,6 +3630,13 @@
     "url": "https://viaplay.no/sport/fotball/premier-league/tottenham-fulham/s26112458491187277",
     "until": "2026-12-05T23:00:00.000Z"
    }
+  },
+  "fb-401879213": {
+   "start": "2026-12-05T12:30Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/chelsea-liverpool/s26112552445784247",
+    "until": "2026-12-07T15:25:00.000Z"
+   }
   }
  },
  "ratings": {
@@ -3965,15 +3972,15 @@
    "nor.1": {
     "Bodo/Glimt": 2.4285714285714284,
     "Viking FK": 2.3214285714285716,
+    "Lillestrom": 1.8214285714285714,
     "Rosenborg": 1.7857142857142858,
-    "Lillestrom": 1.7777777777777777,
     "Molde": 1.5714285714285714,
     "Tromso": 1.5714285714285714,
     "SK Brann": 1.3928571428571428,
     "Fredrikstad": 1.2142857142857142,
     "Vålerenga": 1.1428571428571428,
     "Sarpsborg FK": 1.1071428571428572,
-    "Hamarkameratene": 1.1481481481481481,
+    "Hamarkameratene": 1.1071428571428572,
     "KFUM Oslo": 1.1071428571428572,
     "Sandefjord": 1.0714285714285714,
     "Kristiansund BK": 0.9642857142857143,
@@ -4032,12 +4039,12 @@
     "Juventus": 1.6153846153846154,
     "Napoli": 1.4615384615384615,
     "Bologna": 1.4615384615384615,
+    "Atalanta": 1.3846153846153846,
     "Cagliari": 1.3333333333333333,
     "Genoa": 1.2307692307692308,
-    "Atalanta": 1.25,
     "Torino": 1.0769230769230769,
-    "Lecce": 0.8333333333333334,
     "Monza": 0.7692307692307693,
+    "Lecce": 0.7692307692307693,
     "Fiorentina": 0.6923076923076923,
     "Udinese": 0.6923076923076923,
     "Sassuolo": 0.6923076923076923,
