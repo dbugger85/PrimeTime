@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-01T11:25:36.655Z",
+ "lastFull": "2026-12-01T14:15:42.256Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -3642,6 +3642,34 @@
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/chelsea-liverpool/s26112552445784247",
     "until": "2026-12-07T15:25:00.000Z"
+   }
+  },
+  "fb-401879216": {
+   "start": "2026-12-05T15:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/bournemouth-hull/s26112559826530583",
+    "until": "2026-12-07T17:30:00.000Z"
+   }
+  },
+  "fb-401879215": {
+   "start": "2026-12-05T15:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/aston-villa-crystal-palace/s26112540359681526",
+    "until": "2026-12-07T17:30:00.000Z"
+   }
+  },
+  "fb-401879211": {
+   "start": "2026-12-05T15:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/leeds-ipswich/s26112560103146177",
+    "until": "2026-12-07T17:30:00.000Z"
+   }
+  },
+  "fb-401879210": {
+   "start": "2026-12-05T15:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/man-united-coventry/s26112665713494566",
+    "until": "2026-12-07T17:55:00.000Z"
    }
   }
  },
