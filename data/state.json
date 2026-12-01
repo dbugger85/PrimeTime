@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-01T17:10:49.213Z",
+ "lastFull": "2026-12-01T20:01:06.663Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -575,10 +575,6 @@
   "CC63002"
  ],
  "stakes": {
-  "fb-401843468": {
-   "code": "title",
-   "start": "2026-10-30T18:00Z"
-  },
   "fb-401843467": {
    "code": "relegation",
    "start": "2026-10-31T17:00Z"
@@ -2439,12 +2435,6 @@
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/man-city-brighton/s26102203786830402",
     "until": "2026-11-02T17:55:00.000Z"
-   }
-  },
-  "fb-401843468": {
-   "start": "2026-10-30T18:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/bodoe-glimt-viking-y9m5q66g"
    }
   },
   "fb-401843473": {
