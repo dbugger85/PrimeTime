@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-01T20:01:06.663Z",
+ "lastFull": "2026-12-01T22:55:30.350Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -1362,6 +1362,90 @@
   "fb-401875028": {
    "code": "title",
    "start": "2026-12-13T19:45Z"
+  },
+  "fb-401879222": {
+   "code": "relegation",
+   "start": "2026-12-02T19:30Z"
+  },
+  "fb-401879219": {
+   "code": "relegation",
+   "start": "2026-12-02T19:30Z"
+  },
+  "fb-401879218": {
+   "code": "title",
+   "start": "2026-12-02T19:30Z"
+  },
+  "fb-401879223": {
+   "code": "top4",
+   "start": "2026-12-02T20:15Z"
+  },
+  "fb-401878750": {
+   "code": "title",
+   "start": "2026-12-02T20:15Z"
+  },
+  "fb-401879217": {
+   "code": "relegation",
+   "start": "2026-12-02T20:15Z"
+  },
+  "fb-401878749": {
+   "code": "relegation",
+   "start": "2026-12-03T20:00Z"
+  },
+  "fb-401879215": {
+   "code": "relegation",
+   "start": "2026-12-05T15:00Z"
+  },
+  "fb-401879211": {
+   "code": "relegation",
+   "start": "2026-12-05T15:00Z"
+  },
+  "fb-401879210": {
+   "code": "relegation",
+   "start": "2026-12-05T15:00Z"
+  },
+  "fb-401879214": {
+   "code": "title",
+   "start": "2026-12-05T20:00Z"
+  },
+  "fb-401879212": {
+   "code": "relegation",
+   "start": "2026-12-06T14:00Z"
+  },
+  "fb-401878748": {
+   "code": "relegation",
+   "start": "2026-12-06T14:00Z"
+  },
+  "fb-401879209": {
+   "code": "title",
+   "start": "2026-12-06T16:30Z"
+  },
+  "fb-401879206": {
+   "code": "relegation",
+   "start": "2026-12-12T15:00Z"
+  },
+  "fb-401878744": {
+   "code": "relegation",
+   "start": "2026-12-12T15:00Z"
+  },
+  "fb-401878743": {
+   "code": "europe",
+   "start": "2026-12-12T15:00Z"
+  },
+  "fb-401878742": {
+   "code": "title",
+   "start": "2026-12-12T17:30Z"
+  },
+  "fb-401878746": {
+   "code": "title",
+   "start": "2026-12-13T14:00Z"
+  },
+  "fb-401878741": {
+   "code": "relegation",
+   "start": "2026-12-13T14:00Z"
+  },
+  "fb-401879207": {
+   "code": "relegation",
+   "start": "2026-12-13T19:00Z"
   }
  },
  "calTeams": {
@@ -3961,9 +4045,9 @@
     "Chelsea": 1.3333333333333333,
     "Newcastle United": 1.3333333333333333,
     "Aston Villa": 1.25,
+    "Coventry City": 1.1538461538461537,
     "Nottingham Forest": 1,
-    "Ipswich Town": 1,
-    "Coventry City": 1,
+    "Ipswich Town": 0.9230769230769231,
     "Fulham": 0.9166666666666666,
     "Sunderland": 0.75,
     "Manchester United": 0.6666666666666666,

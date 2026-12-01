@@ -47,8 +47,8 @@ DTSTART:20261202T193000Z
 DTEND:20261202T213000Z
 SUMMARY:Chelsea – Crystal Palace
 LOCATION:Viaplay
-DESCRIPTION:Premier League\nWatch on Viaplay\nhttps://dbugger85.github.io/P
- rimeTime/
+DESCRIPTION:Premier League · Relegation battle\nWatch on Viaplay\nhttps://
+ dbugger85.github.io/PrimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
 BEGIN:VEVENT
@@ -69,8 +69,8 @@ DTSTART:20261212T173000Z
 DTEND:20261212T193000Z
 SUMMARY:Manchester City – Chelsea
 LOCATION:Viaplay
-DESCRIPTION:Premier League\nWatch on Viaplay\nhttps://dbugger85.github.io/P
- rimeTime/
+DESCRIPTION:Premier League · Title race\nWatch on Viaplay\nhttps://dbugger
+ 85.github.io/PrimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
 END:VCALENDAR
