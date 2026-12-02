@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-02T16:10:39.026Z",
+ "lastFull": "2026-12-02T19:01:02.277Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -575,10 +575,6 @@
   "CC63002"
  ],
  "stakes": {
-  "fb-401843467": {
-   "code": "relegation",
-   "start": "2026-10-31T17:00Z"
-  },
   "fb-401843471": {
    "code": "relegation",
    "start": "2026-11-01T16:00Z"
@@ -2479,12 +2475,6 @@
   }
  },
  "links": {
-  "fb-401843467": {
-   "start": "2026-10-31T17:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/aalesund-sandefjord-fe2q0cre"
-   }
-  },
   "fb-401843474": {
    "start": "2026-11-01T13:30Z",
    "tv2play": {
@@ -2507,13 +2497,6 @@
    "start": "2026-11-01T16:00Z",
    "tv2play": {
     "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/start-lillestroem-jwcc9eq8"
-   }
-  },
-  "fb-401878761": {
-   "start": "2026-10-31T17:30Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/tottenham-crystal-palace/s26102267772229994",
-    "until": "2026-11-02T20:25:00.000Z"
    }
   },
   "fb-401879250": {
