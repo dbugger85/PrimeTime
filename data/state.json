@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-02T19:01:02.277Z",
+ "lastFull": "2026-12-02T21:55:31.547Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -1424,7 +1424,7 @@
    "start": "2026-12-12T15:00Z"
   },
   "fb-401878743": {
-   "code": "europe",
+   "code": "title",
    "start": "2026-12-12T15:00Z"
   },
   "fb-401878742": {
@@ -1442,6 +1442,10 @@
   "fb-401879207": {
    "code": "relegation",
    "start": "2026-12-13T19:00Z"
+  },
+  "fb-401879213": {
+   "code": "title",
+   "start": "2026-12-05T12:30Z"
   }
  },
  "calTeams": {
@@ -2497,13 +2501,6 @@
    "start": "2026-11-01T16:00Z",
    "tv2play": {
     "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/start-lillestroem-jwcc9eq8"
-   }
-  },
-  "fb-401879250": {
-   "start": "2026-10-31T20:00Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/aston-villa-fulham/s26102274760787265",
-    "until": "2026-11-02T23:00:00.000Z"
    }
   },
   "fb-401879246": {
@@ -3968,25 +3965,25 @@
   "ppg": {
    "eng.1": {
     "Arsenal": 2.4166666666666665,
-    "Manchester City": 1.9166666666666667,
+    "Manchester City": 2,
+    "Liverpool": 1.9230769230769231,
     "Brighton & Hove Albion": 1.8333333333333333,
-    "Liverpool": 1.8333333333333333,
     "AFC Bournemouth": 1.75,
     "Brentford": 1.6666666666666667,
-    "Leeds United": 1.6666666666666667,
+    "Leeds United": 1.5384615384615385,
+    "Chelsea": 1.4615384615384615,
+    "Hull City": 1.3846153846153846,
     "Tottenham Hotspur": 1.5,
-    "Hull City": 1.4166666666666667,
     "Everton": 1.4166666666666667,
-    "Chelsea": 1.3333333333333333,
     "Newcastle United": 1.3333333333333333,
     "Aston Villa": 1.25,
     "Coventry City": 1.1538461538461537,
     "Nottingham Forest": 1,
     "Ipswich Town": 0.9230769230769231,
     "Fulham": 0.9166666666666666,
-    "Sunderland": 0.75,
+    "Sunderland": 0.6923076923076923,
     "Manchester United": 0.6666666666666666,
-    "Crystal Palace": 0.5833333333333334
+    "Crystal Palace": 0.5384615384615384
    },
    "uefa.champions": {
     "Real Madrid": 3,
@@ -4046,11 +4043,11 @@
    },
    "esp.1": {
     "Barcelona": 2.7857142857142856,
+    "Real Madrid": 2.4,
     "Atlético Madrid": 2.4285714285714284,
-    "Real Madrid": 2.357142857142857,
     "Real Betis": 1.9285714285714286,
     "Sevilla": 1.5714285714285714,
-    "Real Sociedad": 1.5714285714285714,
+    "Real Sociedad": 1.4666666666666666,
     "Racing Santander": 1.4285714285714286,
     "Athletic Club": 1.4615384615384615,
     "Alavés": 1.3571428571428572,
