@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-02T10:25:31.751Z",
+ "lastFull": "2026-12-02T13:15:39.084Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -2479,13 +2479,6 @@
   }
  },
  "links": {
-  "fb-401879248": {
-   "start": "2026-10-31T12:30Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/chelsea-man-united/s26102161525995125",
-    "until": "2026-11-02T15:25:00.000Z"
-   }
-  },
   "fb-401879251": {
    "start": "2026-10-31T15:00Z",
    "viaplay": {
