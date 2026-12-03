@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-03T12:20:39.408Z",
+ "lastFull": "2026-12-03T15:10:50.676Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -2507,12 +2507,6 @@
   }
  },
  "links": {
-  "fb-401843474": {
-   "start": "2026-11-01T13:30Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/brann-molde-2pvhr8kt"
-   }
-  },
   "fb-401843472": {
    "start": "2026-11-01T16:00Z",
    "tv2play": {
