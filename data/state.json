@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-03T18:01:00.804Z",
+ "lastFull": "2026-12-03T20:55:31.552Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -2506,12 +2506,6 @@
     "until": "2026-11-04T23:00:00.000Z"
    }
   },
-  "fb-401843469": {
-   "start": "2026-11-01T18:15Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/vaalerenga-tromsoe-s7g7stcr"
-   }
-  },
   "fb-401879242": {
    "start": "2026-11-06T20:00Z",
    "viaplay": {
@@ -3679,6 +3673,13 @@
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/brentford-man-city/s26112612273228696",
     "until": "2026-12-07T23:00:00.000Z"
+   }
+  },
+  "fb-401878748": {
+   "start": "2026-12-06T14:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/newcastle-sunderland/s26112644882675025",
+    "until": "2026-12-08T16:30:00.000Z"
    }
   }
  },
