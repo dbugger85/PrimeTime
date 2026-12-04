@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-04T11:15:38.510Z",
+ "lastFull": "2026-12-04T14:10:37.956Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -5099,6 +5099,11 @@
    "start": "2026-12-04T13:15:00.000Z",
    "disc": "SP",
    "name": "Men's 10 km sprint"
+  },
+  "BT2627SWRLCP02SWPU": {
+   "start": "2026-12-05T11:15:00.000Z",
+   "disc": "PU",
+   "name": "Women's 10 km pursuit"
   }
  },
  "golfSkip": [
