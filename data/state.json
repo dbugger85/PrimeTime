@@ -5443,5 +5443,19 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {}
+ "golfHeat": {},
+ "tablesPending": {
+  "fb-401884714": {
+   "comp": "ger.1",
+   "teams": [
+    "Eintracht Frankfurt",
+    "Werder Bremen"
+   ],
+   "played": [
+    11,
+    11
+   ],
+   "at": "2026-12-05T19:25:31.297Z"
+  }
+ }
 }
