@@ -5453,5 +5453,19 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {}
+ "golfHeat": {},
+ "tablesPending": {
+  "fb-401882780": {
+   "comp": "esp.1",
+   "teams": [
+    "Racing Santander",
+    "Deportivo"
+   ],
+   "played": [
+    14,
+    14
+   ],
+   "at": "2026-12-05T14:55:32.247Z"
+  }
+ }
 }
