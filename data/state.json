@@ -5443,19 +5443,5 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {},
- "tablesPending": {
-  "fb-401843500": {
-   "comp": "nor.1",
-   "teams": [
-    "Vålerenga",
-    "Rosenborg"
-   ],
-   "played": [
-    28,
-    28
-   ],
-   "at": "2026-12-05T19:05:30.640Z"
-  }
- }
+ "golfHeat": {}
 }
