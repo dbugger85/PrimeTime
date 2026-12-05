@@ -73,4 +73,15 @@ DESCRIPTION:Premier League\nWatch on Viaplay\nhttps://dbugger85.github.io/P
  rimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
+BEGIN:VEVENT
+UID:fb-401879200@primetime
+DTSTAMP:20261219T173000Z
+DTSTART:20261219T173000Z
+DTEND:20261219T193000Z
+SUMMARY:Liverpool – Tottenham Hotspur
+LOCATION:Viaplay
+DESCRIPTION:Premier League · Title race\nWatch on Viaplay\nhttps://dbugger
+ 85.github.io/PrimeTime/
+URL:https://dbugger85.github.io/PrimeTime/
+END:VEVENT
 END:VCALENDAR
