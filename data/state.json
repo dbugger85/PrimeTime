@@ -5459,5 +5459,19 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {}
+ "golfHeat": {},
+ "tablesPending": {
+  "fb-401843506": {
+   "comp": "nor.1",
+   "teams": [
+    "Aalesund",
+    "Bodo/Glimt"
+   ],
+   "played": [
+    28,
+    28
+   ],
+   "at": "2026-12-05T17:05:31.576Z"
+  }
+ }
 }
