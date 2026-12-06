@@ -5382,5 +5382,19 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {}
+ "golfHeat": {},
+ "tablesPending": {
+  "fb-401874995": {
+   "comp": "ita.1",
+   "teams": [
+    "AC Milan",
+    "Parma"
+   ],
+   "played": [
+    13,
+    13
+   ],
+   "at": "2026-12-06T21:40:39.867Z"
+  }
+ }
 }
