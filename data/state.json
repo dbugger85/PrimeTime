@@ -5436,5 +5436,19 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {}
+ "golfHeat": {},
+ "tablesPending": {
+  "fb-401843501": {
+   "comp": "nor.1",
+   "teams": [
+    "Sarpsborg FK",
+    "SK Brann"
+   ],
+   "played": [
+    28,
+    28
+   ],
+   "at": "2026-12-06T15:40:41.310Z"
+  }
+ }
 }
