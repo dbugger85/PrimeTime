@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-06T17:55:34.259Z",
+ "lastFull": "2026-12-06T20:45:40.337Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -659,14 +659,6 @@
   "fb-401861192": {
    "code": "relegation",
    "start": "2026-11-17T19:45Z"
-  },
-  "fb-401915303": {
-   "code": "playoff",
-   "start": "2026-11-04T20:00Z"
-  },
-  "fb-401915305": {
-   "code": "playoff",
-   "start": "2026-11-04T20:00Z"
   },
   "fb-401915538": {
    "code": "playoff",
@@ -1252,10 +1244,6 @@
    "code": "relegation",
    "start": "2026-12-13T16:00Z"
   },
-  "fb-401843511": {
-   "code": "relegation",
-   "start": "2026-12-13T16:00Z"
-  },
   "fb-401843512": {
    "code": "relegation",
    "start": "2026-12-13T16:00Z"
@@ -1263,10 +1251,6 @@
   "fb-401843510": {
    "code": "title",
    "start": "2026-12-13T16:00Z"
-  },
-  "fb-401882776": {
-   "code": "relegation",
-   "start": "2026-12-13T13:00Z"
   },
   "fb-401882768": {
    "code": "relegation",
@@ -1516,16 +1500,8 @@
    "code": "title",
    "start": "2026-12-19T17:30Z"
   },
-  "fb-401882757": {
-   "code": "relegation",
-   "start": "2026-12-19T15:15Z"
-  },
   "fb-401884698": {
    "code": "title",
-   "start": "2026-12-19T14:30Z"
-  },
-  "fb-401884692": {
-   "code": "relegation",
    "start": "2026-12-19T14:30Z"
   },
   "fb-401884699": {
@@ -1580,12 +1556,8 @@
    "code": "relegation",
    "start": "2026-12-12T14:30Z"
   },
-  "fb-401878745": {
-   "code": "title",
-   "start": "2026-12-13T14:00Z"
-  },
   "fb-401878739": {
-   "code": "title",
+   "code": "relegation",
    "start": "2026-12-20T14:00Z"
   },
   "fb-401878738": {
@@ -1627,6 +1599,18 @@
   "fb-401875045": {
    "code": "relegation",
    "start": "2026-12-20T17:00Z"
+  },
+  "fb-401882772": {
+   "code": "relegation",
+   "start": "2026-12-14T20:00Z"
+  },
+  "fb-401882764": {
+   "code": "relegation",
+   "start": "2026-12-20T15:15Z"
+  },
+  "fb-401884696": {
+   "code": "relegation",
+   "start": "2026-12-19T14:30Z"
   }
  },
  "calTeams": {
@@ -2700,42 +2684,6 @@
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/crystal-palace-liverpool/s26102959242375137",
     "until": "2026-11-10T16:55:00.000Z"
-   }
-  },
-  "fb-401915304": {
-   "start": "2026-11-04T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/dortmund-real-betis-9k3x9n2y"
-   }
-  },
-  "fb-401915306": {
-   "start": "2026-11-04T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/leipzig-manchester-city-egwa8dwv"
-   }
-  },
-  "fb-401915305": {
-   "start": "2026-11-04T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/lens-como-tfyeazk4"
-   }
-  },
-  "fb-401915303": {
-   "start": "2026-11-04T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/psv-club-brugge-pmpf3h1w"
-   }
-  },
-  "fb-401915301": {
-   "start": "2026-11-04T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/porto-napoli-m038qkz0"
-   }
-  },
-  "fb-401915302": {
-   "start": "2026-11-04T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/viking-sabah-be69e5yj"
    }
   },
   "fb-401879239": {
@@ -3817,6 +3765,20 @@
     "url": "https://viaplay.no/sport/fotball/premier-league/man-city-chelsea/s26120378001656197",
     "until": "2026-12-14T20:30:00.000Z"
    }
+  },
+  "fb-401878746": {
+   "start": "2026-12-13T14:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/arsenal-bournemouth/s26120302166474807",
+    "until": "2026-12-15T16:55:00.000Z"
+   }
+  },
+  "fb-401878741": {
+   "start": "2026-12-13T14:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/sunderland-nottingham-forest/s26120329142479482",
+    "until": "2026-12-15T16:30:00.000Z"
+   }
   }
  },
  "ratings": {
@@ -4090,7 +4052,7 @@
   },
   "ppg": {
    "eng.1": {
-    "Arsenal": 2.3076923076923075,
+    "Arsenal": 2.2142857142857144,
     "Manchester City": 1.9285714285714286,
     "Liverpool": 1.7857142857142858,
     "Brighton & Hove Albion": 1.7142857142857142,
@@ -4099,7 +4061,7 @@
     "Chelsea": 1.5714285714285714,
     "AFC Bournemouth": 1.5714285714285714,
     "Hull City": 1.5,
-    "Tottenham Hotspur": 1.4615384615384615,
+    "Tottenham Hotspur": 1.4285714285714286,
     "Aston Villa": 1.3571428571428572,
     "Newcastle United": 1.3571428571428572,
     "Everton": 1.2857142857142858,
@@ -4153,19 +4115,19 @@
     "Bodo/Glimt": 2.4482758620689653,
     "Viking FK": 2.3448275862068964,
     "Rosenborg": 1.7586206896551724,
-    "Lillestrom": 1.8214285714285714,
+    "Lillestrom": 1.7586206896551724,
+    "Tromso": 1.6206896551724137,
     "Molde": 1.5172413793103448,
-    "Tromso": 1.5714285714285714,
     "SK Brann": 1.3448275862068966,
     "Sarpsborg FK": 1.1724137931034482,
-    "Fredrikstad": 1.2142857142857142,
+    "Fredrikstad": 1.1724137931034482,
+    "KFUM Oslo": 1.1724137931034482,
     "Vålerenga": 1.1379310344827587,
-    "Hamarkameratene": 1.1071428571428572,
-    "KFUM Oslo": 1.1071428571428572,
-    "Sandefjord": 1.0714285714285714,
-    "Kristiansund BK": 0.9642857142857143,
+    "Hamarkameratene": 1.103448275862069,
+    "Sandefjord": 1.0689655172413792,
+    "Kristiansund BK": 1.0344827586206897,
     "Aalesund": 0.8620689655172413,
-    "IK Start": 0.8928571428571429
+    "IK Start": 0.8620689655172413
    },
    "esp.1": {
     "Barcelona": 2.8125,
@@ -4182,9 +4144,9 @@
     "Deportivo": 1.2,
     "Rayo Vallecano": 1.2857142857142858,
     "Espanyol": 1.1333333333333333,
+    "Valencia": 1.0666666666666667,
     "Celta Vigo": 0.8666666666666667,
-    "Valencia": 0.9285714285714286,
-    "Getafe": 0.9285714285714286,
+    "Getafe": 0.8666666666666667,
     "Levante": 0.8,
     "Elche": 0.7333333333333333,
     "Málaga": 0.35714285714285715
@@ -4199,12 +4161,12 @@
     "Eintracht Frankfurt": 1.5833333333333333,
     "FC Augsburg": 1.5,
     "Mainz": 1.3333333333333333,
+    "SV Elversberg": 1.3333333333333333,
     "Hamburg SV": 1.3333333333333333,
-    "VfB Stuttgart": 1.2727272727272727,
+    "VfB Stuttgart": 1.1666666666666667,
     "FC Cologne": 1.0833333333333333,
     "SC Paderborn 07": 1.0833333333333333,
     "TSG Hoffenheim": 1.0833333333333333,
-    "SV Elversberg": 1.1818181818181819,
     "Schalke 04": 0.5833333333333334,
     "1. FC Union Berlin": 0.5833333333333334,
     "Borussia Mönchengladbach": 0.4166666666666667
@@ -4216,8 +4178,8 @@
     "AC Milan": 2.3076923076923075,
     "Como": 2.0714285714285716,
     "Frosinone": 1.7142857142857142,
+    "Juventus": 1.7142857142857142,
     "Bologna": 1.5714285714285714,
-    "Juventus": 1.6153846153846154,
     "Napoli": 1.3571428571428572,
     "Atalanta": 1.3571428571428572,
     "Genoa": 1.2142857142857142,
@@ -4226,8 +4188,8 @@
     "Monza": 0.9285714285714286,
     "Lecce": 0.9285714285714286,
     "Fiorentina": 0.6923076923076923,
-    "Udinese": 0.6923076923076923,
     "Sassuolo": 0.6923076923076923,
+    "Udinese": 0.6428571428571429,
     "Parma": 0.6153846153846154,
     "Venezia": 0.5384615384615384
    },
@@ -4238,12 +4200,12 @@
     "AS Monaco": 1.7692307692307692,
     "Lille": 1.6923076923076923,
     "Marseille": 1.75,
-    "Brest": 1.75,
+    "Brest": 1.6153846153846154,
     "Nice": 1.6666666666666667,
+    "Stade Rennais": 1.5384615384615385,
     "Lorient": 1.4615384615384615,
     "Lens": 1.3076923076923077,
     "Toulouse": 1.3076923076923077,
-    "Stade Rennais": 1.4166666666666667,
     "Le Mans": 1.1538461538461537,
     "Strasbourg": 1,
     "AJ Auxerre": 0.9230769230769231,
