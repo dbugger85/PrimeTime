@@ -5420,5 +5420,19 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {}
+ "golfHeat": {},
+ "tablesPending": {
+  "fb-401876380": {
+   "comp": "fra.1",
+   "teams": [
+    "Stade Rennais",
+    "Brest"
+   ],
+   "played": [
+    12,
+    12
+   ],
+   "at": "2026-12-06T18:15:47.570Z"
+  }
+ }
 }
