@@ -5420,43 +5420,5 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {},
- "tablesPending": {
-  "fb-401843504": {
-   "comp": "nor.1",
-   "teams": [
-    "KFUM Oslo",
-    "Fredrikstad"
-   ],
-   "played": [
-    28,
-    28
-   ],
-   "at": "2026-12-06T17:55:34.259Z"
-  },
-  "fb-401843503": {
-   "comp": "nor.1",
-   "teams": [
-    "Kristiansund BK",
-    "Lillestrom"
-   ],
-   "played": [
-    28,
-    28
-   ],
-   "at": "2026-12-06T17:55:34.259Z"
-  },
-  "fb-401843499": {
-   "comp": "nor.1",
-   "teams": [
-    "Tromso",
-    "IK Start"
-   ],
-   "played": [
-    28,
-    28
-   ],
-   "at": "2026-12-06T17:55:34.259Z"
-  }
- }
+ "golfHeat": {}
 }
