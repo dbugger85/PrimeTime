@@ -5436,5 +5436,19 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {}
+ "golfHeat": {},
+ "tablesPending": {
+  "fb-401876377": {
+   "comp": "fra.1",
+   "teams": [
+    "Troyes",
+    "Lyon"
+   ],
+   "played": [
+    12,
+    12
+   ],
+   "at": "2026-12-06T15:55:36.014Z"
+  }
+ }
 }
