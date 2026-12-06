@@ -5438,17 +5438,17 @@
  },
  "golfHeat": {},
  "tablesPending": {
-  "fb-401876377": {
-   "comp": "fra.1",
+  "fb-401878748": {
+   "comp": "eng.1",
    "teams": [
-    "Troyes",
-    "Lyon"
+    "Newcastle United",
+    "Sunderland"
    ],
    "played": [
-    12,
-    12
+    13,
+    13
    ],
-   "at": "2026-12-06T15:55:36.014Z"
+   "at": "2026-12-06T16:01:05.291Z"
   }
  }
 }
