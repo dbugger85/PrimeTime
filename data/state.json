@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-07T11:10:42.174Z",
+ "lastFull": "2026-12-07T14:01:10.090Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -3777,6 +3777,13 @@
    "start": "2026-12-13T14:00Z",
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/sunderland-nottingham-forest/s26120329142479482",
+    "until": "2026-12-15T16:30:00.000Z"
+   }
+  },
+  "fb-401878745": {
+   "start": "2026-12-13T14:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/brighton-everton/s26120353413337859",
     "until": "2026-12-15T16:30:00.000Z"
    }
   }
