@@ -5394,5 +5394,19 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {}
+ "golfHeat": {},
+ "tablesPending": {
+  "fb-401882778": {
+   "comp": "esp.1",
+   "teams": [
+    "Sevilla",
+    "Málaga"
+   ],
+   "played": [
+    14,
+    14
+   ],
+   "at": "2026-12-07T21:55:32.139Z"
+  }
+ }
 }
