@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-08T15:55:33.264Z",
+ "lastFull": "2026-12-08T18:45:39.447Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -3790,6 +3790,20 @@
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/brentford-newcastle/s26120830350516777",
     "until": "2026-12-21T15:25:00.000Z"
+   }
+  },
+  "fb-401879201": {
+   "start": "2026-12-19T15:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/leeds-fulham/s26120812685912775",
+    "until": "2026-12-21T17:30:00.000Z"
+   }
+  },
+  "fb-401879199": {
+   "start": "2026-12-19T15:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/man-city-hull/s26120803474185064",
+    "until": "2026-12-21T17:55:00.000Z"
    }
   }
  },
