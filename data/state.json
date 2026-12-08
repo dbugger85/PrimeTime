@@ -5449,5 +5449,19 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {}
+ "golfHeat": {},
+ "tablesPending": {
+  "fb-401915290": {
+   "comp": "uefa.champions",
+   "teams": [
+    "Viking FK",
+    "Feyenoord Rotterdam"
+   ],
+   "played": [
+    5,
+    5
+   ],
+   "at": "2026-12-08T19:40:39.621Z"
+  }
+ }
 }
