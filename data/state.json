@@ -5430,19 +5430,5 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {},
- "tablesPending": {
-  "fb-401915288": {
-   "comp": "uefa.champions",
-   "teams": [
-    "AS Roma",
-    "Sporting CP"
-   ],
-   "played": [
-    5,
-    5
-   ],
-   "at": "2026-12-08T21:55:36.179Z"
-  }
- }
+ "golfHeat": {}
 }
