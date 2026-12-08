@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-08T18:45:39.447Z",
+ "lastFull": "2026-12-08T21:40:44.161Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -1197,10 +1197,6 @@
    "code": "relegation",
    "start": "2026-12-12T15:00Z"
   },
-  "fb-401880095": {
-   "code": "title",
-   "start": "2026-12-12T15:00Z"
-  },
   "fb-401880092": {
    "code": "relegation",
    "start": "2026-12-12T15:00Z"
@@ -1260,10 +1256,6 @@
   "fb-401880108": {
    "code": "title",
    "start": "2026-12-08T19:45Z"
-  },
-  "fb-401880097": {
-   "code": "title",
-   "start": "2026-12-12T15:00Z"
   },
   "fb-401843499": {
    "code": "relegation",
@@ -1497,12 +1489,8 @@
    "code": "title",
    "start": "2026-12-19T19:45Z"
   },
-  "fb-401880088": {
-   "code": "title",
-   "start": "2026-12-19T12:30Z"
-  },
   "fb-401880080": {
-   "code": "title",
+   "code": "relegation",
    "start": "2026-12-19T12:30Z"
   },
   "fb-401880079": {
@@ -2621,13 +2609,6 @@
   }
  },
  "links": {
-  "fb-401879242": {
-   "start": "2026-11-06T20:00Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/everton-coventry/s26102811563624892",
-    "until": "2026-11-08T22:30:00.000Z"
-   }
-  },
   "fb-401878758": {
    "start": "2026-11-07T12:30Z",
    "viaplay": {
@@ -4114,25 +4095,25 @@
     "Internazionale": 1.8,
     "Club Brugge": 1.8,
     "Galatasaray": 1.8,
+    "Villarreal": 1.5,
     "Bayern Munich": 1.6,
     "Fenerbahce": 1.6,
     "VfB Stuttgart": 1.4,
     "Atlético Madrid": 1.4,
     "Manchester United": 1.4,
+    "Viking FK": 1.1666666666666667,
     "Bodo/Glimt": 1.4,
     "LASK Linz": 1.2,
     "FC Porto": 1.2,
     "RB Leipzig": 1.2,
-    "Villarreal": 1.2,
     "AS Roma": 1,
     "Shakhtar Donetsk": 0.8,
-    "Viking FK": 0.8,
     "Napoli": 0.8,
     "Lille": 0.8,
     "PSV Eindhoven": 0.8,
     "AEK Athens": 0.6,
-    "Feyenoord Rotterdam": 0.6,
-    "Sabah FK": 0.6,
+    "Feyenoord Rotterdam": 0.5,
+    "Sabah FK": 0.5,
     "Lens": 0.6,
     "Slavia Prague": 0.2,
     "Slovan Bratislava": 0
@@ -4240,22 +4221,22 @@
     "Le Havre AC": 0.38461538461538464
    },
    "eng.2": {
-    "Wolverhampton Wanderers": 2,
+    "Wolverhampton Wanderers": 2.05,
     "West Bromwich Albion": 2,
     "Stoke City": 2,
     "Middlesbrough": 1.894736842105263,
     "Swansea City": 1.736842105263158,
     "Birmingham City": 1.6842105263157894,
     "Southampton": 1.631578947368421,
-    "Queens Park Rangers": 1.5263157894736843,
+    "Queens Park Rangers": 1.45,
+    "Wrexham": 1.45,
+    "Blackburn Rovers": 1.45,
     "West Ham United": 1.4736842105263157,
+    "Norwich City": 1.4,
     "Sheffield United": 1.4736842105263157,
-    "Blackburn Rovers": 1.4736842105263157,
-    "Norwich City": 1.4210526315789473,
-    "Wrexham": 1.368421052631579,
     "Portsmouth": 1.368421052631579,
     "Bolton Wanderers": 1.263157894736842,
-    "Charlton Athletic": 1.2105263157894737,
+    "Charlton Athletic": 1.15,
     "Millwall": 1.105263157894737,
     "Cardiff City": 1.105263157894737,
     "Bristol City": 1,
@@ -5449,5 +5430,19 @@
   "Matt Atkins": "2026-11-23",
   "Bill Haas": "2026-11-23"
  },
- "golfHeat": {}
+ "golfHeat": {},
+ "tablesPending": {
+  "fb-401880108": {
+   "comp": "eng.2",
+   "teams": [
+    "Swansea City",
+    "Bolton Wanderers"
+   ],
+   "played": [
+    19,
+    19
+   ],
+   "at": "2026-12-08T21:40:44.161Z"
+  }
+ }
 }
