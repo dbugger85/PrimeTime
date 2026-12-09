@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-09T10:40:49.015Z",
+ "lastFull": "2026-12-09T13:30:57.073Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -2609,13 +2609,6 @@
   }
  },
  "links": {
-  "fb-401878758": {
-   "start": "2026-11-07T12:30Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/leeds-tottenham/s26102800529867590",
-    "until": "2026-11-09T15:25:00.000Z"
-   }
-  },
   "fb-401878760": {
    "start": "2026-11-07T15:00Z",
    "viaplay": {
