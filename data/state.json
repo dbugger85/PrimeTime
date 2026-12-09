@@ -5405,17 +5405,29 @@
  "xgRedo": [],
  "espnXg": 1,
  "tablesPending": {
-  "fb-401880104": {
+  "fb-401880103": {
    "comp": "eng.2",
    "teams": [
-    "Derby County",
-    "Bristol City"
+    "Lincoln City",
+    "Stoke City"
    ],
    "played": [
     19,
     19
    ],
-   "at": "2026-12-09T21:35:34.190Z"
+   "at": "2026-12-09T21:40:41.997Z"
+  },
+  "fb-401880102": {
+   "comp": "eng.2",
+   "teams": [
+    "Preston North End",
+    "Portsmouth"
+   ],
+   "played": [
+    19,
+    19
+   ],
+   "at": "2026-12-09T21:40:41.997Z"
   }
  }
 }
