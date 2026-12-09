@@ -160,7 +160,7 @@ export function scoreFootball(f, W, { boost = 0, boostLabel = 'This competition'
   const deciders = goals.filter((g, i) => g.min >= 85 && (margins[i][1] === 0 || margins[i][0] === 0)).length;
   t.add(W.lateDecider * Math.min(deciders, 2), `${plural(deciders, 'goal')} from 85' that changed the result`, ['lateDecider']);
 
-  // Intensity. With xG (from FotMob, optional) the quality of the chances replaces the shot
+  // Intensity. With xG (from ESPN or FotMob, optional) the quality of the chances replaces the shot
   // counts: 30 long shots are less exciting than a few big chances.
   const xg = f.xg && Number.isFinite(f.xg.home) && Number.isFinite(f.xg.away) ? f.xg : null;
   const xgTotal = xg ? xg.home + xg.away : 0;
@@ -185,7 +185,7 @@ export function scoreFootball(f, W, { boost = 0, boostLabel = 'This competition'
     const balance = Math.min(sb.home, sb.away) / Math.max(sb.home, sb.away);
     t.add(W.endToEnd * clamp((balance - 0.4) / 0.5, 0, 1), `End to end: ${sb.home} shots against ${sb.away}`, ['endToEnd']);
   }
-  // FotMob's team stats (optional, like xG): big chances (scored or missed), how much the keepers
+  // Team stats from ESPN or FotMob (optional, like xG): big chances (scored or missed), how much the keepers
   // were tested (xG on target) and how much play there was in the boxes. Totals only, no minutes.
   const stats = f.stats;
   const total = (p) => (p && Number.isFinite(p.home) && Number.isFinite(p.away) ? p.home + p.away : null);
@@ -217,11 +217,11 @@ export function scoreFootball(f, W, { boost = 0, boostLabel = 'This competition'
     const direct = ((f.totalShots + f.corners) / passes) * 100;
     t.add((W.directness ?? 0) * clamp((direct - 2.8) / 2.2, 0, 1), `Direct play: ${direct.toFixed(1)} shots and corners per 100 passes`, ['directness']);
   }
-  // Great goals (FotMob): from outside the box, or an unlikely chance struck so well it went in.
+  // Great goals (from the shots' xG): from outside the box, or an unlikely chance struck so well it went in.
   // (The bot's facts keep these inside `xg`; trimFacts moves them up for the page.)
   const bangers = f.bangers ?? f.xg?.bangers, bigMisses = f.bigMisses ?? f.xg?.bigMisses;
   if (Array.isArray(bangers)) t.add((W.banger ?? 0) * Math.min(bangers.length, 2), plural(bangers.length, 'great goal'), ['banger']);
-  // Big chances missed from 80' while the result was within one goal (FotMob, xG 0.3 or more).
+  // Big chances missed from 80' while the result was within one goal (from the shots' xG, 0.3 or more).
   if (Array.isArray(bigMisses)) {
     const late = bigMisses.filter((m) => m >= 80 && Math.abs(leadAt(goals, m)) <= 1).length;
     t.add((W.lateChance ?? 0) * Math.min(late, 2), `${plural(late, 'big chance')} missed from 80' while it was close`, ['lateChance']);
@@ -322,7 +322,7 @@ export function scoreFootball(f, W, { boost = 0, boostLabel = 'This competition'
   // The strip on the card uses 15-minute blocks.
   const blocks = new Array(SEGMENTS).fill(0).map((_, b) => slots[b * 3] + slots[b * 3 + 1] + slots[b * 3 + 2]);
   // Full heat needs about a goal's worth (4: a goal and a shot or two) in the block.
-  // `limited`: scored without xG (FotMob had none), so from shot counts only. Shown on the card.
+  // `limited`: scored without xG (neither ESPN nor FotMob had it), so from shot counts only. Shown on the card.
   return { score, segments: heat(blocks, { floor: 4 }), advice: footballAdvice(score, slots), reasons, lines, pillars, pillarScores, shares, result: f.result, limited: !xg };
 }
 

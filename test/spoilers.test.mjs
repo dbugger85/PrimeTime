@@ -422,7 +422,8 @@ test('the real calendar feeds are spoiler-free', { skip: !existsSync(new URL('..
 // 'home'/'away', a stakes code and goal clocks like "90+2'".
 const FACT_KEYS = ['goals', 'odds', 'reds', 'pens', 'disallowed', 'woodwork', 'corners', 'yellows', 'shotsOnTarget', 'totalShots',
   'shotsBy', 'extraTime', 'shootout', 'shootoutWinner', 'stakes', 'xg', 'stats', 'strength',
-  'redsBy', 'stoppage', 'passes', 'bangers', 'bigMisses']; // since football 19
+  'redsBy', 'stoppage', 'passes', 'bangers', 'bigMisses', // since football 19
+  'xgSource'];
 const isPair = (p) => p === null || (Object.keys(p).sort().join() === 'away,home' && Number.isFinite(p.home) && Number.isFinite(p.away));
 function checkFacts(id, f) {
   for (const k of Object.keys(f)) assert.ok(FACT_KEYS.includes(k), `${id}: facts field ${k}`);
@@ -443,12 +444,13 @@ function checkFacts(id, f) {
   assert.ok(typeof f.extraTime === 'boolean' && typeof f.shootout === 'boolean');
   assert.ok([null, 'home', 'away'].includes(f.shootoutWinner));
   if ('stakes' in f) assert.ok(f.stakes in STAKES);
+  if ('xgSource' in f) assert.ok(['espn', 'fotmob'].includes(f.xgSource), `${id}: xgSource`);
 }
 
 test('facts.json: no names or text, only what the scorer needs', () => {
   for (const id of [760516, 401843437, 760512]) {
     const summary = fixture(`football/${id}.json`);
-    const f = trimFacts({ ...factsFromSummary(summary), stakes: 'title', xg: { home: 1, away: 2, shots: [{ min: 3, side: 'home', xg: 0.1 }], bangers: [12], bigMisses: [88] } });
+    const f = trimFacts({ ...factsFromSummary(summary), stakes: 'title', xgSource: 'espn', xg: { home: 1, away: 2, shots: [{ min: 3, side: 'home', xg: 0.1 }], bangers: [12], bigMisses: [88] } });
     checkFacts(id, f);
     assert.doesNotMatch(JSON.stringify(f), /England|France|Norway|Viking|Kane|Mbapp|Haaland|shots"/);
   }

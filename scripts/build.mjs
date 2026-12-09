@@ -21,7 +21,7 @@ import * as f1 from '../src/sources/openf1.mjs';
 import * as winter from '../src/sources/winter.mjs';
 import * as golf from '../src/sources/espn-golf.mjs';
 import * as espnStandings from '../src/sources/espn-standings.mjs';
-import * as fotmob from '../src/sources/fotmob.mjs';
+import { xgFor } from '../src/sources/xg.mjs';
 import { updateRatings, strengthOf } from '../src/sources/ratings.mjs';
 import { updateLinks } from '../src/sources/links.mjs';
 import { forecastOf, outlookOf, stakesFor, STAKES_COMPS } from '../src/prematch.mjs';
@@ -47,6 +47,18 @@ state.stakes ??= {}; // frozen "what's at stake" per match id: { code, start }
 for (const [id, s] of Object.entries(state.stakes)) if (now - new Date(s.start) > (KEEP_DAYS.football + 2) * 864e5) delete state.stakes[id];
 state.slamsDone ??= [];
 
+// One-time catch-up (December 2026): FotMob shut scripts out on 2026-12-01, so every match from then on
+// was scored without xG and, after 3 days, no longer tried again. Now that ESPN gives xG (espn-xg.mjs),
+// those matches are re-scored once: their days are fetched again, and `state.xgRedo` lists the ids to
+// redo until each has been (it empties itself; the matches drop out after 30 days anyway).
+if (!state.espnXg) {
+  const redo = [...events.values()].filter((e) => e.sport === 'football' && e.limited && e.start >= '2026-11-30').map((e) => e.id);
+  state.xgRedo = redo;
+  for (const [comp, days] of Object.entries(state.footballDays)) state.footballDays[comp] = days.filter((d) => d < '20261130');
+  state.espnXg = 1;
+}
+state.xgRedo = (state.xgRedo ?? []).filter((id) => events.has(id));
+
 // GitHub stops a run after 30 minutes and then nothing is saved. Re-scoring a
 // whole year of F1 can take a while, so after 18 minutes the build stops
 // fetching more, saves what it has, and carries on at the next full build.
@@ -69,6 +81,7 @@ const UPCOMING_DAYS = { football: 14, f1: 60, winter: 14, golf: 8 };
 const isCurrent = (id) => {
   const e = events.get(id);
   if (!e || e.v !== SCORING_VERSIONS[e.sport]) return false;
+  if (state.xgRedo.includes(id)) return false;
   return !(e.limited && now - new Date(e.start) < 3 * 864e5);
 };
 const ymd = (d) => d.toISOString().slice(0, 10).replaceAll('-', '');
@@ -94,11 +107,12 @@ async function buildFootball() {
         try {
           const summary = await football.fetchSummary(comp.key, m.espnId);
           const stakes = events.get(id)?.stakes ?? previous.get(id)?.stakes ?? state.stakes[id]?.code; // frozen before kick-off
-          const fm = await fotmob.fotmobFor(m); // optional: null when FotMob has none or is down
-          const matchFacts = { ...football.factsFromSummary(summary), stakes, xg: fm?.xg ?? null, stats: fm?.stats ?? null,
+          const fm = await xgFor(comp.key, m, summary); // optional: null when neither ESPN nor FotMob has it
+          const matchFacts = { ...football.factsFromSummary(summary), stakes, xg: fm?.xg ?? null, stats: fm?.stats ?? null, xgSource: fm?.source ?? null,
             strength: strengthOf(state.ratings, comp.key, m.home, m.away) };
           const scored = scoreFootball(matchFacts);
           save(publishFootball(comp, m, scored, { lineups: football.lineupsFromSummary(summary), stakes }), scored, trimFacts(matchFacts));
+          state.xgRedo = state.xgRedo.filter((x) => x !== id);
           // Finished in the last few hours: its table may not show it yet (see "Team view" in CLAUDE.md).
           if (!previousEvents.has(id) && now - new Date(m.start) < 6 * 3600e3) noteFinished(state, standings, { id, comp: comp.key, teams: [m.home, m.away] }, now);
         } catch (err) {

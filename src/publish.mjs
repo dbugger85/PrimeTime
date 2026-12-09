@@ -84,7 +84,7 @@ function chancesField(c) {
   return { chances: [c.home, c.draw, c.away].map((x) => Math.round(100 * x)) };
 }
 
-// `limited: true` when the score had no xG to go on (FotMob had none or was down): the card says so.
+// `limited: true` when the score had no xG to go on (neither ESPN nor FotMob had it): the card says so.
 export const publishFootball = (comp, match, scored, { lineups, stakes } = {}) => ({
   ...base(`fb-${match.espnId}`, 'football', comp.key, comp.name, match.start, scored, comp.key),
   teams: [match.home, match.away],
@@ -121,6 +121,7 @@ export function trimFacts(f) {
     shootoutWinner: SIDES.includes(f.shootoutWinner) ? f.shootoutWinner : null,
     ...(f.stakes in STAKES ? { stakes: f.stakes } : {}),
     xg: pair(f.xg),
+    ...(['espn', 'fotmob'].includes(f.xgSource) && (f.xg || f.stats) ? { xgSource: f.xgSource } : {}), // where xG and stats came from (the research dataset names it)
     stats: f.stats ? Object.fromEntries(['bigChances', 'xgot', 'touchesInBox'].map((k) => [k, pair(f.stats[k])]).filter(([, v]) => v)) : null,
     strength: pair(f.strength),
   };

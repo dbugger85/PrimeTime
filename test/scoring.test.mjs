@@ -537,6 +537,54 @@ test('FotMob xG: shots, sides and minutes; team names matched loosely', async ()
   }
 });
 
+// Arsenal 2–2 Manchester City, 2026-11-29: ESPN's core API, trimmed to the shots, goals and the team
+// stats used. FotMob had xG 2.00–1.10, big chances 6–1, box touches 28–28 for the same match.
+test('ESPN xG: shots, team totals and stats in the FotMob shape; no xG means no extra requests', async () => {
+  const ex = await import('../src/sources/espn-xg.mjs');
+  const f = fixture('football/espn-xg-arsenal-city.json');
+  const homeId = f.header.competitions[0].competitors.find((t) => t.homeAway === 'home').id;
+  const xg = ex.xgFromPlays(f.plays, homeId);
+  assert.deepEqual([xg.home, xg.away], [2, 1.1], 'the shots add up to what FotMob showed');
+  assert.equal(xg.shots.length, 28);
+  assert.ok(xg.shots.every((s) => s.min >= 0 && s.min < 90 && ['home', 'away'].includes(s.side)));
+  assert.deepEqual(xg.bigMisses.map(Math.round), [62, 69]);
+  assert.equal(ex.xgFromPlays([], homeId), null, 'no shots with xG: null');
+
+  // The whole thing, with ESPN's answers served from the fixture.
+  const realFetch = globalThis.fetch;
+  const asked = [];
+  const serve = (stats) => async (url) => {
+    asked.push(String(url));
+    const team = String(url).match(/competitors\/(\d+)\/statistics/)?.[1];
+    const body = team ? stats[team] : { items: f.plays, pageCount: 1 };
+    return new Response(JSON.stringify(body), { status: 200 });
+  };
+  try {
+    globalThis.fetch = serve(f.stats);
+    const r = await ex.espnXgFor('eng.1', '401878753', f);
+    assert.deepEqual([r.xg.home, r.xg.away], [1.93, 1.1], "ESPN's own team totals win over the shots' sums");
+    assert.deepEqual(r.stats.bigChances, { home: 5, away: 2 }, 'missed big chances plus goals of 0.15 xG or more (FotMob: 6–1)');
+    assert.deepEqual(r.stats.touchesInBox, { home: 27, away: 28 });
+    assert.ok(r.stats.xgot.home > 0 && r.stats.xgot.away > 0);
+    assert.equal(r.xg.bigGoals, undefined, 'the helper list is not left on the facts');
+
+    // Some matches have team totals of 0 while every shot has its xG: the shots count then.
+    const zero = Object.fromEntries(Object.entries(f.stats).map(([id, s]) => [id, { splits: { categories: s.splits.categories.map((c) => ({ ...c, stats: c.stats.map((x) => (/expectedGoals/.test(x.name) ? { ...x, value: 0 } : x)) })) } }]));
+    globalThis.fetch = serve(zero);
+    const z = await ex.espnXgFor('eng.1', '401878753', f);
+    assert.deepEqual([z.xg.home, z.xg.away], [2, 1.1]);
+    assert.ok(z.stats.xgot.home > 0, 'xG on target from the shots too');
+
+    // A competition without xG on ESPN (Eliteserien): null, and the plays are never asked for.
+    asked.length = 0;
+    globalThis.fetch = serve({ [homeId]: {}, 382: {} });
+    assert.equal(await ex.espnXgFor('nor.1', '1', f), null);
+    assert.ok(!asked.some((u) => u.includes('/plays')), asked.join(' '));
+  } finally {
+    globalThis.fetch = realFetch;
+  }
+});
+
 test('outlook: a rough word for upcoming matches, or nothing', () => {
   const odds = (home, away, goals) => ({ chances: { home, draw: 1 - home - away, away }, goals });
   assert.equal(outlookOf(odds(0.36, 0.37, 3.4)), 'promising', 'even, and goals expected');

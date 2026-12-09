@@ -42,7 +42,7 @@ Fields common to every sport:
 | `elo` | Latest Elo rating of each team **at export time**, not at kick-off (clubs: Club Elo; national teams: World Football Elo) |
 | `stakes` | What was at stake before kick-off, from the league table: `title`, `relegation`, `top4`, `top8`, `europe`, `playoff`, `group`, `qualify` |
 | `lineups` | `[home, away]`, each `{ formation, players: [[shirt, name, position]], bench: [[shirt, name]] }` |
-| `limitedInfo` | Present when FotMob had no xG for the match |
+| `limitedInfo` | Present when neither ESPN nor FotMob had xG for the match |
 | `facts` | The raw numbers the score is calculated from (only for matches from the last 30 days; older ones have only `result` and `breakdown`). Details below |
 
 `facts`:
@@ -55,15 +55,16 @@ Fields common to every sport:
 | `corners`, `yellows`, `shotsOnTarget`, `totalShots` | Match totals, both teams | ESPN boxscore |
 | `shotsBy` | Shots per team `{ home, away }` | ESPN commentary |
 | `extraTime`, `shootout`, `shootoutWinner` | Knockout details | ESPN summary |
-| `xg` | Expected goals per team | FotMob shot map |
-| `stats.bigChances`, `stats.xgot`, `stats.touchesInBox` | Big chances (scored or missed), xG on target, touches in the opposition box, per team | FotMob team stats |
+| `xg` | Expected goals per team | FotMob shot map until 30 Nov 2026, ESPN's team totals after (see `xgSource`) |
+| `stats.bigChances`, `stats.xgot`, `stats.touchesInBox` | Big chances (scored or missed), xG on target, touches in the opposition box, per team | FotMob team stats; from ESPN (since 9 Dec 2026), big chances are the ones missed plus goals of 0.15 xG or more |
+| `xgSource` | Where `xg`, `stats`, `bangers` and `bigMisses` came from: `espn` or `fotmob` (missing before 9 Dec 2026: FotMob) | PrimeTime |
 | `strength` | Team strength 0–1 used for the "big match" factor: half the team's rank within its league's field, half the worldwide Elo scale (national teams: world Elo, 1400 = 0, 2100 = 1) | PrimeTime, from Elo + league table |
 | `stakes` | As above | ESPN standings |
 | `redsBy` | Red cards with the team that got them, `[{ min, side }]` (since football 19) | ESPN keyEvents |
 | `stoppage` | Stoppage time played in each half, `[first, second]` in minutes, from the "45'+3'" clocks (since football 19) | ESPN commentary |
 | `passes` | Passes per team `{ home, away }` (since football 19) | ESPN boxscore |
-| `bangers` | Minutes of great goals: from outside the box, or xG 0.05 or less with xG on target 0.6 or more (since football 19) | FotMob shot map |
-| `bigMisses` | Minutes of big chances not scored: xG 0.3 or more, penalties left out (since football 19) | FotMob shot map |
+| `bangers` | Minutes of great goals: from outside the box, or xG 0.05 or less with xG on target 0.6 or more (since football 19) | FotMob or ESPN shot xG |
+| `bigMisses` | Minutes of big chances not scored: xG 0.3 or more, penalties left out (since football 19) | FotMob or ESPN shot xG |
 
 ### Tennis extras
 

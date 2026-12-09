@@ -14,7 +14,7 @@ import { scoreF1, scoreQuali } from '../src/scoring/f1.mjs';
 import * as football from '../src/sources/espn-football.mjs';
 import * as tennis from '../src/sources/espn-tennis.mjs';
 import * as f1 from '../src/sources/openf1.mjs';
-import * as fotmob from '../src/sources/fotmob.mjs';
+import { xgFor } from '../src/sources/xg.mjs';
 import * as golf from '../src/sources/espn-golf.mjs';
 import { chancesOf, publishFootball, publishTennis, publishF1, upcomingFootball, upcomingTennis, upcomingGolf, lineupFields, trimFacts } from '../src/publish.mjs';
 import { loadData, saveData, warn, saver } from '../src/store.mjs';
@@ -73,8 +73,8 @@ async function liveFootball() {
       if (m.finished) {
         try {
           const summary = await football.fetchSummary(compKey, m.espnId);
-          const fm = await fotmob.fotmobFor(m); // optional; the full build tries again later if xG is missing
-          const matchFacts = { ...football.factsFromSummary(summary), stakes: old.stakes, xg: fm?.xg ?? null, stats: fm?.stats ?? null,
+          const fm = await xgFor(compKey, m, summary); // optional; the full build tries again later if xG is missing
+          const matchFacts = { ...football.factsFromSummary(summary), stakes: old.stakes, xg: fm?.xg ?? null, stats: fm?.stats ?? null, xgSource: fm?.source ?? null,
             strength: strengthOf(data.state.ratings, compKey, m.home, m.away) }; // ratings from the last full build, no fetch
           const scored = scoreFootball(matchFacts);
           save(publishFootball(comp, m, scored, { lineups: football.lineupsFromSummary(summary) ?? old.lineups, stakes: old.stakes }), scored, trimFacts(matchFacts));

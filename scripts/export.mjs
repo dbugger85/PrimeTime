@@ -30,6 +30,7 @@ const SRC = {
   espnRosters: 'ESPN match summary API: rosters',
   espnStandings: 'ESPN standings API (league table at kick-off), judged by PrimeTime (src/prematch.mjs)',
   fotmob: 'FotMob matchDetails API (www.fotmob.com/api/data/matchDetails): shot map and team stats',
+  espnXg: 'ESPN core API (sports.core.api.espn.com/.../plays and .../competitors/ID/statistics): every shot\'s xG and team stats; big chances = missed big chances plus goals of 0.15 xG or more',
   elo: 'Club Elo (clubelo.com) for clubs, World Football Elo (eloratings.net) for national teams',
   strength: 'PrimeTime (src/sources/ratings.mjs) from Elo plus league table points per game',
   espnTennis: 'ESPN tennis scoreboard API (site.api.espn.com/.../tennis/atp/scoreboard)',
@@ -122,6 +123,7 @@ function record({ ev, commit, reasons, result, facts, elo }) {
     if (ev.lineups) { r.lineups = ev.lineups; sources['lineups'] = SRC.espnRosters; }
     if (facts) {
       r.facts = facts;
+      const xgSrc = facts.xgSource === 'espn' ? SRC.espnXg : SRC.fotmob; // facts from before 2026-12-09 have no xgSource: FotMob
       Object.assign(sources, {
         'facts.goals': SRC.espnKeyEvents,
         'facts.odds': SRC.espnOdds,
@@ -137,18 +139,18 @@ function record({ ev, commit, reasons, result, facts, elo }) {
         'facts.extraTime': SRC.espnSummary,
         'facts.shootout': SRC.espnSummary,
         'facts.shootoutWinner': SRC.espnSummary,
-        'facts.xg': SRC.fotmob,
-        'facts.stats': SRC.fotmob,
+        'facts.xg': xgSrc,
+        'facts.stats': xgSrc,
         'facts.strength': SRC.strength,
         ...(facts.redsBy ? { 'facts.redsBy': SRC.espnKeyEvents } : {}),
         ...(facts.stoppage ? { 'facts.stoppage': SRC.espnCommentary } : {}),
         ...(facts.passes ? { 'facts.passes': SRC.espnBoxscore } : {}),
-        ...(facts.bangers ? { 'facts.bangers': SRC.fotmob } : {}),
-        ...(facts.bigMisses ? { 'facts.bigMisses': SRC.fotmob } : {}),
+        ...(facts.bangers ? { 'facts.bangers': xgSrc } : {}),
+        ...(facts.bigMisses ? { 'facts.bigMisses': xgSrc } : {}),
         ...(facts.stakes ? { 'facts.stakes': SRC.espnStandings } : {}),
       });
     }
-    if (ev.limited) r.limitedInfo = 'no xG from FotMob; scored from shot counts';
+    if (ev.limited) r.limitedInfo = 'no xG from ESPN or FotMob; scored from shot counts';
   } else if (ev.sport === 'tennis') {
     r.players = ev.players;
     r.draw = ev.draw;

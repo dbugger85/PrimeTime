@@ -46,7 +46,7 @@ You can install it on your phone's home screen like an app. Your settings stay o
 
 ## Free, and staying that way
 
-No ads, no tracking, no cookies, no account. There's no server: the page is a plain website on GitHub Pages, and your settings live only in your own browser. It updates itself every few minutes using free data from ESPN, FotMob, OpenF1, IBU and FIS, with no paid services and no API keys.
+No ads, no tracking, no cookies, no account. There's no server: the page is a plain website on GitHub Pages, and your settings live only in your own browser. It updates itself every few minutes using free data from ESPN, OpenF1, IBU and FIS, with no paid services and no API keys.
 
 ## Ideas and feedback
 
