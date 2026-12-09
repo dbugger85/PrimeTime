@@ -5403,5 +5403,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401915282": {
+   "comp": "uefa.champions",
+   "teams": [
+    "Slovan Bratislava",
+    "Shakhtar Donetsk"
+   ],
+   "played": [
+    5,
+    5
+   ],
+   "at": "2026-12-09T19:35:36.348Z"
+  }
+ }
 }
