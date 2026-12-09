@@ -5403,5 +5403,31 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401915367": {
+   "comp": "uefa.champions",
+   "teams": [
+    "Arsenal",
+    "Real Madrid"
+   ],
+   "played": [
+    5,
+    5
+   ],
+   "at": "2026-12-09T21:55:34.888Z"
+  },
+  "fb-401915366": {
+   "comp": "uefa.champions",
+   "teams": [
+    "PSV Eindhoven",
+    "Atlético Madrid"
+   ],
+   "played": [
+    5,
+    5
+   ],
+   "at": "2026-12-09T21:55:34.888Z"
+  }
+ }
 }
