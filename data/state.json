@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-10T15:06:54.886Z",
+ "lastFull": "2026-12-10T18:01:07.646Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -580,22 +580,6 @@
   "fb-401843480": {
    "code": "relegation",
    "start": "2026-11-09T18:00Z"
-  },
-  "fb-401843481": {
-   "code": "relegation",
-   "start": "2026-11-08T16:00Z"
-  },
-  "fb-401843479": {
-   "code": "relegation",
-   "start": "2026-11-08T16:00Z"
-  },
-  "fb-401843477": {
-   "code": "relegation",
-   "start": "2026-11-08T16:00Z"
-  },
-  "fb-401843482": {
-   "code": "title",
-   "start": "2026-11-08T16:00Z"
   },
   "fb-401861147": {
    "code": "group",
@@ -1375,10 +1359,6 @@
   },
   "fb-401915616": {
    "code": "top8",
-   "start": "2026-12-17T20:00Z"
-  },
-  "fb-401915613": {
-   "code": "playoff",
    "start": "2026-12-17T20:00Z"
   },
   "fb-401875016": {
@@ -2609,37 +2589,6 @@
   }
  },
  "links": {
-  "fb-401879240": {
-   "start": "2026-11-08T16:30Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/man-united-aston-villa/s26102987040911632",
-    "until": "2026-11-10T19:30:00.000Z"
-   }
-  },
-  "fb-401843481": {
-   "start": "2026-11-08T16:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/hamkam-sarpsborg-08-fz8xnkeq"
-   }
-  },
-  "fb-401843479": {
-   "start": "2026-11-08T16:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/lillestroem-aalesund-1b7x348x"
-   }
-  },
-  "fb-401843477": {
-   "start": "2026-11-08T16:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/sandefjord-molde-1aztghk9"
-   }
-  },
-  "fb-401843482": {
-   "start": "2026-11-08T16:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/viking-kfum-oslo-j6jhdyjt"
-   }
-  },
   "fb-401843475": {
    "start": "2026-11-08T18:15Z",
    "tv2play": {
@@ -4220,6 +4169,7 @@
     "AS Monaco": 3,
     "Brighton & Hove Albion": 2.5,
     "Sint-Truidense": 2.5,
+    "Universitatea Craiova": 2,
     "Ajax Amsterdam": 2.25,
     "Panathinaikos": 2.25,
     "FC Lugano": 2.25,
@@ -4231,7 +4181,6 @@
     "F.C. København": 1.75,
     "SK Brann": 1.75,
     "Atalanta": 1.75,
-    "Universitatea Craiova": 1.75,
     "Hajduk Split": 1.5,
     "AGF": 1.25,
     "Jablonec": 1.25,
@@ -4239,7 +4188,7 @@
     "FC Nordsjælland": 1.25,
     "Egnatia": 1.25,
     "KAA Gent": 1.25,
-    "Kairat Almaty": 1.25,
+    "Kairat Almaty": 1,
     "Iberia 1999": 1,
     "FC Midtjylland": 1,
     "Borac Banja Luka": 0.75,
@@ -5195,6 +5144,11 @@
    "start": "2026-12-12T11:15:00.000Z",
    "disc": "PU",
    "name": "Women's 10 km pursuit"
+  },
+  "BT2627SWRLCP03SMSP": {
+   "start": "2026-12-11T13:15:00.000Z",
+   "disc": "SP",
+   "name": "Men's 10 km sprint"
   }
  },
  "golfSkip": [
