@@ -5374,5 +5374,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401915737": {
+   "comp": "uefa.europa.conf",
+   "teams": [
+    "Kairat Almaty",
+    "Universitatea Craiova"
+   ],
+   "played": [
+    4,
+    4
+   ],
+   "at": "2026-12-10T17:20:41.300Z"
+  }
+ }
 }
