@@ -21,7 +21,7 @@ Football is scored on **four pillars**. Each one gets its own score from 0 to 10
 - Expected goals (xG): the quality of every shot. Nothing under 1.5 xG in total, full points at 4.0.
 - Big chances, shots that tested the keeper (xG on target), and touches in the opposition box.
 - Near misses: shots off the post or bar, goals ruled out by VAR, penalties.
-- Without xG data, shots on target and the number of shots stand in. The card then says "limited info".
+- Without xG data, shots on target and the number of shots stand in. The card then says "limited info". That's the case for Eliteserien and most national-team matches, which have no xG in our free data.
 
 **Tempo: how the match flowed.**
 - End to end: both teams attacking about equally, by shots, rather than one-way traffic.

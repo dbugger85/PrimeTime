@@ -186,3 +186,11 @@ Planned with Fable (two rounds); the owner rejected "one card, rated after it's 
 - **Notifications, explicit wording (the owner's choice):** "Round 3 is starting", "The last group is reaching the back nine", "The RSM Classic: tight at the top, good time to tune in", "Hovland is in contention" (the last one only for phones at level 2+). The push helper will store a favorite player per phone for that.
 - **Build all five pieces** (the owner): schedule cards, tension, favorites and leaderboard, the replay rating, notifications. Fix the known e2e failure first so the new e2e steps run.
 - **ESPN traps** found in the real data: the scoreboard's tee times have the wrong time zone (use the leaderboard's ISO `teeTime`); `score` includes playoff holes (sum rounds 1–4 for the margin); Monday playoffs move `endDate` and add a phantom `period: 402`; `STATUS_PLAY_COMPLETE` (between rounds) also says `completed: true`, only `STATUS_FINAL` means over; placeholder start times `T04:00Z` with `timeValid: false`.
+
+## Later decisions (2026-12-09): xG from ESPN after FotMob closed
+The owner noticed every card said "limited info: no xG". FotMob had answered `401 Unauthorized` to scripts since 2026-12-01 (every match from 1 to 8 December was scored from shot counts).
+- **Don't get around FotMob's lock** (like IBU in November): it's treated as closed on purpose. FotMob stays as a fallback in case it opens again.
+- **xG from ESPN's core API** (the owner: "Build it!"): the same free, keyless ESPN data PrimeTime already uses, with Opta's xG per shot and per team, xG on target, big chances missed and box touches. Back-tested on 52 November matches against FotMob: scores moved 0.01 on average, at most 0.1. Big chances = missed big chances plus goals of 0.15 xG or more (fits FotMob's totals best).
+- **Accepted:** Eliteserien and most national-team matches have no xG on ESPN, so they stay "limited info: no xG" (Eliteserien's season was over by then). Rejected: Understat (top 5 leagues only), Sofascore and other sites that block scripts.
+- **Catch-up:** the matches since 30 November were re-scored once with xG (89 of 97; the 8 left are Eliteserien). Pushed and live the same day.
+- **The e2e "no numbers in the hints" check** now allows the digit in "Top-4 race" and "Top-8 race" (the Champions League label tripped it); it still catches odds and percentages.
