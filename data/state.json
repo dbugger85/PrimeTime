@@ -5328,5 +5328,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401915487": {
+   "comp": "uefa.europa",
+   "teams": [
+    "NK Celje",
+    "Olympiacos"
+   ],
+   "played": [
+    5,
+    5
+   ],
+   "at": "2026-12-10T19:35:37.108Z"
+  }
+ }
 }
