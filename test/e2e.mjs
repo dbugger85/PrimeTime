@@ -276,7 +276,8 @@ try {
     await page.click('#sports [data-sport="football"]');
     const hints = await page.$$eval('.card.soon .sub:not([hidden])', (els) => els.map((e) => e.textContent));
     assert.ok(hints.every((t) => /^(Title race|Relegation battle|Top-4 race|Top-8 race|European spots|Play-off spots|Top of the group|Qualifying race|Looks even on paper|Could be lively|Looks one-sided|Promising|Could be quiet)/.test(t)), `odd hint: ${hints}`);
-    assert.doesNotMatch(hints.join(' '), /\d|%/, 'no numbers in the hints');
+    // No odds or percentages; the digit in the race names "Top-4 race" and "Top-8 race" is fine.
+    assert.doesNotMatch(hints.join(' ').replace(/\bTop-[48] race\b/g, ''), /\d|%/, 'no numbers in the hints');
     if (hints.length) {
       await page.$eval('.card.soon:has(.sub:not([hidden]))', (e) => e.scrollIntoView({ block: 'start' }));
       await page.screenshot({ path: `${shots}/upcoming-hints.png` });
