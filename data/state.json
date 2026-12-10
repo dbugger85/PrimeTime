@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-10T18:01:07.646Z",
+ "lastFull": "2026-12-10T20:55:33.605Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -1333,10 +1333,6 @@
    "code": "title",
    "start": "2026-12-05T12:30Z"
   },
-  "fb-401915626": {
-   "code": "playoff",
-   "start": "2026-12-17T20:00Z"
-  },
   "fb-401915614": {
    "code": "playoff",
    "start": "2026-12-17T20:00Z"
@@ -1347,18 +1343,6 @@
   },
   "fb-401915730": {
    "code": "playoff",
-   "start": "2026-12-17T20:00Z"
-  },
-  "fb-401915621": {
-   "code": "playoff",
-   "start": "2026-12-17T20:00Z"
-  },
-  "fb-401915618": {
-   "code": "playoff",
-   "start": "2026-12-17T20:00Z"
-  },
-  "fb-401915616": {
-   "code": "top8",
    "start": "2026-12-17T20:00Z"
   },
   "fb-401875016": {
@@ -2589,12 +2573,6 @@
   }
  },
  "links": {
-  "fb-401843475": {
-   "start": "2026-11-08T18:15Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/fredrikstad-brann-wf4ebtsf"
-   }
-  },
   "fb-401861146": {
    "start": "2026-11-12T17:00Z",
    "tv2play": {
@@ -4128,80 +4106,80 @@
     "Preston North End": 0.7
    },
    "uefa.europa": {
+    "Juventus": 2.6666666666666665,
     "AFC Bournemouth": 3,
-    "Juventus": 2.6,
     "Ferencvaros": 2.6,
+    "NEC Nijmegen": 2.1666666666666665,
     "Bayer Leverkusen": 2.4,
     "Benfica": 2.4,
+    "AZ Alkmaar": 2,
     "Union St.-Gilloise": 2.2,
+    "Olympiacos": 1.8333333333333333,
+    "TSG Hoffenheim": 1.6666666666666667,
     "Besiktas": 2,
-    "NEC Nijmegen": 2,
-    "Olympiacos": 2,
-    "AZ Alkmaar": 1.8,
-    "Anderlecht": 1.8,
-    "Crystal Palace": 1.6,
+    "Crystal Palace": 1.5,
+    "Anderlecht": 1.5,
+    "Stade Rennais": 1.5,
+    "Celtic": 1.5,
     "Sunderland": 1.6,
     "Lyon": 1.6,
-    "TSG Hoffenheim": 1.4,
     "Levski Sofia": 1.4,
-    "Dinamo Zagreb": 1.4,
+    "Dinamo Zagreb": 1.1666666666666667,
     "RB Salzburg": 1.4,
+    "Marseille": 1.1666666666666667,
     "Viktoria Plzen": 1.2,
     "AC Milan": 1.2,
     "OFI Crete": 1.2,
-    "Stade Rennais": 1.2,
     "Torreense": 1.2,
-    "Marseille": 1.2,
-    "Celtic": 1.2,
-    "Omonia Nicosia": 1.2,
-    "Real Sociedad": 1,
     "NK Celje": 1,
+    "Omonia Nicosia": 1,
+    "Real Sociedad": 1,
+    "Jagiellonia Bialystok": 0.8333333333333334,
     "Sparta Prague": 0.8,
-    "Jagiellonia Bialystok": 0.8,
-    "SK Sturm Graz": 0.8,
-    "Celta Vigo": 0.6,
+    "Celta Vigo": 0.6666666666666666,
+    "SK Sturm Graz": 0.6666666666666666,
     "Lillestrom": 0.4,
     "Lech Poznan": 0.4,
-    "Hapoel Be'er": 0.2,
+    "Hapoel Be'er": 0.16666666666666666,
     "Ararat-Armenia": 0
    },
    "uefa.europa.conf": {
     "AS Monaco": 3,
+    "Trabzonspor": 2.4,
+    "SC Freiburg": 2.4,
     "Brighton & Hove Albion": 2.5,
+    "Atalanta": 2,
+    "FC Lugano": 2,
     "Sint-Truidense": 2.5,
     "Universitatea Craiova": 2,
+    "SK Brann": 2,
     "Ajax Amsterdam": 2.25,
-    "Panathinaikos": 2.25,
-    "FC Lugano": 2.25,
     "FC Twente": 2.25,
-    "Trabzonspor": 2.25,
-    "SC Freiburg": 2.25,
-    "Braga": 1.75,
+    "Panathinaikos": 1.8,
+    "F.C. København": 1.6,
+    "Red Star Belgrade": 1.6,
     "Mjällby AIF": 1.75,
-    "F.C. København": 1.75,
-    "SK Brann": 1.75,
-    "Atalanta": 1.75,
+    "Braga": 1.4,
+    "FC Midtjylland": 1.4,
     "Hajduk Split": 1.5,
     "AGF": 1.25,
-    "Jablonec": 1.25,
-    "Red Star Belgrade": 1.25,
     "FC Nordsjælland": 1.25,
+    "Jablonec": 1,
     "Egnatia": 1.25,
     "KAA Gent": 1.25,
     "Kairat Almaty": 1,
-    "Iberia 1999": 1,
-    "FC Midtjylland": 1,
+    "Getafe": 0.8,
+    "CSKA Sofia": 0.8,
+    "Iberia 1999": 0.8,
     "Borac Banja Luka": 0.75,
-    "Riga FC": 0.75,
-    "Inter D'Escaldes": 0.75,
-    "Lincoln Red Imps": 0.75,
     "FC Thun": 0.75,
+    "Inter D'Escaldes": 0.6,
+    "Riga FC": 0.6,
+    "Lincoln Red Imps": 0.6,
     "Kauno Zalgiris": 0.75,
-    "CSKA Sofia": 0.25,
     "Heart of Midlothian": 0.25,
-    "Getafe": 0.25,
     "Pafos": 0.25,
-    "KuPS Kuopio": 0.25
+    "KuPS Kuopio": 0.2
    }
   },
   "clubSeed": "2026-09-27",
