@@ -5306,19 +5306,5 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1,
- "tablesPending": {
-  "fb-401915490": {
-   "comp": "uefa.europa",
-   "teams": [
-    "Real Sociedad",
-    "Torreense"
-   ],
-   "played": [
-    5,
-    5
-   ],
-   "at": "2026-12-10T21:55:34.899Z"
-  }
- }
+ "espnXg": 1
 }
