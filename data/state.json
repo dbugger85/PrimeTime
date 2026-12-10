@@ -5330,17 +5330,41 @@
  "xgRedo": [],
  "espnXg": 1,
  "tablesPending": {
-  "fb-401915487": {
-   "comp": "uefa.europa",
+  "fb-401915799": {
+   "comp": "uefa.europa.conf",
    "teams": [
-    "NK Celje",
-    "Olympiacos"
+    "Iberia 1999",
+    "Red Star Belgrade"
    ],
    "played": [
-    5,
-    5
+    4,
+    4
    ],
-   "at": "2026-12-10T19:35:37.108Z"
+   "at": "2026-12-10T19:40:40.281Z"
+  },
+  "fb-401915735": {
+   "comp": "uefa.europa.conf",
+   "teams": [
+    "KuPS Kuopio",
+    "CSKA Sofia"
+   ],
+   "played": [
+    4,
+    4
+   ],
+   "at": "2026-12-10T19:40:40.281Z"
+  },
+  "fb-401915796": {
+   "comp": "uefa.europa.conf",
+   "teams": [
+    "Trabzonspor",
+    "Jablonec"
+   ],
+   "played": [
+    4,
+    4
+   ],
+   "at": "2026-12-10T19:40:40.281Z"
   }
  }
 }
