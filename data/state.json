@@ -5297,5 +5297,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401884704": {
+   "comp": "ger.1",
+   "teams": [
+    "Hamburg SV",
+    "Schalke 04"
+   ],
+   "played": [
+    12,
+    12
+   ],
+   "at": "2026-12-11T21:25:31.976Z"
+  }
+ }
 }
