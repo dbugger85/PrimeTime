@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-11T14:10:43.881Z",
+ "lastFull": "2026-12-11T17:01:24.600Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -5123,6 +5123,11 @@
    "start": "2026-12-11T13:15:00.000Z",
    "disc": "SP",
    "name": "Men's 10 km sprint"
+  },
+  "BT2627SWRLCP03SMPU": {
+   "start": "2026-12-12T13:45:00.000Z",
+   "disc": "PU",
+   "name": "Men's 12.5 km pursuit"
   }
  },
  "golfSkip": [
