@@ -5349,5 +5349,43 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401880094": {
+   "comp": "eng.2",
+   "teams": [
+    "Preston North End",
+    "Middlesbrough"
+   ],
+   "played": [
+    20,
+    20
+   ],
+   "at": "2026-12-12T14:25:32.082Z"
+  },
+  "fb-401880093": {
+   "comp": "eng.2",
+   "teams": [
+    "Queens Park Rangers",
+    "Watford"
+   ],
+   "played": [
+    20,
+    20
+   ],
+   "at": "2026-12-12T14:25:32.082Z"
+  },
+  "fb-401880091": {
+   "comp": "eng.2",
+   "teams": [
+    "Stoke City",
+    "West Bromwich Albion"
+   ],
+   "played": [
+    20,
+    20
+   ],
+   "at": "2026-12-12T14:25:32.082Z"
+  }
+ }
 }
