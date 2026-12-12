@@ -5349,19 +5349,5 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1,
- "tablesPending": {
-  "fb-401874820": {
-   "comp": "ita.1",
-   "teams": [
-    "Cagliari",
-    "Venezia"
-   ],
-   "played": [
-    14,
-    14
-   ],
-   "at": "2026-12-12T15:50:41.732Z"
-  }
- }
+ "espnXg": 1
 }
