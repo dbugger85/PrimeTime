@@ -5349,5 +5349,67 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401880100": {
+   "comp": "eng.2",
+   "teams": [
+    "Blackburn Rovers",
+    "Derby County"
+   ],
+   "played": [
+    20,
+    20
+   ],
+   "at": "2026-12-12T16:55:32.473Z"
+  },
+  "fb-401880098": {
+   "comp": "eng.2",
+   "teams": [
+    "Cardiff City",
+    "Southampton"
+   ],
+   "played": [
+    20,
+    20
+   ],
+   "at": "2026-12-12T16:55:32.473Z"
+  },
+  "fb-401880095": {
+   "comp": "eng.2",
+   "teams": [
+    "Portsmouth",
+    "Birmingham City"
+   ],
+   "played": [
+    20,
+    20
+   ],
+   "at": "2026-12-12T16:55:32.473Z"
+  },
+  "fb-401880090": {
+   "comp": "eng.2",
+   "teams": [
+    "West Ham United",
+    "Bristol City"
+   ],
+   "played": [
+    20,
+    20
+   ],
+   "at": "2026-12-12T16:55:32.473Z"
+  },
+  "fb-401880089": {
+   "comp": "eng.2",
+   "teams": [
+    "Wolverhampton Wanderers",
+    "Millwall"
+   ],
+   "played": [
+    20,
+    20
+   ],
+   "at": "2026-12-12T16:55:32.473Z"
+  }
+ }
 }
