@@ -5361,5 +5361,31 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401882770": {
+   "comp": "esp.1",
+   "teams": [
+    "Málaga",
+    "Barcelona"
+   ],
+   "played": [
+    15,
+    16
+   ],
+   "at": "2026-12-12T19:25:40.863Z"
+  },
+  "fb-401884705": {
+   "comp": "ger.1",
+   "teams": [
+    "Borussia Mönchengladbach",
+    "Eintracht Frankfurt"
+   ],
+   "played": [
+    12,
+    12
+   ],
+   "at": "2026-12-12T19:25:40.863Z"
+  }
+ }
 }
