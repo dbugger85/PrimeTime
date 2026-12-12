@@ -5361,5 +5361,31 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401874821": {
+   "comp": "ita.1",
+   "teams": [
+    "Como",
+    "Bologna"
+   ],
+   "played": [
+    14,
+    14
+   ],
+   "at": "2026-12-12T21:40:56.200Z"
+  },
+  "fb-401876373": {
+   "comp": "fra.1",
+   "teams": [
+    "Le Havre AC",
+    "Le Mans"
+   ],
+   "played": [
+    13,
+    13
+   ],
+   "at": "2026-12-12T21:40:56.200Z"
+  }
+ }
 }
