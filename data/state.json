@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-12T18:55:30.891Z",
+ "lastFull": "2026-12-12T21:45:47.950Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -3969,12 +3969,12 @@
   "ppg": {
    "eng.1": {
     "Arsenal": 2.2142857142857144,
-    "Manchester City": 1.9285714285714286,
+    "Manchester City": 1.8666666666666667,
     "Liverpool": 1.7333333333333334,
     "Brentford": 1.6666666666666667,
     "Brighton & Hove Albion": 1.7142857142857142,
     "Leeds United": 1.6,
-    "Chelsea": 1.5714285714285714,
+    "Chelsea": 1.5333333333333334,
     "AFC Bournemouth": 1.5714285714285714,
     "Newcastle United": 1.4666666666666666,
     "Hull City": 1.5,
@@ -4046,7 +4046,7 @@
     "IK Start": 0.8620689655172413
    },
    "esp.1": {
-    "Barcelona": 2.8125,
+    "Barcelona": 2.823529411764706,
     "Real Madrid": 2.3125,
     "Atlético Madrid": 2.125,
     "Real Betis": 2,
@@ -4065,7 +4065,7 @@
     "Levante": 0.8125,
     "Getafe": 0.8666666666666667,
     "Elche": 0.75,
-    "Málaga": 0.3333333333333333
+    "Málaga": 0.3125
    },
    "ger.1": {
     "Borussia Dortmund": 2.3076923076923075,
@@ -4073,9 +4073,9 @@
     "Bayer Leverkusen": 2.0833333333333335,
     "SC Freiburg": 2,
     "RB Leipzig": 1.6923076923076923,
+    "Eintracht Frankfurt": 1.5384615384615385,
     "Werder Bremen": 1.5833333333333333,
     "SV Elversberg": 1.4615384615384615,
-    "Eintracht Frankfurt": 1.5833333333333333,
     "FC Augsburg": 1.3846153846153846,
     "VfB Stuttgart": 1.3076923076923077,
     "FC Cologne": 1.2307692307692308,
@@ -4085,27 +4085,27 @@
     "TSG Hoffenheim": 1.0833333333333333,
     "Schalke 04": 0.7692307692307693,
     "1. FC Union Berlin": 0.5384615384615384,
-    "Borussia Mönchengladbach": 0.4166666666666667
+    "Borussia Mönchengladbach": 0.46153846153846156
    },
    "ita.1": {
     "Lazio": 2.5714285714285716,
     "AS Roma": 2.357142857142857,
     "Internazionale": 2.357142857142857,
     "AC Milan": 2.357142857142857,
-    "Como": 2.0714285714285716,
+    "Como": 2.1333333333333333,
     "Frosinone": 1.8,
     "Juventus": 1.7142857142857142,
-    "Bologna": 1.5714285714285714,
+    "Bologna": 1.4666666666666666,
     "Napoli": 1.3571428571428572,
     "Atalanta": 1.3571428571428572,
     "Genoa": 1.2142857142857142,
     "Cagliari": 1.1333333333333333,
     "Torino": 1.0714285714285714,
     "Monza": 0.9285714285714286,
-    "Lecce": 0.9285714285714286,
+    "Lecce": 0.8666666666666667,
     "Fiorentina": 0.8571428571428571,
+    "Sassuolo": 0.8,
     "Venezia": 0.7333333333333333,
-    "Sassuolo": 0.6428571428571429,
     "Udinese": 0.6,
     "Parma": 0.5714285714285714
    },
@@ -4116,18 +4116,18 @@
     "Lyon": 1.7692307692307692,
     "AS Monaco": 1.7692307692307692,
     "Lille": 1.6923076923076923,
-    "Brest": 1.6153846153846154,
-    "Nice": 1.5384615384615385,
+    "Brest": 1.5,
+    "Lens": 1.4285714285714286,
+    "Nice": 1.4285714285714286,
     "Stade Rennais": 1.5384615384615385,
     "Lorient": 1.4615384615384615,
     "Toulouse": 1.2857142857142858,
-    "Lens": 1.3076923076923077,
-    "Le Mans": 1.1538461538461537,
-    "Strasbourg": 1,
+    "Le Mans": 1.0714285714285714,
+    "Troyes": 1,
+    "Strasbourg": 0.9285714285714286,
     "AJ Auxerre": 0.9285714285714286,
-    "Troyes": 0.8461538461538461,
-    "Angers": 0.6153846153846154,
-    "Le Havre AC": 0.38461538461538464
+    "Angers": 0.7857142857142857,
+    "Le Havre AC": 0.5714285714285714
    },
    "eng.2": {
     "Middlesbrough": 2,
@@ -5361,31 +5361,5 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1,
- "tablesPending": {
-  "fb-401874821": {
-   "comp": "ita.1",
-   "teams": [
-    "Como",
-    "Bologna"
-   ],
-   "played": [
-    14,
-    14
-   ],
-   "at": "2026-12-12T21:40:56.200Z"
-  },
-  "fb-401876373": {
-   "comp": "fra.1",
-   "teams": [
-    "Le Havre AC",
-    "Le Mans"
-   ],
-   "played": [
-    13,
-    13
-   ],
-   "at": "2026-12-12T21:40:56.200Z"
-  }
- }
+ "espnXg": 1
 }
