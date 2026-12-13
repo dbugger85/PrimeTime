@@ -5388,5 +5388,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401875028": {
+   "comp": "ita.1",
+   "teams": [
+    "Napoli",
+    "AC Milan"
+   ],
+   "played": [
+    14,
+    14
+   ],
+   "at": "2026-12-13T21:40:38.104Z"
+  }
+ }
 }
