@@ -5388,5 +5388,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401882769": {
+   "comp": "esp.1",
+   "teams": [
+    "Real Madrid",
+    "Osasuna"
+   ],
+   "played": [
+    16,
+    15
+   ],
+   "at": "2026-12-13T21:55:31.299Z"
+  }
+ }
 }
