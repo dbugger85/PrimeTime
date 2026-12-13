@@ -5373,19 +5373,5 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1,
- "tablesPending": {
-  "fb-401884702": {
-   "comp": "ger.1",
-   "teams": [
-    "Werder Bremen",
-    "Bayer Leverkusen"
-   ],
-   "played": [
-    12,
-    12
-   ],
-   "at": "2026-12-13T20:25:30.470Z"
-  }
- }
+ "espnXg": 1
 }
