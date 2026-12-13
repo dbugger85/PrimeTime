@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-13T09:15:45.155Z",
+ "lastFull": "2026-12-13T12:10:39.849Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -5197,6 +5197,11 @@
    "start": "2026-12-13T11:15:00.000Z",
    "disc": "MS",
    "name": "Women's 12.5 km mass start"
+  },
+  "BT2627SWRLCP03SMMS": {
+   "start": "2026-12-13T13:45:00.000Z",
+   "disc": "MS",
+   "name": "Men's 15 km mass start"
   }
  },
  "golfSkip": [
