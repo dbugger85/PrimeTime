@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-13T20:45:37.221Z",
+ "lastFull": "2026-12-13T23:40:44.626Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -4003,8 +4003,8 @@
     "Fulham": 0.8666666666666667,
     "Sunderland": 0.8666666666666667,
     "Ipswich Town": 0.8,
-    "Manchester United": 0.7857142857142857,
-    "Crystal Palace": 0.5714285714285714
+    "Manchester United": 0.7333333333333333,
+    "Crystal Palace": 0.7333333333333333
    },
    "uefa.champions": {
     "Real Madrid": 3,
@@ -4064,7 +4064,7 @@
    },
    "esp.1": {
     "Barcelona": 2.823529411764706,
-    "Real Madrid": 2.3125,
+    "Real Madrid": 2.3529411764705883,
     "Atlético Madrid": 2.0588235294117645,
     "Real Betis": 1.9375,
     "Sevilla": 1.625,
@@ -4074,7 +4074,7 @@
     "Alavés": 1.3125,
     "Racing Santander": 1.3125,
     "Deportivo": 1.1875,
-    "Osasuna": 1.2666666666666666,
+    "Osasuna": 1.1875,
     "Rayo Vallecano": 1.125,
     "Espanyol": 1.1333333333333333,
     "Valencia": 1.0625,
@@ -4107,13 +4107,13 @@
    "ita.1": {
     "Lazio": 2.6,
     "Internazionale": 2.2666666666666666,
-    "AC Milan": 2.357142857142857,
+    "AC Milan": 2.2666666666666666,
     "AS Roma": 2.2,
     "Como": 2.1333333333333333,
     "Frosinone": 1.8,
     "Juventus": 1.7142857142857142,
     "Bologna": 1.4666666666666666,
-    "Napoli": 1.3571428571428572,
+    "Napoli": 1.3333333333333333,
     "Atalanta": 1.3571428571428572,
     "Genoa": 1.2142857142857142,
     "Cagliari": 1.1333333333333333,
@@ -4128,9 +4128,9 @@
    },
    "fra.1": {
     "Paris Saint-Germain": 2.5,
-    "Marseille": 1.8461538461538463,
+    "Marseille": 1.9285714285714286,
     "Paris FC": 1.7142857142857142,
-    "Lyon": 1.7692307692307692,
+    "Lyon": 1.6428571428571428,
     "AS Monaco": 1.6428571428571428,
     "Stade Rennais": 1.6428571428571428,
     "Lille": 1.5714285714285714,
