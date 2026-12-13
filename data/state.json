@@ -5381,31 +5381,5 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1,
- "tablesPending": {
-  "fb-401878745": {
-   "comp": "eng.1",
-   "teams": [
-    "Brighton & Hove Albion",
-    "Everton"
-   ],
-   "played": [
-    14,
-    14
-   ],
-   "at": "2026-12-13T15:55:39.475Z"
-  },
-  "fb-401874766": {
-   "comp": "ita.1",
-   "teams": [
-    "Internazionale",
-    "Torino"
-   ],
-   "played": [
-    14,
-    14
-   ],
-   "at": "2026-12-13T15:55:39.475Z"
-  }
- }
+ "espnXg": 1
 }
