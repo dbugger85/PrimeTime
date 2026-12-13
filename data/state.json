@@ -5373,55 +5373,5 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1,
- "tablesPending": {
-  "fb-401843513": {
-   "comp": "nor.1",
-   "teams": [
-    "IK Start",
-    "Kristiansund BK"
-   ],
-   "played": [
-    29,
-    29
-   ],
-   "at": "2026-12-13T17:55:32.917Z"
-  },
-  "fb-401843514": {
-   "comp": "nor.1",
-   "teams": [
-    "Lillestrom",
-    "Tromso"
-   ],
-   "played": [
-    29,
-    29
-   ],
-   "at": "2026-12-13T17:55:32.917Z"
-  },
-  "fb-401843511": {
-   "comp": "nor.1",
-   "teams": [
-    "Rosenborg",
-    "KFUM Oslo"
-   ],
-   "played": [
-    29,
-    29
-   ],
-   "at": "2026-12-13T17:55:32.917Z"
-  },
-  "fb-401843508": {
-   "comp": "nor.1",
-   "teams": [
-    "SK Brann",
-    "Aalesund"
-   ],
-   "played": [
-    29,
-    29
-   ],
-   "at": "2026-12-13T17:55:32.917Z"
-  }
- }
+ "espnXg": 1
 }
