@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-13T17:55:32.917Z",
+ "lastFull": "2026-12-13T20:45:37.221Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -1579,10 +1579,6 @@
    "code": "title",
    "start": "2026-12-26T15:00Z"
   },
-  "fb-401879203": {
-   "code": "europe",
-   "start": "2026-12-19T12:30Z"
-  },
   "fb-401880088": {
    "code": "title",
    "start": "2026-12-19T12:30Z"
@@ -1598,6 +1594,18 @@
   "fb-401878735": {
    "code": "title",
    "start": "2026-12-27T19:00Z"
+  },
+  "fb-401879202": {
+   "code": "europe",
+   "start": "2026-12-21T20:00Z"
+  },
+  "fb-401878737": {
+   "code": "europe",
+   "start": "2026-12-26T12:30Z"
+  },
+  "fb-401884692": {
+   "code": "relegation",
+   "start": "2026-12-19T14:30Z"
   }
  },
  "calTeams": {
@@ -3697,6 +3705,13 @@
     "url": "https://viaplay.no/sport/fotball/premier-league/man-city-hull/s26120803474185064",
     "until": "2026-12-21T17:55:00.000Z"
    }
+  },
+  "fb-401878740": {
+   "start": "2026-12-19T15:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/bournemouth-coventry/s26120828653593207",
+    "until": "2026-12-21T17:30:00.000Z"
+   }
   }
  },
  "ratings": {
@@ -3977,14 +3992,14 @@
     "Brentford": 1.6666666666666667,
     "Leeds United": 1.6,
     "Chelsea": 1.5333333333333334,
+    "Aston Villa": 1.4666666666666666,
     "Newcastle United": 1.4666666666666666,
     "AFC Bournemouth": 1.4666666666666666,
     "Hull City": 1.5,
     "Tottenham Hotspur": 1.4285714285714286,
-    "Aston Villa": 1.3571428571428572,
     "Everton": 1.2,
     "Nottingham Forest": 1,
-    "Coventry City": 1.0714285714285714,
+    "Coventry City": 1,
     "Fulham": 0.8666666666666667,
     "Sunderland": 0.8666666666666667,
     "Ipswich Town": 0.8,
@@ -4030,22 +4045,22 @@
     "Slovan Bratislava": 0
    },
    "nor.1": {
-    "Bodo/Glimt": 2.4482758620689653,
-    "Viking FK": 2.3448275862068964,
-    "Rosenborg": 1.7586206896551724,
-    "Lillestrom": 1.7586206896551724,
-    "Tromso": 1.6206896551724137,
-    "Molde": 1.5172413793103448,
-    "SK Brann": 1.3448275862068966,
-    "Sarpsborg FK": 1.1724137931034482,
-    "Fredrikstad": 1.1724137931034482,
-    "KFUM Oslo": 1.1724137931034482,
-    "Vålerenga": 1.1379310344827587,
-    "Hamarkameratene": 1.103448275862069,
-    "Sandefjord": 1.0689655172413792,
-    "Kristiansund BK": 1.0344827586206897,
-    "Aalesund": 0.8620689655172413,
-    "IK Start": 0.8620689655172413
+    "Bodo/Glimt": 2.466666666666667,
+    "Viking FK": 2.3666666666666667,
+    "Rosenborg": 1.8,
+    "Lillestrom": 1.7,
+    "Tromso": 1.6666666666666667,
+    "Molde": 1.5,
+    "SK Brann": 1.3,
+    "Fredrikstad": 1.1666666666666667,
+    "Sandefjord": 1.1333333333333333,
+    "Sarpsborg FK": 1.1333333333333333,
+    "KFUM Oslo": 1.1333333333333333,
+    "Vålerenga": 1.1,
+    "Kristiansund BK": 1.1,
+    "Hamarkameratene": 1.0666666666666667,
+    "Aalesund": 0.9333333333333333,
+    "IK Start": 0.8333333333333334
    },
    "esp.1": {
     "Barcelona": 2.823529411764706,
@@ -4053,9 +4068,9 @@
     "Atlético Madrid": 2.0588235294117645,
     "Real Betis": 1.9375,
     "Sevilla": 1.625,
+    "Real Sociedad": 1.4705882352941178,
     "Athletic Club": 1.5,
     "Villarreal": 1.5,
-    "Real Sociedad": 1.375,
     "Alavés": 1.3125,
     "Racing Santander": 1.3125,
     "Deportivo": 1.1875,
@@ -4065,26 +4080,26 @@
     "Valencia": 1.0625,
     "Celta Vigo": 0.8666666666666667,
     "Levante": 0.8125,
-    "Getafe": 0.8666666666666667,
+    "Getafe": 0.8125,
     "Elche": 0.75,
     "Málaga": 0.3125
    },
    "ger.1": {
     "Borussia Dortmund": 2.3076923076923075,
+    "Bayer Leverkusen": 2.1538461538461537,
     "SC Freiburg": 2.076923076923077,
-    "Bayern Munich": 2.1666666666666665,
-    "Bayer Leverkusen": 2.0833333333333335,
+    "Bayern Munich": 2,
     "RB Leipzig": 1.6923076923076923,
     "Eintracht Frankfurt": 1.5384615384615385,
-    "Werder Bremen": 1.5833333333333333,
+    "Werder Bremen": 1.4615384615384615,
     "SV Elversberg": 1.4615384615384615,
     "FC Augsburg": 1.3846153846153846,
     "VfB Stuttgart": 1.3076923076923077,
     "FC Cologne": 1.2307692307692308,
     "Mainz": 1.2307692307692308,
+    "TSG Hoffenheim": 1.2307692307692308,
     "Hamburg SV": 1.2307692307692308,
     "SC Paderborn 07": 1,
-    "TSG Hoffenheim": 1.0833333333333333,
     "Schalke 04": 0.7692307692307693,
     "1. FC Union Berlin": 0.5384615384615384,
     "Borussia Mönchengladbach": 0.46153846153846156
@@ -4105,24 +4120,24 @@
     "Torino": 1.0666666666666667,
     "Monza": 0.9285714285714286,
     "Lecce": 0.8666666666666667,
-    "Fiorentina": 0.8571428571428571,
+    "Fiorentina": 0.8,
     "Sassuolo": 0.8,
+    "Parma": 0.7333333333333333,
     "Venezia": 0.7333333333333333,
-    "Udinese": 0.6,
-    "Parma": 0.5714285714285714
+    "Udinese": 0.6
    },
    "fra.1": {
     "Paris Saint-Germain": 2.5,
     "Marseille": 1.8461538461538463,
     "Paris FC": 1.7142857142857142,
     "Lyon": 1.7692307692307692,
-    "AS Monaco": 1.7692307692307692,
+    "AS Monaco": 1.6428571428571428,
+    "Stade Rennais": 1.6428571428571428,
     "Lille": 1.5714285714285714,
     "Lorient": 1.5714285714285714,
     "Brest": 1.5,
     "Lens": 1.4285714285714286,
     "Nice": 1.4285714285714286,
-    "Stade Rennais": 1.5384615384615385,
     "Toulouse": 1.2857142857142858,
     "Le Mans": 1.0714285714285714,
     "Troyes": 1,
