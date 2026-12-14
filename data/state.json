@@ -5367,5 +5367,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401882772": {
+   "comp": "esp.1",
+   "teams": [
+    "Espanyol",
+    "Celta Vigo"
+   ],
+   "played": [
+    15,
+    15
+   ],
+   "at": "2026-12-14T22:01:07.646Z"
+  }
+ }
 }
