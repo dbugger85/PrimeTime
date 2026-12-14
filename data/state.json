@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-14T19:45:41.224Z",
+ "lastFull": "2026-12-14T22:40:47.149Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -1587,17 +1587,13 @@
    "code": "title",
    "start": "2026-12-27T19:00Z"
   },
-  "fb-401879202": {
-   "code": "europe",
-   "start": "2026-12-21T20:00Z"
-  },
-  "fb-401878737": {
-   "code": "europe",
-   "start": "2026-12-26T12:30Z"
-  },
   "fb-401884692": {
    "code": "relegation",
    "start": "2026-12-19T14:30Z"
+  },
+  "fb-401878733": {
+   "code": "top4",
+   "start": "2026-12-26T17:30Z"
   }
  },
  "calTeams": {
@@ -3969,13 +3965,13 @@
     "Brighton & Hove Albion": 1.8,
     "Liverpool": 1.7333333333333334,
     "Brentford": 1.6666666666666667,
+    "Hull City": 1.6,
     "Leeds United": 1.6,
     "Chelsea": 1.5333333333333334,
     "Aston Villa": 1.4666666666666666,
     "Newcastle United": 1.4666666666666666,
     "AFC Bournemouth": 1.4666666666666666,
-    "Hull City": 1.5,
-    "Tottenham Hotspur": 1.4285714285714286,
+    "Tottenham Hotspur": 1.3333333333333333,
     "Everton": 1.2,
     "Nottingham Forest": 1,
     "Coventry City": 1,
@@ -4054,10 +4050,10 @@
     "Racing Santander": 1.3125,
     "Deportivo": 1.1875,
     "Osasuna": 1.1875,
+    "Espanyol": 1.125,
     "Rayo Vallecano": 1.125,
-    "Espanyol": 1.1333333333333333,
     "Valencia": 1.0625,
-    "Celta Vigo": 0.8666666666666667,
+    "Celta Vigo": 0.875,
     "Levante": 0.8125,
     "Getafe": 0.8125,
     "Elche": 0.75,
@@ -4090,14 +4086,14 @@
     "AS Roma": 2.2,
     "Como": 2.1333333333333333,
     "Frosinone": 1.8,
-    "Juventus": 1.7142857142857142,
+    "Juventus": 1.6,
     "Bologna": 1.4666666666666666,
     "Atalanta": 1.4666666666666666,
     "Napoli": 1.3333333333333333,
     "Genoa": 1.1333333333333333,
     "Cagliari": 1.1333333333333333,
     "Torino": 1.0666666666666667,
-    "Monza": 0.9285714285714286,
+    "Monza": 1.0666666666666667,
     "Lecce": 0.8666666666666667,
     "Fiorentina": 0.8,
     "Sassuolo": 0.8,
