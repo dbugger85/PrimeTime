@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-14T14:01:10.972Z",
+ "lastFull": "2026-12-14T16:55:31.564Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -3711,6 +3711,27 @@
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/bournemouth-coventry/s26120828653593207",
     "until": "2026-12-21T17:30:00.000Z"
+   }
+  },
+  "fb-401879200": {
+   "start": "2026-12-19T17:30Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/liverpool-tottenham/s26120862607905094",
+    "until": "2026-12-21T20:30:00.000Z"
+   }
+  },
+  "fb-401879198": {
+   "start": "2026-12-20T14:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/nottingham-forest-everton/s26120983087207643",
+    "until": "2026-12-22T16:30:00.000Z"
+   }
+  },
+  "fb-401878738": {
+   "start": "2026-12-20T14:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/sunderland-crystal-palace/s26120983711016252",
+    "until": "2026-12-22T16:30:00.000Z"
    }
   }
  },
