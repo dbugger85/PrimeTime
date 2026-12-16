@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-16T17:45:43.985Z",
+ "lastFull": "2026-12-16T20:40:40.410Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -581,14 +581,6 @@
   "AL62940"
  ],
  "stakes": {
-  "fb-401861170": {
-   "code": "group",
-   "start": "2026-11-14T19:45Z"
-  },
-  "fb-401861166": {
-   "code": "group",
-   "start": "2026-11-14T19:45Z"
-  },
   "fb-401861173": {
    "code": "group",
    "start": "2026-11-15T17:00Z"
@@ -2672,36 +2664,6 @@
     "until": "2026-11-23T17:30:00.000Z"
    }
   },
-  "fb-401861167": {
-   "start": "2026-11-14T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/portugal-danmark-v4m25f56"
-   }
-  },
-  "fb-401861169": {
-   "start": "2026-11-14T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/nord-irland-ukraina-mnmkpw89"
-   }
-  },
-  "fb-401861168": {
-   "start": "2026-11-14T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/romania-polen-07xnrqcw"
-   }
-  },
-  "fb-401861166": {
-   "start": "2026-11-14T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/sverige-bosnia-hercegovina-mj54pwsq"
-   }
-  },
-  "fb-401861170": {
-   "start": "2026-11-14T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/oesterrike-irland-c5xztgm6"
-   }
-  },
   "fb-401861172": {
    "start": "2026-11-15T14:00Z",
    "tv2play": {
@@ -3667,6 +3629,20 @@
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/tottenham-bournemouth/s26121537877403333",
     "until": "2026-12-28T17:55:00.000Z"
+   }
+  },
+  "fb-401878734": {
+   "start": "2026-12-26T15:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/fulham-brighton/s26121587813051021",
+    "until": "2026-12-28T17:30:00.000Z"
+   }
+  },
+  "fb-401879196": {
+   "start": "2026-12-26T15:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/ipswich-brentford/s26121594808647434",
+    "until": "2026-12-28T17:30:00.000Z"
    }
   }
  },
