@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-17T16:46:06.728Z",
+ "lastFull": "2026-12-17T19:40:49.567Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -581,10 +581,6 @@
   "AL62940"
  ],
  "stakes": {
-  "fb-401861173": {
-   "code": "group",
-   "start": "2026-11-15T17:00Z"
-  },
   "fb-401861176": {
    "code": "group",
    "start": "2026-11-15T19:45Z"
@@ -2662,18 +2658,6 @@
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/aston-villa-sunderland/s26110214216323530",
     "until": "2026-11-23T17:30:00.000Z"
-   }
-  },
-  "fb-401861173": {
-   "start": "2026-11-15T17:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/belarus-albania-v7j42j7v"
-   }
-  },
-  "fb-401861174": {
-   "start": "2026-11-15T17:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/finland-san-marino-mcd0svj8"
    }
   },
   "fb-401861176": {
