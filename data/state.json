@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-17T19:40:49.567Z",
+ "lastFull": "2026-12-17T22:31:13.296Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -581,14 +581,6 @@
   "AL62940"
  ],
  "stakes": {
-  "fb-401861176": {
-   "code": "group",
-   "start": "2026-11-15T19:45Z"
-  },
-  "fb-401861175": {
-   "code": "group",
-   "start": "2026-11-15T19:45Z"
-  },
   "fb-401861185": {
    "code": "group",
    "start": "2026-11-16T19:45Z"
@@ -2660,30 +2652,6 @@
     "until": "2026-11-23T17:30:00.000Z"
    }
   },
-  "fb-401861176": {
-   "start": "2026-11-15T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/belgia-italia-2hpfcw37"
-   }
-  },
-  "fb-401861177": {
-   "start": "2026-11-15T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/frankrike-tyrkia-48w64mg4"
-   }
-  },
-  "fb-401861178": {
-   "start": "2026-11-15T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/kroatia-tsjekkia-gbc3cmyk"
-   }
-  },
-  "fb-401861175": {
-   "start": "2026-11-15T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/spania-england-w0ked959"
-   }
-  },
   "fb-401861180": {
    "start": "2026-11-16T15:00Z",
    "tv2play": {
@@ -4122,42 +4090,42 @@
     "Ararat-Armenia": 0
    },
    "uefa.europa.conf": {
-    "AS Monaco": 2.6,
-    "Sint-Truidense": 2.6,
-    "Trabzonspor": 2.4,
-    "SC Freiburg": 2.4,
-    "Brighton & Hove Albion": 2.2,
-    "Atalanta": 2,
-    "FC Lugano": 2,
-    "Universitatea Craiova": 2,
-    "SK Brann": 2,
-    "Ajax Amsterdam": 1.8,
-    "Panathinaikos": 1.8,
-    "FC Twente": 1.8,
-    "FC Nordsjælland": 1.6,
-    "AGF": 1.6,
-    "F.C. København": 1.6,
-    "Red Star Belgrade": 1.6,
-    "Egnatia": 1.6,
-    "KAA Gent": 1.6,
-    "Braga": 1.4,
-    "Mjällby AIF": 1.4,
-    "FC Midtjylland": 1.4,
-    "Hajduk Split": 1.2,
-    "Jablonec": 1,
-    "Kairat Almaty": 1,
-    "Getafe": 0.8,
-    "CSKA Sofia": 0.8,
-    "Iberia 1999": 0.8,
-    "Heart of Midlothian": 0.8,
-    "Pafos": 0.8,
-    "Borac Banja Luka": 0.6,
-    "FC Thun": 0.6,
-    "Inter D'Escaldes": 0.6,
-    "Riga FC": 0.6,
-    "Lincoln Red Imps": 0.6,
-    "Kauno Zalgiris": 0.6,
-    "KuPS Kuopio": 0.2
+    "AS Monaco": 2.6666666666666665,
+    "SC Freiburg": 2.5,
+    "Atalanta": 2.1666666666666665,
+    "FC Lugano": 2.1666666666666665,
+    "Sint-Truidense": 2.1666666666666665,
+    "Brighton & Hove Albion": 2,
+    "Trabzonspor": 2,
+    "FC Twente": 2,
+    "FC Nordsjælland": 1.8333333333333333,
+    "F.C. København": 1.8333333333333333,
+    "Red Star Belgrade": 1.8333333333333333,
+    "KAA Gent": 1.8333333333333333,
+    "Panathinaikos": 1.6666666666666667,
+    "Braga": 1.6666666666666667,
+    "Universitatea Craiova": 1.6666666666666667,
+    "SK Brann": 1.6666666666666667,
+    "Ajax Amsterdam": 1.5,
+    "AGF": 1.5,
+    "FC Midtjylland": 1.3333333333333333,
+    "Jablonec": 1.3333333333333333,
+    "Egnatia": 1.3333333333333333,
+    "CSKA Sofia": 1.1666666666666667,
+    "Getafe": 1.1666666666666667,
+    "Heart of Midlothian": 1.1666666666666667,
+    "Mjällby AIF": 1.1666666666666667,
+    "Hajduk Split": 1.1666666666666667,
+    "Riga FC": 1,
+    "Kairat Almaty": 0.8333333333333334,
+    "Iberia 1999": 0.6666666666666666,
+    "Inter D'Escaldes": 0.6666666666666666,
+    "Pafos": 0.6666666666666666,
+    "FC Thun": 0.5,
+    "Borac Banja Luka": 0.5,
+    "Kauno Zalgiris": 0.5,
+    "Lincoln Red Imps": 0.5,
+    "KuPS Kuopio": 0.16666666666666666
    }
   },
   "clubSeed": "2026-09-27",
