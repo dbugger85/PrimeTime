@@ -1,7 +1,6 @@
 {
  "footballDays": {
   "eng.1": [
-   "20261116",
    "20261117",
    "20261118",
    "20261119",
@@ -30,10 +29,10 @@
    "20261212",
    "20261213",
    "20261214",
-   "20261215"
+   "20261215",
+   "20261216"
   ],
   "uefa.champions": [
-   "20261116",
    "20261117",
    "20261118",
    "20261119",
@@ -62,10 +61,10 @@
    "20261212",
    "20261213",
    "20261214",
-   "20261215"
+   "20261215",
+   "20261216"
   ],
   "nor.1": [
-   "20261116",
    "20261117",
    "20261118",
    "20261119",
@@ -94,10 +93,10 @@
    "20261212",
    "20261213",
    "20261214",
-   "20261215"
+   "20261215",
+   "20261216"
   ],
   "uefa.nations": [
-   "20261116",
    "20261117",
    "20261118",
    "20261119",
@@ -126,10 +125,10 @@
    "20261212",
    "20261213",
    "20261214",
-   "20261215"
+   "20261215",
+   "20261216"
   ],
   "uefa.euroq": [
-   "20261116",
    "20261117",
    "20261118",
    "20261119",
@@ -158,10 +157,10 @@
    "20261212",
    "20261213",
    "20261214",
-   "20261215"
+   "20261215",
+   "20261216"
   ],
   "fifa.worldq.uefa": [
-   "20261116",
    "20261117",
    "20261118",
    "20261119",
@@ -190,10 +189,10 @@
    "20261212",
    "20261213",
    "20261214",
-   "20261215"
+   "20261215",
+   "20261216"
   ],
   "uefa.euro": [
-   "20261116",
    "20261117",
    "20261118",
    "20261119",
@@ -222,10 +221,10 @@
    "20261212",
    "20261213",
    "20261214",
-   "20261215"
+   "20261215",
+   "20261216"
   ],
   "fifa.world": [
-   "20261116",
    "20261117",
    "20261118",
    "20261119",
@@ -254,10 +253,10 @@
    "20261212",
    "20261213",
    "20261214",
-   "20261215"
+   "20261215",
+   "20261216"
   ],
   "esp.1": [
-   "20261116",
    "20261117",
    "20261118",
    "20261119",
@@ -286,10 +285,10 @@
    "20261212",
    "20261213",
    "20261214",
-   "20261215"
+   "20261215",
+   "20261216"
   ],
   "ger.1": [
-   "20261116",
    "20261117",
    "20261118",
    "20261119",
@@ -318,10 +317,10 @@
    "20261212",
    "20261213",
    "20261214",
-   "20261215"
+   "20261215",
+   "20261216"
   ],
   "ita.1": [
-   "20261116",
    "20261117",
    "20261118",
    "20261119",
@@ -350,10 +349,10 @@
    "20261212",
    "20261213",
    "20261214",
-   "20261215"
+   "20261215",
+   "20261216"
   ],
   "fra.1": [
-   "20261116",
    "20261117",
    "20261118",
    "20261119",
@@ -382,10 +381,10 @@
    "20261212",
    "20261213",
    "20261214",
-   "20261215"
+   "20261215",
+   "20261216"
   ],
   "eng.2": [
-   "20261116",
    "20261117",
    "20261118",
    "20261119",
@@ -414,10 +413,10 @@
    "20261212",
    "20261213",
    "20261214",
-   "20261215"
+   "20261215",
+   "20261216"
   ],
   "uefa.europa": [
-   "20261116",
    "20261117",
    "20261118",
    "20261119",
@@ -446,10 +445,10 @@
    "20261212",
    "20261213",
    "20261214",
-   "20261215"
+   "20261215",
+   "20261216"
   ],
   "uefa.europa.conf": [
-   "20261116",
    "20261117",
    "20261118",
    "20261119",
@@ -478,7 +477,8 @@
    "20261212",
    "20261213",
    "20261214",
-   "20261215"
+   "20261215",
+   "20261216"
   ]
  },
  "slamsDone": [
@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-17T22:31:13.296Z",
+ "lastFull": "2026-12-18T01:25:31.202Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -1612,6 +1612,38 @@
   "fb-401879189": {
    "code": "relegation",
    "start": "2026-12-30T20:15Z"
+  },
+  "fb-401879660": {
+   "code": "title",
+   "start": "2027-01-01T12:30Z"
+  },
+  "fb-401879665": {
+   "code": "title",
+   "start": "2027-01-01T15:00Z"
+  },
+  "fb-401879664": {
+   "code": "relegation",
+   "start": "2027-01-01T15:00Z"
+  },
+  "fb-401879662": {
+   "code": "relegation",
+   "start": "2027-01-01T15:00Z"
+  },
+  "fb-401879661": {
+   "code": "title",
+   "start": "2027-01-01T15:00Z"
+  },
+  "fb-401880562": {
+   "code": "relegation",
+   "start": "2027-01-01T15:00Z"
+  },
+  "fb-401880563": {
+   "code": "title",
+   "start": "2027-01-01T15:00Z"
+  },
+  "fb-401879663": {
+   "code": "relegation",
+   "start": "2027-01-01T17:30Z"
   }
  },
  "calTeams": {
@@ -1833,815 +1865,815 @@
   },
   "sk-brann": {
    "team": "SK Brann",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "bodo-glimt": {
    "team": "Bodo/Glimt",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "fulham": {
    "team": "Fulham",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "manchester-united": {
    "team": "Manchester United",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "sandefjord": {
    "team": "Sandefjord",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "ik-start": {
    "team": "IK Start",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "tromso": {
    "team": "Tromso",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "hamarkameratene": {
    "team": "Hamarkameratene",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "viking-fk": {
    "team": "Viking FK",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "lillestrom": {
    "team": "Lillestrom",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "afc-bournemouth": {
    "team": "AFC Bournemouth",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "liverpool": {
    "team": "Liverpool",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "leeds-united": {
    "team": "Leeds United",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "crystal-palace": {
    "team": "Crystal Palace",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "manchester-city": {
    "team": "Manchester City",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "sunderland": {
    "team": "Sunderland",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "valerenga": {
    "team": "Vålerenga",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "fredrikstad": {
    "team": "Fredrikstad",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "nottingham-forest": {
    "team": "Nottingham Forest",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "coventry-city": {
    "team": "Coventry City",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "molde": {
    "team": "Molde",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "aalesund": {
    "team": "Aalesund",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "brighton-hove-albion": {
    "team": "Brighton & Hove Albion",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "arsenal": {
    "team": "Arsenal",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "everton": {
    "team": "Everton",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "ipswich-town": {
    "team": "Ipswich Town",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "newcastle-united": {
    "team": "Newcastle United",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "hull-city": {
    "team": "Hull City",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "kristiansund-bk": {
    "team": "Kristiansund BK",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "rosenborg": {
    "team": "Rosenborg",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "tottenham-hotspur": {
    "team": "Tottenham Hotspur",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "aston-villa": {
    "team": "Aston Villa",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "brentford": {
    "team": "Brentford",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "chelsea": {
    "team": "Chelsea",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "sarpsborg-fk": {
    "team": "Sarpsborg FK",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "kfum-oslo": {
    "team": "KFUM Oslo",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "bayern-munich": {
    "team": "Bayern Munich",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "como": {
    "team": "Como",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "rb-leipzig": {
    "team": "RB Leipzig",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "sabah-fk": {
    "team": "Sabah FK",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "slavia-prague": {
    "team": "Slavia Prague",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "lens": {
    "team": "Lens",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "fenerbahce": {
    "team": "Fenerbahce",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "as-roma": {
    "team": "AS Roma",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "psv-eindhoven": {
    "team": "PSV Eindhoven",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "shakhtar-donetsk": {
    "team": "Shakhtar Donetsk",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "atletico-madrid": {
    "team": "Atlético Madrid",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "napoli": {
    "team": "Napoli",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "paris-saint-germain": {
    "team": "Paris Saint-Germain",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "slovan-bratislava": {
    "team": "Slovan Bratislava",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "sporting-cp": {
    "team": "Sporting CP",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "galatasaray": {
    "team": "Galatasaray",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "barcelona": {
    "team": "Barcelona",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "feyenoord-rotterdam": {
    "team": "Feyenoord Rotterdam",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "vfb-stuttgart": {
    "team": "VfB Stuttgart",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "borussia-dortmund": {
    "team": "Borussia Dortmund",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "villarreal": {
    "team": "Villarreal",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "fc-porto": {
    "team": "FC Porto",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "lille": {
    "team": "Lille",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "real-betis": {
    "team": "Real Betis",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "real-madrid": {
    "team": "Real Madrid",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "internazionale": {
    "team": "Internazionale",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "aek-athens": {
    "team": "AEK Athens",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "lask-linz": {
    "team": "LASK Linz",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "club-brugge": {
    "team": "Club Brugge",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "lincoln-city": {
    "team": "Lincoln City",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "west-ham-united": {
    "team": "West Ham United",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "norwich-city": {
    "team": "Norwich City",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "southampton": {
    "team": "Southampton",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "portsmouth": {
    "team": "Portsmouth",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "sheffield-united": {
    "team": "Sheffield United",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "queens-park-rangers": {
    "team": "Queens Park Rangers",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "derby-county": {
    "team": "Derby County",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "birmingham-city": {
    "team": "Birmingham City",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "preston-north-end": {
    "team": "Preston North End",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "stoke-city": {
    "team": "Stoke City",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "middlesbrough": {
    "team": "Middlesbrough",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "bristol-city": {
    "team": "Bristol City",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "blackburn-rovers": {
    "team": "Blackburn Rovers",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "burnley": {
    "team": "Burnley",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "charlton-athletic": {
    "team": "Charlton Athletic",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "cardiff-city": {
    "team": "Cardiff City",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "watford": {
    "team": "Watford",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "millwall": {
    "team": "Millwall",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "swansea-city": {
    "team": "Swansea City",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "wolverhampton-wanderers": {
    "team": "Wolverhampton Wanderers",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "bolton-wanderers": {
    "team": "Bolton Wanderers",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "wrexham": {
    "team": "Wrexham",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "west-bromwich-albion": {
    "team": "West Bromwich Albion",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "levante": {
    "team": "Levante",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "sevilla": {
    "team": "Sevilla",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "torino": {
    "team": "Torino",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "udinese": {
    "team": "Udinese",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "atalanta": {
    "team": "Atalanta",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "venezia": {
    "team": "Venezia",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "racing-santander": {
    "team": "Racing Santander",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "valencia": {
    "team": "Valencia",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "cagliari": {
    "team": "Cagliari",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "juventus": {
    "team": "Juventus",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "troyes": {
    "team": "Troyes",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "marseille": {
    "team": "Marseille",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "osasuna": {
    "team": "Osasuna",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "sassuolo": {
    "team": "Sassuolo",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "ac-milan": {
    "team": "AC Milan",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "sc-freiburg": {
    "team": "SC Freiburg",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "schalke-04": {
    "team": "Schalke 04",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "stade-rennais": {
    "team": "Stade Rennais",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "aj-auxerre": {
    "team": "AJ Auxerre",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "real-sociedad": {
    "team": "Real Sociedad",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "deportivo": {
    "team": "Deportivo",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "fc-cologne": {
    "team": "FC Cologne",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "borussia-monchengladbach": {
    "team": "Borussia Mönchengladbach",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "lazio": {
    "team": "Lazio",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "monza": {
    "team": "Monza",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "lecce": {
    "team": "Lecce",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "bologna": {
    "team": "Bologna",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "nice": {
    "team": "Nice",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "strasbourg": {
    "team": "Strasbourg",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "elche": {
    "team": "Elche",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "celta-vigo": {
    "team": "Celta Vigo",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "frosinone": {
    "team": "Frosinone",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "as-monaco": {
    "team": "AS Monaco",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "toulouse": {
    "team": "Toulouse",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "brest": {
    "team": "Brest",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "angers": {
    "team": "Angers",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "lorient": {
    "team": "Lorient",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "paris-fc": {
    "team": "Paris FC",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "le-mans": {
    "team": "Le Mans",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "getafe": {
    "team": "Getafe",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "eintracht-frankfurt": {
    "team": "Eintracht Frankfurt",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "parma": {
    "team": "Parma",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "le-havre-ac": {
    "team": "Le Havre AC",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "alaves": {
    "team": "Alavés",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "1-fc-union-berlin": {
    "team": "1. FC Union Berlin",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "sv-elversberg": {
    "team": "SV Elversberg",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "fc-augsburg": {
    "team": "FC Augsburg",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "mainz": {
    "team": "Mainz",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "bayer-leverkusen": {
    "team": "Bayer Leverkusen",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "sc-paderborn-07": {
    "team": "SC Paderborn 07",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "tsg-hoffenheim": {
    "team": "TSG Hoffenheim",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "hamburg-sv": {
    "team": "Hamburg SV",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "genoa": {
    "team": "Genoa",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "fiorentina": {
    "team": "Fiorentina",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "malaga": {
    "team": "Málaga",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "espanyol": {
    "team": "Espanyol",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "lyon": {
    "team": "Lyon",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "werder-bremen": {
    "team": "Werder Bremen",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "athletic-club": {
    "team": "Athletic Club",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "rayo-vallecano": {
    "team": "Rayo Vallecano",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "besiktas": {
    "team": "Besiktas",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "celtic": {
    "team": "Celtic",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "ferencvaros": {
    "team": "Ferencvaros",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "lech-poznan": {
    "team": "Lech Poznan",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "nec-nijmegen": {
    "team": "NEC Nijmegen",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "torreense": {
    "team": "Torreense",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "viktoria-plzen": {
    "team": "Viktoria Plzen",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "union-st-gilloise": {
    "team": "Union St.-Gilloise",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "levski-sofia": {
    "team": "Levski Sofia",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "rb-salzburg": {
    "team": "RB Salzburg",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "ofi-crete": {
    "team": "OFI Crete",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "benfica": {
    "team": "Benfica",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "anderlecht": {
    "team": "Anderlecht",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "nk-celje": {
    "team": "NK Celje",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "hapoel-be-er": {
    "team": "Hapoel Be'er",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "dinamo-zagreb": {
    "team": "Dinamo Zagreb",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "olympiacos": {
    "team": "Olympiacos",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "jagiellonia-bialystok": {
    "team": "Jagiellonia Bialystok",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "sk-sturm-graz": {
    "team": "SK Sturm Graz",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "az-alkmaar": {
    "team": "AZ Alkmaar",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "ararat-armenia": {
    "team": "Ararat-Armenia",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "sparta-prague": {
    "team": "Sparta Prague",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "omonia-nicosia": {
    "team": "Omonia Nicosia",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "cska-sofia": {
    "team": "CSKA Sofia",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "csu-craiova": {
    "team": "CSU Craiova",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "egnatia": {
    "team": "Egnatia",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "fc-midtjylland": {
    "team": "FC Midtjylland",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "fc-lugano": {
    "team": "FC Lugano",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "red-star-belgrade": {
    "team": "Red Star Belgrade",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "hajduk-split": {
    "team": "Hajduk Split",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "ajax-amsterdam": {
    "team": "Ajax Amsterdam",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "kaa-gent": {
    "team": "KAA Gent",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "agf": {
    "team": "AGF",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "kups-kuopio": {
    "team": "KuPS Kuopio",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "trabzonspor": {
    "team": "Trabzonspor",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "mjallby-aif": {
    "team": "Mjällby AIF",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "inter-d-escaldes": {
    "team": "Inter D'Escaldes",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "panathinaikos": {
    "team": "Panathinaikos",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "borac-banja-luka": {
    "team": "Borac Banja Luka",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "riga-fc": {
    "team": "Riga FC",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "kairat-almaty": {
    "team": "Kairat Almaty",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "pafos": {
    "team": "Pafos",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "kauno-zalgiris": {
    "team": "Kauno Zalgiris",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "f-c-kobenhavn": {
    "team": "F.C. København",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "braga": {
    "team": "Braga",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "fc-twente": {
    "team": "FC Twente",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "fc-thun": {
    "team": "FC Thun",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "heart-of-midlothian": {
    "team": "Heart of Midlothian",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "fc-nordsjaelland": {
    "team": "FC Nordsjælland",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "jablonec": {
    "team": "Jablonec",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "sint-truidense": {
    "team": "Sint-Truidense",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "iberia-1999": {
    "team": "Iberia 1999",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "lincoln-red-imps": {
    "team": "Lincoln Red Imps",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   },
   "universitatea-craiova": {
    "team": "Universitatea Craiova",
-   "seen": "2026-12-17"
+   "seen": "2026-12-18"
   }
  },
  "links": {
@@ -3594,7 +3626,7 @@
   }
  },
  "ratings": {
-  "clubsTried": "2026-12-17",
+  "clubsTried": "2026-12-18",
   "nationsTried": "2026-12-14",
   "leagues": {
    "eng.1": {
