@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-18T18:40:45.977Z",
+ "lastFull": "2026-12-18T21:30:57.052Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -581,10 +581,6 @@
   "AL62940"
  ],
  "stakes": {
-  "fb-401861185": {
-   "code": "group",
-   "start": "2026-11-16T19:45Z"
-  },
   "fb-401861194": {
    "code": "relegation",
    "start": "2026-11-17T19:45Z"
@@ -1386,12 +1382,8 @@
    "start": "2026-12-19T14:00Z"
   },
   "fb-401875044": {
-   "code": "title",
+   "code": "top4",
    "start": "2026-12-19T17:00Z"
-  },
-  "fb-401874813": {
-   "code": "title",
-   "start": "2026-12-19T19:45Z"
   },
   "fb-401880080": {
    "code": "relegation",
@@ -2684,36 +2676,6 @@
     "until": "2026-11-23T17:30:00.000Z"
    }
   },
-  "fb-401861179": {
-   "start": "2026-11-16T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/gibraltar-malta-5gy3d2kb"
-   }
-  },
-  "fb-401861188": {
-   "start": "2026-11-16T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/hellas-serbia-497exf99"
-   }
-  },
-  "fb-401861187": {
-   "start": "2026-11-16T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/nord-makedonia-slovenia-zejr36fw"
-   }
-  },
-  "fb-401861186": {
-   "start": "2026-11-16T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/sveits-skottland-wdbbyf5n"
-   }
-  },
-  "fb-401861185": {
-   "start": "2026-11-16T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/tyskland-nederland-rt75y8k8"
-   }
-  },
   "fb-401861196": {
    "start": "2026-11-17T19:45Z",
    "tv2play": {
@@ -3967,12 +3929,12 @@
    },
    "ger.1": {
     "Borussia Dortmund": 2.3076923076923075,
+    "Bayern Munich": 2.0714285714285716,
     "Bayer Leverkusen": 2.1538461538461537,
     "SC Freiburg": 2.076923076923077,
-    "Bayern Munich": 2,
     "RB Leipzig": 1.6923076923076923,
     "Eintracht Frankfurt": 1.5384615384615385,
-    "Werder Bremen": 1.4615384615384615,
+    "Werder Bremen": 1.3571428571428572,
     "SV Elversberg": 1.4615384615384615,
     "FC Augsburg": 1.3846153846153846,
     "VfB Stuttgart": 1.3076923076923077,
@@ -3986,12 +3948,12 @@
     "Borussia Mönchengladbach": 0.46153846153846156
    },
    "ita.1": {
-    "Lazio": 2.6,
+    "Lazio": 2.625,
     "Internazionale": 2.2666666666666666,
     "AC Milan": 2.2666666666666666,
     "AS Roma": 2.2,
     "Como": 2.1333333333333333,
-    "Frosinone": 1.8,
+    "Frosinone": 1.6875,
     "Juventus": 1.6,
     "Bologna": 1.4666666666666666,
     "Atalanta": 1.4666666666666666,
