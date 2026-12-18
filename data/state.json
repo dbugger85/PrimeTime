@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-18T15:45:44.108Z",
+ "lastFull": "2026-12-18T18:40:45.977Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -2682,24 +2682,6 @@
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/aston-villa-sunderland/s26110214216323530",
     "until": "2026-11-23T17:30:00.000Z"
-   }
-  },
-  "fb-401861183": {
-   "start": "2026-11-16T17:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/estland-bulgaria-x0zh7cbt"
-   }
-  },
-  "fb-401861182": {
-   "start": "2026-11-16T17:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/island-luxembourg-902jzfza"
-   }
-  },
-  "fb-401861184": {
-   "start": "2026-11-16T17:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/litauen-liechtenstein-xvxsqkft"
    }
   },
   "fb-401861179": {
