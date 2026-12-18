@@ -5272,19 +5272,5 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1,
- "tablesPending": {
-  "fb-401880078": {
-   "comp": "eng.2",
-   "teams": [
-    "West Bromwich Albion",
-    "Sheffield United"
-   ],
-   "played": [
-    21,
-    21
-   ],
-   "at": "2026-12-18T21:55:43.869Z"
-  }
- }
+ "espnXg": 1
 }
