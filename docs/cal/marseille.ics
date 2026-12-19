@@ -73,4 +73,15 @@ DESCRIPTION:Ligue 1 · Top-4 race\nWatch on Viaplay\nhttps://dbugger85.gith
  ub.io/PrimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
+BEGIN:VEVENT
+UID:fb-401876367@primetime
+DTSTAMP:20270102T160000Z
+DTSTART:20270102T160000Z
+DTEND:20270102T180000Z
+SUMMARY:Brest – Marseille
+LOCATION:Viaplay
+DESCRIPTION:Ligue 1\nWatch on Viaplay\nhttps://dbugger85.github.io/PrimeTim
+ e/
+URL:https://dbugger85.github.io/PrimeTime/
+END:VEVENT
 END:VCALENDAR

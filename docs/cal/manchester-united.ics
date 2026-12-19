@@ -117,4 +117,15 @@ DESCRIPTION:Premier League · Relegation battle\nWatch on Viaplay\nhttps://
  dbugger85.github.io/PrimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
+BEGIN:VEVENT
+UID:fb-401878728@primetime
+DTSTAMP:20270102T123000Z
+DTSTART:20270102T123000Z
+DTEND:20270102T143000Z
+SUMMARY:Brighton & Hove Albion – Manchester United
+LOCATION:Viaplay
+DESCRIPTION:Premier League · Relegation battle\nWatch on Viaplay\nhttps://
+ dbugger85.github.io/PrimeTime/
+URL:https://dbugger85.github.io/PrimeTime/
+END:VEVENT
 END:VCALENDAR
