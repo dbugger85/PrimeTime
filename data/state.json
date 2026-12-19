@@ -5316,5 +5316,31 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401880088": {
+   "comp": "eng.2",
+   "teams": [
+    "Birmingham City",
+    "West Ham United"
+   ],
+   "played": [
+    21,
+    21
+   ],
+   "at": "2026-12-19T14:25:35.294Z"
+  },
+  "fb-401880080": {
+   "comp": "eng.2",
+   "teams": [
+    "Swansea City",
+    "Preston North End"
+   ],
+   "played": [
+    21,
+    21
+   ],
+   "at": "2026-12-19T14:25:35.294Z"
+  }
+ }
 }
