@@ -5320,19 +5320,5 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1,
- "tablesPending": {
-  "fb-401879199": {
-   "comp": "eng.1",
-   "teams": [
-    "Manchester City",
-    "Hull City"
-   ],
-   "played": [
-    15,
-    15
-   ],
-   "at": "2026-12-19T17:01:05.872Z"
-  }
- }
+ "espnXg": 1
 }
