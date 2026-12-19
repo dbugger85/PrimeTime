@@ -5308,5 +5308,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401884699": {
+   "comp": "ger.1",
+   "teams": [
+    "RB Leipzig",
+    "Borussia Dortmund"
+   ],
+   "played": [
+    13,
+    13
+   ],
+   "at": "2026-12-19T19:25:42.473Z"
+  }
+ }
 }
