@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-19T20:31:00.508Z",
+ "lastFull": "2026-12-19T23:25:36.518Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -3890,13 +3890,13 @@
     "IK Start": 0.8333333333333334
    },
    "esp.1": {
-    "Barcelona": 2.823529411764706,
+    "Barcelona": 2.8333333333333335,
     "Real Madrid": 2.3529411764705883,
     "Atlético Madrid": 2.0588235294117645,
     "Real Betis": 1.9375,
     "Sevilla": 1.7058823529411764,
     "Villarreal": 1.588235294117647,
-    "Real Sociedad": 1.4705882352941178,
+    "Real Sociedad": 1.3888888888888888,
     "Athletic Club": 1.5,
     "Espanyol": 1.2352941176470589,
     "Alavés": 1.3125,
@@ -3935,10 +3935,10 @@
     "Lazio": 2.625,
     "Internazionale": 2.3125,
     "AC Milan": 2.1875,
-    "AS Roma": 2.2,
+    "AS Roma": 2.0625,
     "Como": 2.0625,
+    "Juventus": 1.6875,
     "Frosinone": 1.6875,
-    "Juventus": 1.6,
     "Bologna": 1.4666666666666666,
     "Atalanta": 1.4666666666666666,
     "Napoli": 1.3333333333333333,
