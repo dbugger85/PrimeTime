@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-19T17:40:46.317Z",
+ "lastFull": "2026-12-19T20:31:00.508Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -581,18 +581,6 @@
   "AL62940"
  ],
  "stakes": {
-  "fb-401861194": {
-   "code": "relegation",
-   "start": "2026-11-17T19:45Z"
-  },
-  "fb-401861191": {
-   "code": "group",
-   "start": "2026-11-17T19:45Z"
-  },
-  "fb-401861192": {
-   "code": "relegation",
-   "start": "2026-11-17T19:45Z"
-  },
   "fb-401843486": {
    "code": "title",
    "start": "2026-11-20T18:00Z"
@@ -1546,7 +1534,7 @@
    "start": "2026-12-19T14:30Z"
   },
   "fb-401878733": {
-   "code": "europe",
+   "code": "title",
    "start": "2026-12-26T17:30Z"
   },
   "fb-401879190": {
@@ -1672,6 +1660,14 @@
   "fb-401879670": {
    "code": "playoff",
    "start": "2026-12-29T20:15Z"
+  },
+  "fb-401879194": {
+   "code": "title",
+   "start": "2026-12-30T20:15Z"
+  },
+  "fb-401879181": {
+   "code": "title",
+   "start": "2027-01-02T15:00Z"
   }
  },
  "calTeams": {
@@ -2710,54 +2706,6 @@
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/aston-villa-sunderland/s26110214216323530",
     "until": "2026-11-23T17:30:00.000Z"
-   }
-  },
-  "fb-401861196": {
-   "start": "2026-11-17T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/bosnia-hercegovina-romania-9fwce5f3"
-   }
-  },
-  "fb-401861194": {
-   "start": "2026-11-17T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/danmark-norge-zsa15j6y"
-   }
-  },
-  "fb-401861192": {
-   "start": "2026-11-17T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/irland-kosovo-c7hrkhfe"
-   }
-  },
-  "fb-401861193": {
-   "start": "2026-11-17T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/israel-oesterrike-h55fr9tt"
-   }
-  },
-  "fb-401861195": {
-   "start": "2026-11-17T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/polen-sverige-kyxy9v5k"
-   }
-  },
-  "fb-401861190": {
-   "start": "2026-11-17T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/ukraina-georgia-4s0vp0n9"
-   }
-  },
-  "fb-401861191": {
-   "start": "2026-11-17T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/ungarn-nord-irland-4x0b7s30"
-   }
-  },
-  "fb-401861189": {
-   "start": "2026-11-17T19:45Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-nations-league-y3yqrwwv/wales-portugal-246e63c4"
    }
   },
   "fb-401843486": {
@@ -3866,16 +3814,16 @@
    "eng.1": {
     "Arsenal": 2.2666666666666666,
     "Manchester City": 1.9375,
+    "Liverpool": 1.8125,
     "Brighton & Hove Albion": 1.8,
     "Leeds United": 1.6875,
-    "Liverpool": 1.7333333333333334,
     "Brentford": 1.5625,
     "Newcastle United": 1.5625,
     "Hull City": 1.5,
     "Chelsea": 1.5333333333333334,
     "AFC Bournemouth": 1.4375,
     "Aston Villa": 1.4666666666666666,
-    "Tottenham Hotspur": 1.3333333333333333,
+    "Tottenham Hotspur": 1.25,
     "Everton": 1.2,
     "Coventry City": 1,
     "Nottingham Forest": 1,
@@ -3947,14 +3895,14 @@
     "Atlético Madrid": 2.0588235294117645,
     "Real Betis": 1.9375,
     "Sevilla": 1.7058823529411764,
+    "Villarreal": 1.588235294117647,
     "Real Sociedad": 1.4705882352941178,
     "Athletic Club": 1.5,
-    "Villarreal": 1.5,
     "Espanyol": 1.2352941176470589,
     "Alavés": 1.3125,
     "Racing Santander": 1.2352941176470589,
     "Deportivo": 1.1875,
-    "Osasuna": 1.1875,
+    "Osasuna": 1.1176470588235294,
     "Rayo Vallecano": 1.125,
     "Valencia": 1,
     "Celta Vigo": 0.875,
@@ -3965,10 +3913,10 @@
    },
    "ger.1": {
     "Bayer Leverkusen": 2.2142857142857144,
-    "Borussia Dortmund": 2.3076923076923075,
+    "Borussia Dortmund": 2.142857142857143,
     "Bayern Munich": 2.0714285714285716,
     "SC Freiburg": 2.076923076923077,
-    "RB Leipzig": 1.6923076923076923,
+    "RB Leipzig": 1.7857142857142858,
     "FC Augsburg": 1.5,
     "SV Elversberg": 1.4285714285714286,
     "Eintracht Frankfurt": 1.4285714285714286,
@@ -3986,9 +3934,9 @@
    "ita.1": {
     "Lazio": 2.625,
     "Internazionale": 2.3125,
-    "AC Milan": 2.2666666666666666,
+    "AC Milan": 2.1875,
     "AS Roma": 2.2,
-    "Como": 2.1333333333333333,
+    "Como": 2.0625,
     "Frosinone": 1.6875,
     "Juventus": 1.6,
     "Bologna": 1.4666666666666666,
