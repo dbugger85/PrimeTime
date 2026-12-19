@@ -5320,19 +5320,5 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1,
- "tablesPending": {
-  "fb-401882757": {
-   "comp": "esp.1",
-   "teams": [
-    "Valencia",
-    "Espanyol"
-   ],
-   "played": [
-    16,
-    16
-   ],
-   "at": "2026-12-19T17:10:48.985Z"
-  }
- }
+ "espnXg": 1
 }
