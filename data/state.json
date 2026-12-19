@@ -5322,53 +5322,17 @@
  "xgRedo": [],
  "espnXg": 1,
  "tablesPending": {
-  "fb-401880086": {
-   "comp": "eng.2",
+  "fb-401879199": {
+   "comp": "eng.1",
    "teams": [
-    "Burnley",
-    "Stoke City"
+    "Manchester City",
+    "Hull City"
    ],
    "played": [
-    21,
-    21
+    15,
+    15
    ],
-   "at": "2026-12-19T16:55:37.670Z"
-  },
-  "fb-401880085": {
-   "comp": "eng.2",
-   "teams": [
-    "Derby County",
-    "Lincoln City"
-   ],
-   "played": [
-    21,
-    21
-   ],
-   "at": "2026-12-19T16:55:37.670Z"
-  },
-  "fb-401880084": {
-   "comp": "eng.2",
-   "teams": [
-    "Middlesbrough",
-    "Portsmouth"
-   ],
-   "played": [
-    21,
-    21
-   ],
-   "at": "2026-12-19T16:55:37.670Z"
-  },
-  "fb-401880081": {
-   "comp": "eng.2",
-   "teams": [
-    "Southampton",
-    "Blackburn Rovers"
-   ],
-   "played": [
-    21,
-    21
-   ],
-   "at": "2026-12-19T16:55:37.670Z"
+   "at": "2026-12-19T17:01:05.872Z"
   }
  }
 }
