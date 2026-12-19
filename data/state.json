@@ -5320,43 +5320,5 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1,
- "tablesPending": {
-  "fb-401884696": {
-   "comp": "ger.1",
-   "teams": [
-    "FC Augsburg",
-    "SC Paderborn 07"
-   ],
-   "played": [
-    13,
-    13
-   ],
-   "at": "2026-12-19T16:25:48.356Z"
-  },
-  "fb-401884695": {
-   "comp": "ger.1",
-   "teams": [
-    "Mainz",
-    "FC Cologne"
-   ],
-   "played": [
-    13,
-    13
-   ],
-   "at": "2026-12-19T16:25:48.356Z"
-  },
-  "fb-401884692": {
-   "comp": "ger.1",
-   "teams": [
-    "SV Elversberg",
-    "Hamburg SV"
-   ],
-   "played": [
-    13,
-    13
-   ],
-   "at": "2026-12-19T16:25:48.356Z"
-  }
- }
+ "espnXg": 1
 }
