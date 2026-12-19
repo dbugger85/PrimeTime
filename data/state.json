@@ -5320,5 +5320,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401882758": {
+   "comp": "esp.1",
+   "teams": [
+    "Sevilla",
+    "Racing Santander"
+   ],
+   "played": [
+    16,
+    16
+   ],
+   "at": "2026-12-19T14:55:34.310Z"
+  }
+ }
 }
