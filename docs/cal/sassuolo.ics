@@ -62,4 +62,15 @@ DESCRIPTION:Serie A · Relegation battle\nWatch on VG+ Sport\nhttps://dbugg
  er85.github.io/PrimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
+BEGIN:VEVENT
+UID:fb-401874793@primetime
+DTSTAMP:20270103T113000Z
+DTSTART:20270103T113000Z
+DTEND:20270103T133000Z
+SUMMARY:Internazionale – Sassuolo
+LOCATION:VG+ Sport
+DESCRIPTION:Serie A · Title race\nWatch on VG+ Sport\nhttps://dbugger85.gi
+ thub.io/PrimeTime/
+URL:https://dbugger85.github.io/PrimeTime/
+END:VEVENT
 END:VCALENDAR

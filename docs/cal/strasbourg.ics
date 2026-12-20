@@ -51,4 +51,15 @@ DESCRIPTION:Ligue 1 · Relegation battle\nWatch on Viaplay\nhttps://dbugger
  85.github.io/PrimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
+BEGIN:VEVENT
+UID:fb-401876365@primetime
+DTSTAMP:20270103T161500Z
+DTSTART:20270103T161500Z
+DTEND:20270103T181500Z
+SUMMARY:Lille – Strasbourg
+LOCATION:Viaplay
+DESCRIPTION:Ligue 1 · Relegation battle\nWatch on Viaplay\nhttps://dbugger
+ 85.github.io/PrimeTime/
+URL:https://dbugger85.github.io/PrimeTime/
+END:VEVENT
 END:VCALENDAR

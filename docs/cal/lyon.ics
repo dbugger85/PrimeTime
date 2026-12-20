@@ -73,4 +73,15 @@ DESCRIPTION:Ligue 1 · Top-4 race\nWatch on Viaplay\nhttps://dbugger85.gith
  ub.io/PrimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
+BEGIN:VEVENT
+UID:fb-401876366@primetime
+DTSTAMP:20270103T140000Z
+DTSTART:20270103T140000Z
+DTEND:20270103T160000Z
+SUMMARY:Le Mans – Lyon
+LOCATION:Viaplay
+DESCRIPTION:Ligue 1\nWatch on Viaplay\nhttps://dbugger85.github.io/PrimeTim
+ e/
+URL:https://dbugger85.github.io/PrimeTime/
+END:VEVENT
 END:VCALENDAR
