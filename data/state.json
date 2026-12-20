@@ -5296,5 +5296,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401874777": {
+   "comp": "ita.1",
+   "teams": [
+    "Atalanta",
+    "Napoli"
+   ],
+   "played": [
+    15,
+    15
+   ],
+   "at": "2026-12-20T21:40:47.556Z"
+  }
+ }
 }
