@@ -67,7 +67,8 @@ export function racesFromEvent(html) {
       category: t[genderAt - 1] ?? '',
       gender: { W: 'women', M: 'men', X: 'mixed' }[t[genderAt]] ?? 'mixed',
       official: /Official results/i.test(row),
-      cancelled: /status__item_selected[^>]*title="Cancelled"/i.test(row),
+      // Cancelled: "status__item_selected" until 2026, "status__item_cancelled" since (St. Moritz, 2026-12-19)
+      cancelled: /status__item_(?:selected|cancelled)"[^>]*title="Cancelled"/i.test(row),
     });
   }
   return out;

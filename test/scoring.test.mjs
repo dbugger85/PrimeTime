@@ -948,3 +948,12 @@ test('live: late drama counts as on replays, and the strip so far (2026-11-17)',
   assert.equal(segs[0], 3, 'the goal');
   assert.equal(liveSegments({ played: 10, goals: [], moments }), null, 'too early');
 });
+
+// Since 2026-12-19 FIS marks a cancelled race "status__item_cancelled" (before: "status__item_selected").
+// St. Moritz's super-G and giant slalom were cancelled but stayed LIVE on the page for two days.
+test('FIS pages: cancelled races (St. Moritz, December 2026)', () => {
+  const races = fis.racesFromEvent(winter('alpine-st-moritz-2026-cancelled').eventHtml);
+  assert.deepEqual(races.map((r) => [r.raceId, r.official, r.cancelled]),
+    [['131604', true, false], ['131605', false, true], ['131606', false, true]]);
+  assert.deepEqual(races.filter((r) => fis.scoredRace('AL', r)).map((r) => r.raceId), ['131604']);
+});

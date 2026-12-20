@@ -81,8 +81,10 @@ export async function listRaces(now, state, { aheadDays = 14, keepDays = 400, on
             const list = (await fis.fetchRaces(sector, ev.eventId)).filter((race) => fis.scoredRace(sector, race) && race.start);
             for (const race of list) {
               const start = new Date(race.start).toISOString();
-              // No official result two days after the start: cancelled (weather, usually) without being marked so.
-              if (!race.official && now - Date.parse(start) > 2 * 864e5) continue;
+              // No official result 8 hours after the start: cancelled (weather, usually) without our seeing it.
+              // FIS makes results official within an hour or two of the finish. This was two days until
+              // 2026-12-20, when cancelled races sat on LIVE ("32 h 29") after FIS changed its cancelled mark.
+              if (!race.official && now - Date.parse(start) > 8 * 3600e3) continue;
               races.push({
                 id: `${WINTER[comp].prefix}-${race.raceId}`, comp, name: raceName(race.gender, race.discipline),
                 place: race.venue ?? ev.place, country: ev.country, series: SERIES[race.category] ?? 'World Cup',
