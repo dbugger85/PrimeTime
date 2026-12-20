@@ -5305,19 +5305,5 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1,
- "tablesPending": {
-  "fb-401879204": {
-   "comp": "eng.1",
-   "teams": [
-    "Arsenal",
-    "Manchester United"
-   ],
-   "played": [
-    15,
-    15
-   ],
-   "at": "2026-12-20T18:25:50.838Z"
-  }
- }
+ "espnXg": 1
 }
