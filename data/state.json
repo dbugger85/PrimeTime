@@ -5297,5 +5297,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401874836": {
+   "comp": "ita.1",
+   "teams": [
+    "Fiorentina",
+    "Bologna"
+   ],
+   "played": [
+    15,
+    15
+   ],
+   "at": "2026-12-20T13:31:03.553Z"
+  }
+ }
 }
