@@ -5301,5 +5301,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401878739": {
+   "comp": "eng.1",
+   "teams": [
+    "Brighton & Hove Albion",
+    "Ipswich Town"
+   ],
+   "played": [
+    15,
+    15
+   ],
+   "at": "2026-12-20T15:55:35.684Z"
+  }
+ }
 }
