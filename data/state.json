@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-20T16:40:45.134Z",
+ "lastFull": "2026-12-20T19:31:00.522Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -1475,7 +1475,7 @@
    "start": "2026-12-26T15:00Z"
   },
   "fb-401878734": {
-   "code": "title",
+   "code": "relegation",
    "start": "2026-12-26T15:00Z"
   },
   "fb-401879196": {
@@ -1533,10 +1533,6 @@
   "fb-401884692": {
    "code": "relegation",
    "start": "2026-12-19T14:30Z"
-  },
-  "fb-401878733": {
-   "code": "title",
-   "start": "2026-12-26T17:30Z"
   },
   "fb-401879190": {
    "code": "europe",
@@ -1615,7 +1611,7 @@
    "start": "2027-01-01T17:30Z"
   },
   "fb-401878728": {
-   "code": "title",
+   "code": "relegation",
    "start": "2027-01-02T12:30Z"
   },
   "fb-401879185": {
@@ -1662,14 +1658,6 @@
    "code": "playoff",
    "start": "2026-12-29T20:15Z"
   },
-  "fb-401879194": {
-   "code": "title",
-   "start": "2026-12-30T20:15Z"
-  },
-  "fb-401879181": {
-   "code": "title",
-   "start": "2027-01-02T15:00Z"
-  },
   "fb-401879180": {
    "code": "title",
    "start": "2027-01-03T16:30Z"
@@ -1713,10 +1701,6 @@
   "fb-401875000": {
    "code": "europe",
    "start": "2027-01-03T19:45Z"
-  },
-  "fb-401879186": {
-   "code": "title",
-   "start": "2026-12-29T19:30Z"
   }
  },
  "calTeams": {
@@ -3588,6 +3572,13 @@
     "url": "https://viaplay.no/sport/fotball/premier-league/everton-sunderland/s26121510075643250",
     "until": "2026-12-28T17:30:00.000Z"
    }
+  },
+  "fb-401878733": {
+   "start": "2026-12-26T17:30Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/hull-liverpool/s26121565514740490",
+    "until": "2026-12-28T20:25:00.000Z"
+   }
   }
  },
  "ratings": {
@@ -3861,7 +3852,7 @@
   },
   "ppg": {
    "eng.1": {
-    "Arsenal": 2.2666666666666666,
+    "Arsenal": 2.3125,
     "Manchester City": 1.9375,
     "Brighton & Hove Albion": 1.875,
     "Liverpool": 1.8125,
@@ -3880,7 +3871,7 @@
     "Fulham": 0.8125,
     "Crystal Palace": 0.75,
     "Ipswich Town": 0.75,
-    "Manchester United": 0.7333333333333333
+    "Manchester United": 0.6875
    },
    "uefa.champions": {
     "Real Madrid": 3,
@@ -3941,23 +3932,23 @@
    "esp.1": {
     "Barcelona": 2.8333333333333335,
     "Real Madrid": 2.3529411764705883,
-    "Atlético Madrid": 2.0588235294117645,
+    "Atlético Madrid": 2.111111111111111,
     "Real Betis": 1.9375,
     "Sevilla": 1.7058823529411764,
     "Villarreal": 1.588235294117647,
     "Real Sociedad": 1.3888888888888888,
     "Athletic Club": 1.5,
+    "Alavés": 1.411764705882353,
     "Espanyol": 1.2352941176470589,
-    "Alavés": 1.3125,
     "Rayo Vallecano": 1.2352941176470589,
     "Racing Santander": 1.2352941176470589,
     "Deportivo": 1.1875,
     "Osasuna": 1.1176470588235294,
     "Valencia": 1,
-    "Celta Vigo": 0.875,
+    "Celta Vigo": 0.8235294117647058,
     "Levante": 0.8125,
     "Getafe": 0.8125,
-    "Elche": 0.75,
+    "Elche": 0.7058823529411765,
     "Málaga": 0.29411764705882354
    },
    "ger.1": {
@@ -3969,15 +3960,15 @@
     "FC Augsburg": 1.5,
     "SV Elversberg": 1.4285714285714286,
     "Eintracht Frankfurt": 1.4285714285714286,
+    "TSG Hoffenheim": 1.3571428571428572,
     "Werder Bremen": 1.3571428571428572,
     "FC Cologne": 1.2142857142857142,
     "Mainz": 1.2142857142857142,
     "VfB Stuttgart": 1.2142857142857142,
     "Hamburg SV": 1.2142857142857142,
-    "TSG Hoffenheim": 1.2307692307692308,
     "SC Paderborn 07": 0.9285714285714286,
     "Schalke 04": 0.7692307692307693,
-    "1. FC Union Berlin": 0.5384615384615384,
+    "1. FC Union Berlin": 0.5,
     "Borussia Mönchengladbach": 0.46153846153846156
    },
    "ita.1": {
@@ -3993,14 +3984,14 @@
     "Napoli": 1.3333333333333333,
     "Torino": 1.1875,
     "Monza": 1.1875,
-    "Genoa": 1.1333333333333333,
     "Cagliari": 1.0625,
+    "Genoa": 1.0625,
     "Sassuolo": 0.9375,
     "Lecce": 0.8125,
     "Fiorentina": 0.75,
+    "Udinese": 0.75,
     "Venezia": 0.6875,
-    "Parma": 0.6875,
-    "Udinese": 0.6
+    "Parma": 0.6875
    },
    "fra.1": {
     "Paris Saint-Germain": 2.5,
@@ -5305,5 +5296,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401882761": {
+   "comp": "esp.1",
+   "teams": [
+    "Getafe",
+    "Levante"
+   ],
+   "played": [
+    16,
+    16
+   ],
+   "at": "2026-12-20T19:31:00.522Z"
+  }
+ }
 }
