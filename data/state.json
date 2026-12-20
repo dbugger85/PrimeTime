@@ -5296,19 +5296,5 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1,
- "tablesPending": {
-  "fb-401882761": {
-   "comp": "esp.1",
-   "teams": [
-    "Getafe",
-    "Levante"
-   ],
-   "played": [
-    16,
-    16
-   ],
-   "at": "2026-12-20T19:31:00.522Z"
-  }
- }
+ "espnXg": 1
 }
