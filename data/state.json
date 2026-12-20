@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-20T13:46:00.687Z",
+ "lastFull": "2026-12-20T16:40:45.134Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -1475,7 +1475,7 @@
    "start": "2026-12-26T15:00Z"
   },
   "fb-401878734": {
-   "code": "relegation",
+   "code": "title",
    "start": "2026-12-26T15:00Z"
   },
   "fb-401879196": {
@@ -1615,7 +1615,7 @@
    "start": "2027-01-01T17:30Z"
   },
   "fb-401878728": {
-   "code": "relegation",
+   "code": "title",
    "start": "2027-01-02T12:30Z"
   },
   "fb-401879185": {
@@ -1713,6 +1713,10 @@
   "fb-401875000": {
    "code": "europe",
    "start": "2027-01-03T19:45Z"
+  },
+  "fb-401879186": {
+   "code": "title",
+   "start": "2026-12-29T19:30Z"
   }
  },
  "calTeams": {
@@ -3859,8 +3863,8 @@
    "eng.1": {
     "Arsenal": 2.2666666666666666,
     "Manchester City": 1.9375,
+    "Brighton & Hove Albion": 1.875,
     "Liverpool": 1.8125,
-    "Brighton & Hove Albion": 1.8,
     "Leeds United": 1.6875,
     "Brentford": 1.5625,
     "Newcastle United": 1.5625,
@@ -3869,14 +3873,14 @@
     "AFC Bournemouth": 1.4375,
     "Aston Villa": 1.4666666666666666,
     "Tottenham Hotspur": 1.25,
-    "Everton": 1.2,
+    "Nottingham Forest": 1.125,
+    "Everton": 1.125,
     "Coventry City": 1,
-    "Nottingham Forest": 1,
+    "Sunderland": 0.875,
     "Fulham": 0.8125,
-    "Sunderland": 0.8666666666666667,
-    "Ipswich Town": 0.8,
-    "Manchester United": 0.7333333333333333,
-    "Crystal Palace": 0.7333333333333333
+    "Crystal Palace": 0.75,
+    "Ipswich Town": 0.75,
+    "Manchester United": 0.7333333333333333
    },
    "uefa.champions": {
     "Real Madrid": 3,
@@ -3945,30 +3949,30 @@
     "Athletic Club": 1.5,
     "Espanyol": 1.2352941176470589,
     "Alavés": 1.3125,
+    "Rayo Vallecano": 1.2352941176470589,
     "Racing Santander": 1.2352941176470589,
     "Deportivo": 1.1875,
     "Osasuna": 1.1176470588235294,
-    "Rayo Vallecano": 1.125,
     "Valencia": 1,
     "Celta Vigo": 0.875,
     "Levante": 0.8125,
     "Getafe": 0.8125,
     "Elche": 0.75,
-    "Málaga": 0.3125
+    "Málaga": 0.29411764705882354
    },
    "ger.1": {
     "Bayer Leverkusen": 2.2142857142857144,
+    "SC Freiburg": 2.142857142857143,
     "Borussia Dortmund": 2.142857142857143,
     "Bayern Munich": 2.0714285714285716,
-    "SC Freiburg": 2.076923076923077,
     "RB Leipzig": 1.7857142857142858,
     "FC Augsburg": 1.5,
     "SV Elversberg": 1.4285714285714286,
     "Eintracht Frankfurt": 1.4285714285714286,
     "Werder Bremen": 1.3571428571428572,
     "FC Cologne": 1.2142857142857142,
-    "VfB Stuttgart": 1.3076923076923077,
     "Mainz": 1.2142857142857142,
+    "VfB Stuttgart": 1.2142857142857142,
     "Hamburg SV": 1.2142857142857142,
     "TSG Hoffenheim": 1.2307692307692308,
     "SC Paderborn 07": 0.9285714285714286,
@@ -3987,14 +3991,14 @@
     "Bologna": 1.5625,
     "Atalanta": 1.4666666666666666,
     "Napoli": 1.3333333333333333,
+    "Torino": 1.1875,
+    "Monza": 1.1875,
     "Genoa": 1.1333333333333333,
-    "Cagliari": 1.1333333333333333,
-    "Torino": 1.0666666666666667,
-    "Monza": 1.0666666666666667,
+    "Cagliari": 1.0625,
     "Sassuolo": 0.9375,
     "Lecce": 0.8125,
     "Fiorentina": 0.75,
-    "Venezia": 0.7333333333333333,
+    "Venezia": 0.6875,
     "Parma": 0.6875,
     "Udinese": 0.6
    },
