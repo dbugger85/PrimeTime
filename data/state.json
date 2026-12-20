@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-20T19:31:00.522Z",
+ "lastFull": "2026-12-20T22:25:39.278Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -3931,7 +3931,7 @@
    },
    "esp.1": {
     "Barcelona": 2.8333333333333335,
-    "Real Madrid": 2.3529411764705883,
+    "Real Madrid": 2.388888888888889,
     "Atlético Madrid": 2.111111111111111,
     "Real Betis": 1.9375,
     "Sevilla": 1.7058823529411764,
@@ -3942,12 +3942,12 @@
     "Espanyol": 1.2352941176470589,
     "Rayo Vallecano": 1.2352941176470589,
     "Racing Santander": 1.2352941176470589,
-    "Deportivo": 1.1875,
+    "Deportivo": 1.1176470588235294,
     "Osasuna": 1.1176470588235294,
     "Valencia": 1,
+    "Getafe": 0.9411764705882353,
     "Celta Vigo": 0.8235294117647058,
-    "Levante": 0.8125,
-    "Getafe": 0.8125,
+    "Levante": 0.7647058823529411,
     "Elche": 0.7058823529411765,
     "Málaga": 0.29411764705882354
    },
@@ -3967,9 +3967,9 @@
     "VfB Stuttgart": 1.2142857142857142,
     "Hamburg SV": 1.2142857142857142,
     "SC Paderborn 07": 0.9285714285714286,
-    "Schalke 04": 0.7692307692307693,
+    "Schalke 04": 0.9285714285714286,
     "1. FC Union Berlin": 0.5,
-    "Borussia Mönchengladbach": 0.46153846153846156
+    "Borussia Mönchengladbach": 0.42857142857142855
    },
    "ita.1": {
     "Lazio": 2.625,
@@ -3980,8 +3980,8 @@
     "Juventus": 1.6875,
     "Frosinone": 1.6875,
     "Bologna": 1.5625,
-    "Atalanta": 1.4666666666666666,
-    "Napoli": 1.3333333333333333,
+    "Atalanta": 1.4375,
+    "Napoli": 1.3125,
     "Torino": 1.1875,
     "Monza": 1.1875,
     "Cagliari": 1.0625,
