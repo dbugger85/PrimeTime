@@ -117,4 +117,15 @@ DESCRIPTION:Premier League\nWatch on Viaplay\nhttps://dbugger85.github.io/P
  rimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
+BEGIN:VEVENT
+UID:fb-401879176@primetime
+DTSTAMP:20270105T193000Z
+DTSTART:20270105T193000Z
+DTEND:20270105T213000Z
+SUMMARY:Brighton & Hove Albion – AFC Bournemouth
+LOCATION:Viaplay
+DESCRIPTION:Premier League\nWatch on Viaplay\nhttps://dbugger85.github.io/P
+ rimeTime/
+URL:https://dbugger85.github.io/PrimeTime/
+END:VEVENT
 END:VCALENDAR

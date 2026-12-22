@@ -91,8 +91,8 @@ DTSTART:20261226T123000Z
 DTEND:20261226T143000Z
 SUMMARY:Aston Villa – Leeds United
 LOCATION:Viaplay
-DESCRIPTION:Premier League\nWatch on Viaplay\nhttps://dbugger85.github.io/P
- rimeTime/
+DESCRIPTION:Premier League · European spots\nWatch on Viaplay\nhttps://dbu
+ gger85.github.io/PrimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
 BEGIN:VEVENT
@@ -112,6 +112,17 @@ DTSTAMP:20270102T173000Z
 DTSTART:20270102T173000Z
 DTEND:20270102T193000Z
 SUMMARY:AFC Bournemouth – Aston Villa
+LOCATION:Viaplay
+DESCRIPTION:Premier League\nWatch on Viaplay\nhttps://dbugger85.github.io/P
+ rimeTime/
+URL:https://dbugger85.github.io/PrimeTime/
+END:VEVENT
+BEGIN:VEVENT
+UID:fb-401879174@primetime
+DTSTAMP:20270105T193000Z
+DTSTART:20270105T193000Z
+DTEND:20270105T213000Z
+SUMMARY:Everton – Aston Villa
 LOCATION:Viaplay
 DESCRIPTION:Premier League\nWatch on Viaplay\nhttps://dbugger85.github.io/P
  rimeTime/
