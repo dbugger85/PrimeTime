@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-23T19:31:12.708Z",
+ "lastFull": "2026-12-23T22:25:41.519Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -676,10 +676,6 @@
   "fb-401843502": {
    "code": "title",
    "start": "2026-12-04T18:00Z"
-  },
-  "fb-401882798": {
-   "code": "title",
-   "start": "2026-11-21T20:00Z"
   },
   "fb-401882804": {
    "code": "title",
@@ -3589,6 +3585,13 @@
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/everton-man-city/s26121854621469790",
     "until": "2026-12-31T23:15:00.000Z"
+   }
+  },
+  "fb-401879188": {
+   "start": "2026-12-30T19:30Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/man-united-sunderland/s26122149753951974",
+    "until": "2027-01-01T22:00:00.000Z"
    }
   }
  },
