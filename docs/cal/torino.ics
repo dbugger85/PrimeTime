@@ -62,4 +62,15 @@ DESCRIPTION:Serie A · Relegation battle\nWatch on VG+ Sport\nhttps://dbugg
  er85.github.io/PrimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
+BEGIN:VEVENT
+UID:fb-401875070@primetime
+DTSTAMP:20270106T113000Z
+DTSTART:20270106T113000Z
+DTEND:20270106T133000Z
+SUMMARY:Juventus – Torino
+LOCATION:VG+ Sport
+DESCRIPTION:Serie A\nWatch on VG+ Sport\nhttps://dbugger85.github.io/PrimeT
+ ime/
+URL:https://dbugger85.github.io/PrimeTime/
+END:VEVENT
 END:VCALENDAR

@@ -62,4 +62,15 @@ DESCRIPTION:Serie A · European spots\nWatch on VG+ Sport\nhttps://dbugger8
  5.github.io/PrimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
+BEGIN:VEVENT
+UID:fb-401875087@primetime
+DTSTAMP:20270106T140000Z
+DTSTART:20270106T140000Z
+DTEND:20270106T160000Z
+SUMMARY:Frosinone – Bologna
+LOCATION:VG+ Sport
+DESCRIPTION:Serie A · European spots\nWatch on VG+ Sport\nhttps://dbugger8
+ 5.github.io/PrimeTime/
+URL:https://dbugger85.github.io/PrimeTime/
+END:VEVENT
 END:VCALENDAR
