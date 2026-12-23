@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-23T10:55:39.511Z",
+ "lastFull": "2026-12-23T13:45:49.952Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -585,10 +585,6 @@
   "AL62942"
  ],
  "stakes": {
-  "fb-401843483": {
-   "code": "title",
-   "start": "2026-11-21T13:00Z"
-  },
   "fb-401843489": {
    "code": "relegation",
    "start": "2026-11-21T15:00Z"
@@ -2788,12 +2784,6 @@
     "until": "2026-11-23T17:30:00.000Z"
    }
   },
-  "fb-401843483": {
-   "start": "2026-11-21T13:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/tromsoe-viking-48vdfbbk"
-   }
-  },
   "fb-401843489": {
    "start": "2026-11-21T15:00Z",
    "tv2play": {
@@ -2846,13 +2836,6 @@
    "start": "2026-11-24T20:00Z",
    "tv2play": {
     "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/arsenal-dortmund-t9g0s7kw"
-   }
-  },
-  "fb-401879233": {
-   "start": "2026-11-21T12:30Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/man-city-fulham/s26111164045834254",
-    "until": "2026-11-23T15:25:00.000Z"
    }
   },
   "fb-401879238": {
