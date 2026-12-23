@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-23T16:40:50.203Z",
+ "lastFull": "2026-12-23T19:31:12.708Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -2769,12 +2769,6 @@
   }
  },
  "links": {
-  "fb-401843485": {
-   "start": "2026-11-21T17:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/vaalerenga-start-castz008"
-   }
-  },
   "fb-401843490": {
    "start": "2026-11-22T16:00Z",
    "tv2play": {
@@ -2815,13 +2809,6 @@
    "start": "2026-11-24T20:00Z",
    "tv2play": {
     "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/arsenal-dortmund-t9g0s7kw"
-   }
-  },
-  "fb-401879232": {
-   "start": "2026-11-21T17:30Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/newcastle-arsenal/s26111144936008174",
-    "until": "2026-11-23T20:30:00.000Z"
    }
   },
   "fb-401879234": {
