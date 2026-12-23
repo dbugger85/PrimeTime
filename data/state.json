@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-23T13:45:49.952Z",
+ "lastFull": "2026-12-23T16:40:50.203Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -585,10 +585,6 @@
   "AL62942"
  ],
  "stakes": {
-  "fb-401843489": {
-   "code": "relegation",
-   "start": "2026-11-21T15:00Z"
-  },
   "fb-401843490": {
    "code": "relegation",
    "start": "2026-11-22T16:00Z"
@@ -680,10 +676,6 @@
   "fb-401843502": {
    "code": "title",
    "start": "2026-12-04T18:00Z"
-  },
-  "fb-401882799": {
-   "code": "relegation",
-   "start": "2026-11-21T15:15Z"
   },
   "fb-401882798": {
    "code": "title",
@@ -2777,19 +2769,6 @@
   }
  },
  "links": {
-  "fb-401878756": {
-   "start": "2026-11-21T15:00Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/aston-villa-sunderland/s26110214216323530",
-    "until": "2026-11-23T17:30:00.000Z"
-   }
-  },
-  "fb-401843489": {
-   "start": "2026-11-21T15:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/hamkam-fredrikstad-dbfvep4q"
-   }
-  },
   "fb-401843485": {
    "start": "2026-11-21T17:00Z",
    "tv2play": {
@@ -2836,34 +2815,6 @@
    "start": "2026-11-24T20:00Z",
    "tv2play": {
     "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/arsenal-dortmund-t9g0s7kw"
-   }
-  },
-  "fb-401879238": {
-   "start": "2026-11-21T15:00Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/bournemouth-nottingham-forest/s26111123450333920",
-    "until": "2026-11-23T17:30:00.000Z"
-   }
-  },
-  "fb-401879235": {
-   "start": "2026-11-21T15:00Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/coventry-crystal-palace/s26111146684366065",
-    "until": "2026-11-23T17:30:00.000Z"
-   }
-  },
-  "fb-401878754": {
-   "start": "2026-11-21T15:00Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/tottenham-ipswich/s26111107132649526",
-    "until": "2026-11-23T17:30:00.000Z"
-   }
-  },
-  "fb-401879236": {
-   "start": "2026-11-21T15:00Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/chelsea-leeds/s26111162451515521",
-    "until": "2026-11-23T17:55:00.000Z"
    }
   },
   "fb-401879232": {
