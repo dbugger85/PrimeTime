@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-24T12:45:50.396Z",
+ "lastFull": "2026-12-24T15:41:01.110Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -677,10 +677,6 @@
   "fb-401843502": {
    "code": "title",
    "start": "2026-12-04T18:00Z"
-  },
-  "fb-401882804": {
-   "code": "title",
-   "start": "2026-11-22T13:00Z"
   },
   "fb-401882801": {
    "code": "relegation",
@@ -2810,13 +2806,6 @@
    "start": "2026-11-24T20:00Z",
    "tv2play": {
     "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/arsenal-dortmund-t9g0s7kw"
-   }
-  },
-  "fb-401879234": {
-   "start": "2026-11-22T14:00Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/hull-brighton/s26111103145321945",
-    "until": "2026-11-24T16:30:00.000Z"
    }
   },
   "fb-401878755": {
