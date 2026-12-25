@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-25T17:40:51.181Z",
+ "lastFull": "2026-12-25T20:31:03.388Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -670,10 +670,6 @@
   "fb-401843502": {
    "code": "title",
    "start": "2026-12-04T18:00Z"
-  },
-  "fb-401882802": {
-   "code": "relegation",
-   "start": "2026-11-23T20:00Z"
   },
   "fb-401882793": {
    "code": "title",
@@ -2779,13 +2775,6 @@
    "start": "2026-11-24T20:00Z",
    "tv2play": {
     "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/arsenal-dortmund-t9g0s7kw"
-   }
-  },
-  "fb-401879237": {
-   "start": "2026-11-23T20:00Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/brentford-everton/s26111359021920426",
-    "until": "2026-11-25T22:30:00.000Z"
    }
   },
   "fb-401915379": {
