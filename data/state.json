@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-26T13:46:08.624Z",
+ "lastFull": "2026-12-26T16:40:46.909Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -1611,10 +1611,6 @@
    "code": "relegation",
    "start": "2027-01-02T20:00Z"
   },
-  "fb-401879670": {
-   "code": "playoff",
-   "start": "2026-12-29T20:15Z"
-  },
   "fb-401879180": {
    "code": "title",
    "start": "2027-01-03T16:30Z"
@@ -1750,6 +1746,10 @@
   "fb-401875089": {
    "code": "top4",
    "start": "2027-01-09T17:00Z"
+  },
+  "fb-401879194": {
+   "code": "top4",
+   "start": "2026-12-30T20:15Z"
   }
  },
  "calTeams": {
@@ -3857,9 +3857,9 @@
     "Manchester City": 1.9375,
     "Brighton & Hove Albion": 1.875,
     "Liverpool": 1.8125,
-    "Leeds United": 1.6875,
+    "Aston Villa": 1.6470588235294117,
+    "Leeds United": 1.588235294117647,
     "Brentford": 1.5625,
-    "Aston Villa": 1.5625,
     "Newcastle United": 1.5625,
     "Hull City": 1.5,
     "Chelsea": 1.4375,
@@ -4015,19 +4015,19 @@
     "Le Havre AC": 0.5714285714285714
    },
    "eng.2": {
-    "Middlesbrough": 2.0454545454545454,
+    "Middlesbrough": 1.9565217391304348,
     "Wolverhampton Wanderers": 1.9090909090909092,
     "West Bromwich Albion": 1.9090909090909092,
     "Stoke City": 1.9090909090909092,
     "Birmingham City": 1.6363636363636365,
     "Southampton": 1.5909090909090908,
+    "Sheffield United": 1.5217391304347827,
     "Swansea City": 1.5909090909090908,
     "West Ham United": 1.5454545454545454,
+    "Bolton Wanderers": 1.434782608695652,
     "Norwich City": 1.4545454545454546,
-    "Sheffield United": 1.4545454545454546,
     "Queens Park Rangers": 1.4545454545454546,
     "Wrexham": 1.4545454545454546,
-    "Bolton Wanderers": 1.3636363636363635,
     "Portsmouth": 1.3181818181818181,
     "Blackburn Rovers": 1.3181818181818181,
     "Cardiff City": 1.2727272727272727,
@@ -4037,7 +4037,7 @@
     "Watford": 0.9090909090909091,
     "Derby County": 0.8636363636363636,
     "Bristol City": 0.8636363636363636,
-    "Burnley": 0.7727272727272727,
+    "Burnley": 0.7391304347826086,
     "Preston North End": 0.6818181818181818
    },
    "uefa.europa": {
