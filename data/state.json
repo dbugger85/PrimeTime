@@ -5297,5 +5297,31 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401880070": {
+   "comp": "eng.2",
+   "teams": [
+    "Preston North End",
+    "Derby County"
+   ],
+   "played": [
+    22,
+    22
+   ],
+   "at": "2026-12-26T16:55:38.826Z"
+  },
+  "fb-401879680": {
+   "comp": "eng.2",
+   "teams": [
+    "Stoke City",
+    "Wrexham"
+   ],
+   "played": [
+    22,
+    22
+   ],
+   "at": "2026-12-26T16:55:38.826Z"
+  }
+ }
 }
