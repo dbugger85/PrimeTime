@@ -5297,19 +5297,5 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1,
- "tablesPending": {
-  "fb-401879681": {
-   "comp": "eng.2",
-   "teams": [
-    "Sheffield United",
-    "Middlesbrough"
-   ],
-   "played": [
-    22,
-    22
-   ],
-   "at": "2026-12-26T14:21:06.153Z"
-  }
- }
+ "espnXg": 1
 }
