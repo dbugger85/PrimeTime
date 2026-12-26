@@ -5297,5 +5297,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401878733": {
+   "comp": "eng.1",
+   "teams": [
+    "Hull City",
+    "Liverpool"
+   ],
+   "played": [
+    16,
+    16
+   ],
+   "at": "2026-12-26T19:25:58.631Z"
+  }
+ }
 }
