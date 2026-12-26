@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-26T19:31:06.067Z",
+ "lastFull": "2026-12-26T22:25:57.439Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -703,26 +703,6 @@
    "code": "title",
    "start": "2026-12-05T20:00Z"
   },
-  "fb-401880146": {
-   "code": "relegation",
-   "start": "2026-11-24T19:45Z"
-  },
-  "fb-401880145": {
-   "code": "title",
-   "start": "2026-11-24T19:45Z"
-  },
-  "fb-401880144": {
-   "code": "title",
-   "start": "2026-11-24T19:45Z"
-  },
-  "fb-401880142": {
-   "code": "title",
-   "start": "2026-11-24T19:45Z"
-  },
-  "fb-401880141": {
-   "code": "title",
-   "start": "2026-11-24T20:00Z"
-  },
   "fb-401880140": {
    "code": "title",
    "start": "2026-11-25T19:45Z"
@@ -798,10 +778,6 @@
   "fb-401880113": {
    "code": "title",
    "start": "2026-12-05T15:00Z"
-  },
-  "fb-401880147": {
-   "code": "relegation",
-   "start": "2026-11-24T19:45Z"
   },
   "fb-401843504": {
    "code": "relegation",
@@ -2807,24 +2783,6 @@
   }
  },
  "links": {
-  "fb-401915295": {
-   "start": "2026-11-24T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/arsenal-dortmund-t9g0s7kw"
-   }
-  },
-  "fb-401915379": {
-   "start": "2026-11-24T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/manchester-city-napoli-y10vprmj"
-   }
-  },
-  "fb-401915298": {
-   "start": "2026-11-24T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/real-madrid-psv-q8ecx7zn"
-   }
-  },
   "fb-401879225": {
    "start": "2026-11-27T20:00Z",
    "viaplay": {
@@ -2858,30 +2816,6 @@
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/everton-liverpool/s26111912810868932",
     "until": "2026-12-01T15:30:00.000Z"
-   }
-  },
-  "fb-401915296": {
-   "start": "2026-11-24T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/como-aek-054fd321"
-   }
-  },
-  "fb-401915294": {
-   "start": "2026-11-24T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/feyenoord-porto-83v0n33y"
-   }
-  },
-  "fb-401915299": {
-   "start": "2026-11-24T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/leipzig-lens-2sqa3x4h"
-   }
-  },
-  "fb-401915297": {
-   "start": "2026-11-24T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/slovan-bratislava-real-betis-fj2fvr29"
    }
   },
   "fb-401915378": {
@@ -3866,14 +3800,14 @@
   "ppg": {
    "eng.1": {
     "Arsenal": 2.3125,
+    "Manchester City": 2,
     "Brighton & Hove Albion": 1.9411764705882353,
-    "Manchester City": 1.9375,
     "Liverpool": 1.7647058823529411,
     "Aston Villa": 1.6470588235294117,
     "Leeds United": 1.588235294117647,
     "Brentford": 1.5294117647058822,
     "Hull City": 1.4705882352941178,
-    "Newcastle United": 1.5625,
+    "Newcastle United": 1.4705882352941178,
     "Chelsea": 1.4375,
     "Tottenham Hotspur": 1.3529411764705883,
     "AFC Bournemouth": 1.3529411764705883,
