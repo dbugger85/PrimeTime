@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Oslo
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:fb-401915814@primetime
-DTSTAMP:20261126T174500Z
-DTSTART:20261126T174500Z
-DTEND:20261126T194500Z
-SUMMARY:Brighton & Hove Albion – CSU Craiova
-LOCATION:Viaplay
-DESCRIPTION:Conference League · Top-8 race\nWatch on Viaplay\nhttps://dbug
- ger85.github.io/PrimeTime/
-URL:https://dbugger85.github.io/PrimeTime/
-END:VEVENT
-BEGIN:VEVENT
 UID:fb-401879231@primetime
 DTSTAMP:20261129T140500Z
 DTSTART:20261129T140500Z
@@ -113,8 +102,8 @@ DTSTART:20261229T193000Z
 DTEND:20261229T213000Z
 SUMMARY:Tottenham Hotspur – Brighton & Hove Albion
 LOCATION:Viaplay
-DESCRIPTION:Premier League\nWatch on Viaplay\nhttps://dbugger85.github.io/P
- rimeTime/
+DESCRIPTION:Premier League · Title race\nWatch on Viaplay\nhttps://dbugger
+ 85.github.io/PrimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
 BEGIN:VEVENT
@@ -124,8 +113,8 @@ DTSTART:20270102T123000Z
 DTEND:20270102T143000Z
 SUMMARY:Brighton & Hove Albion – Manchester United
 LOCATION:Viaplay
-DESCRIPTION:Premier League · Relegation battle\nWatch on Viaplay\nhttps://
- dbugger85.github.io/PrimeTime/
+DESCRIPTION:Premier League · Title race\nWatch on Viaplay\nhttps://dbugger
+ 85.github.io/PrimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
 BEGIN:VEVENT
@@ -135,8 +124,8 @@ DTSTART:20270105T193000Z
 DTEND:20270105T213000Z
 SUMMARY:Brighton & Hove Albion – AFC Bournemouth
 LOCATION:Viaplay
-DESCRIPTION:Premier League\nWatch on Viaplay\nhttps://dbugger85.github.io/P
- rimeTime/
+DESCRIPTION:Premier League · Title race\nWatch on Viaplay\nhttps://dbugger
+ 85.github.io/PrimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
 END:VCALENDAR
