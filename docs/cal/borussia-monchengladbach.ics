@@ -51,4 +51,15 @@ DESCRIPTION:Bundesliga · Relegation battle\nWatch on Viaplay\nhttps://dbug
  ger85.github.io/PrimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
+BEGIN:VEVENT
+UID:fb-401884687@primetime
+DTSTAMP:20270109T173000Z
+DTSTART:20270109T173000Z
+DTEND:20270109T193000Z
+SUMMARY:Borussia Mönchengladbach – Bayern Munich
+LOCATION:Viaplay
+DESCRIPTION:Bundesliga · Title race\nWatch on Viaplay\nhttps://dbugger85.g
+ ithub.io/PrimeTime/
+URL:https://dbugger85.github.io/PrimeTime/
+END:VEVENT
 END:VCALENDAR
