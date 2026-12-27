@@ -5261,5 +5261,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401878735": {
+   "comp": "eng.1",
+   "teams": [
+    "Crystal Palace",
+    "Arsenal"
+   ],
+   "played": [
+    16,
+    16
+   ],
+   "at": "2026-12-27T20:55:50.101Z"
+  }
+ }
 }
