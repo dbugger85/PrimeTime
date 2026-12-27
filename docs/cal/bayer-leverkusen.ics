@@ -62,4 +62,15 @@ DESCRIPTION:Bundesliga · Title race\nWatch on Viaplay\nhttps://dbugger85.g
  ithub.io/PrimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
+BEGIN:VEVENT
+UID:fb-401884686@primetime
+DTSTAMP:20270110T163000Z
+DTSTART:20270110T163000Z
+DTEND:20270110T183000Z
+SUMMARY:Hamburg SV – Bayer Leverkusen
+LOCATION:Viaplay
+DESCRIPTION:Bundesliga · Title race\nWatch on Viaplay\nhttps://dbugger85.g
+ ithub.io/PrimeTime/
+URL:https://dbugger85.github.io/PrimeTime/
+END:VEVENT
 END:VCALENDAR
