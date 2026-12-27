@@ -5271,5 +5271,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401879195": {
+   "comp": "eng.1",
+   "teams": [
+    "Manchester United",
+    "Nottingham Forest"
+   ],
+   "played": [
+    16,
+    16
+   ],
+   "at": "2026-12-27T18:25:39.367Z"
+  }
+ }
 }
