@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-27T18:31:06.166Z",
+ "lastFull": "2026-12-27T21:25:40.569Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -587,18 +587,6 @@
   "AL62943"
  ],
  "stakes": {
-  "fb-401915291": {
-   "code": "playoff",
-   "start": "2026-11-25T20:00Z"
-  },
-  "fb-401915376": {
-   "code": "playoff",
-   "start": "2026-11-25T20:00Z"
-  },
-  "fb-401915375": {
-   "code": "playoff",
-   "start": "2026-11-25T20:00Z"
-  },
   "fb-401915517": {
    "code": "top8",
    "start": "2026-11-26T17:45Z"
@@ -702,22 +690,6 @@
   "fb-401882783": {
    "code": "title",
    "start": "2026-12-05T20:00Z"
-  },
-  "fb-401880140": {
-   "code": "title",
-   "start": "2026-11-25T19:45Z"
-  },
-  "fb-401880139": {
-   "code": "title",
-   "start": "2026-11-25T19:45Z"
-  },
-  "fb-401880137": {
-   "code": "relegation",
-   "start": "2026-11-25T19:45Z"
-  },
-  "fb-401880138": {
-   "code": "title",
-   "start": "2026-11-25T20:00Z"
   },
   "fb-401880129": {
    "code": "title",
@@ -2842,42 +2814,6 @@
     "until": "2026-12-01T15:30:00.000Z"
    }
   },
-  "fb-401915291": {
-   "start": "2026-11-25T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/atletico-viking-xyan21j6"
-   }
-  },
-  "fb-401915292": {
-   "start": "2026-11-25T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/club-brugge-liverpool-wvf7qh6z"
-   }
-  },
-  "fb-401915377": {
-   "start": "2026-11-25T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/lille-bayern-6vrfvjv9"
-   }
-  },
-  "fb-401915373": {
-   "start": "2026-11-25T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/sporting-cp-manchester-united-8d8ma177"
-   }
-  },
-  "fb-401915376": {
-   "start": "2026-11-25T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/inter-stuttgart-300bqhm5"
-   }
-  },
-  "fb-401915375": {
-   "start": "2026-11-25T20:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/uefa-champions-league-rbxjhx5m/shakhtar-fenerbahce-je5j1527"
-   }
-  },
   "fb-401879224": {
    "start": "2026-11-29T14:05Z",
    "viaplay": {
@@ -3544,6 +3480,13 @@
     "url": "https://viaplay.no/sport/fotball/premier-league/newcastle-nottingham-forest/s26122193774188851",
     "until": "2027-01-01T22:00:00.000Z"
    }
+  },
+  "fb-401879193": {
+   "start": "2026-12-30T19:30Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/crystal-palace-bournemouth/s26121876898310402",
+    "until": "2027-01-01T22:00:00.000Z"
+   }
   }
  },
  "ratings": {
@@ -3817,7 +3760,7 @@
   },
   "ppg": {
    "eng.1": {
-    "Arsenal": 2.3125,
+    "Arsenal": 2.235294117647059,
     "Manchester City": 2,
     "Brighton & Hove Albion": 1.9411764705882353,
     "Liverpool": 1.7647058823529411,
@@ -3835,8 +3778,8 @@
     "Coventry City": 0.9411764705882353,
     "Manchester United": 0.8235294117647058,
     "Fulham": 0.7647058823529411,
-    "Ipswich Town": 0.7647058823529411,
-    "Crystal Palace": 0.75
+    "Crystal Palace": 0.7647058823529411,
+    "Ipswich Town": 0.7647058823529411
    },
    "uefa.champions": {
     "Real Madrid": 3,
