@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-28T17:31:06.322Z",
+ "lastFull": "2026-12-28T20:25:39.281Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -587,46 +587,6 @@
   "AL62943"
  ],
  "stakes": {
-  "fb-401915517": {
-   "code": "top8",
-   "start": "2026-11-26T17:45Z"
-  },
-  "fb-401915504": {
-   "code": "playoff",
-   "start": "2026-11-26T20:00Z"
-  },
-  "fb-401915505": {
-   "code": "playoff",
-   "start": "2026-11-26T20:00Z"
-  },
-  "fb-401915503": {
-   "code": "playoff",
-   "start": "2026-11-26T20:00Z"
-  },
-  "fb-401915514": {
-   "code": "playoff",
-   "start": "2026-11-26T20:00Z"
-  },
-  "fb-401915515": {
-   "code": "playoff",
-   "start": "2026-11-26T20:00Z"
-  },
-  "fb-401915814": {
-   "code": "top8",
-   "start": "2026-11-26T17:45Z"
-  },
-  "fb-401915810": {
-   "code": "playoff",
-   "start": "2026-11-26T17:45Z"
-  },
-  "fb-401915806": {
-   "code": "playoff",
-   "start": "2026-11-26T20:00Z"
-  },
-  "fb-401915804": {
-   "code": "playoff",
-   "start": "2026-11-26T20:00Z"
-  },
   "fb-401843492": {
    "code": "title",
    "start": "2026-11-28T15:00Z"
@@ -3515,6 +3475,20 @@
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/ipswich-chelsea/s26122195988892807",
     "until": "2027-01-01T22:45:00.000Z"
+   }
+  },
+  "fb-401879182": {
+   "start": "2027-01-01T20:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/leeds-everton/s26122171110194398",
+    "until": "2027-01-03T23:00:00.000Z"
+   }
+  },
+  "fb-401878728": {
+   "start": "2027-01-02T12:30Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/brighton-man-united/s26122164434598227",
+    "until": "2027-01-04T15:25:00.000Z"
    }
   }
  },
