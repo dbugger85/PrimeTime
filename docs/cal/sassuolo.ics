@@ -73,4 +73,15 @@ DESCRIPTION:Serie A · Relegation battle\nWatch on VG+ Sport\nhttps://dbugg
  er85.github.io/PrimeTime/
 URL:https://dbugger85.github.io/PrimeTime/
 END:VEVENT
+BEGIN:VEVENT
+UID:fb-401874854@primetime
+DTSTAMP:20270111T173000Z
+DTSTART:20270111T173000Z
+DTEND:20270111T193000Z
+SUMMARY:Cagliari – Sassuolo
+LOCATION:VG+ Sport
+DESCRIPTION:Serie A\nWatch on VG+ Sport\nhttps://dbugger85.github.io/PrimeT
+ ime/
+URL:https://dbugger85.github.io/PrimeTime/
+END:VEVENT
 END:VCALENDAR
