@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-28T14:40:50.955Z",
+ "lastFull": "2026-12-28T17:31:06.322Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -3501,6 +3501,20 @@
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/coventry-brentford/s26121870788731678",
     "until": "2027-01-01T22:00:00.000Z"
+   }
+  },
+  "fb-401879194": {
+   "start": "2026-12-30T20:15Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/aston-villa-liverpool/s26122192224658940",
+    "until": "2027-01-01T23:15:00.000Z"
+   }
+  },
+  "fb-401879189": {
+   "start": "2026-12-30T20:15Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/ipswich-chelsea/s26122195988892807",
+    "until": "2027-01-01T22:45:00.000Z"
    }
   }
  },
