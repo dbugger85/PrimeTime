@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-29T16:31:08.931Z",
+ "lastFull": "2026-12-29T19:25:40.281Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -3510,6 +3510,27 @@
    "start": "2027-01-02T15:00Z",
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/sunderland-hull/s26122111218410878",
+    "until": "2027-01-04T17:30:00.000Z"
+   }
+  },
+  "fb-401879185": {
+   "start": "2027-01-02T15:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/arsenal-ipswich/s26122137259742051",
+    "until": "2027-01-04T17:30:00.000Z"
+   }
+  },
+  "fb-401879184": {
+   "start": "2027-01-02T15:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/brentford-crystal-palace/s26122167115128093",
+    "until": "2027-01-04T17:30:00.000Z"
+   }
+  },
+  "fb-401879179": {
+   "start": "2027-01-02T15:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/nottingham-forest-fulham/s26122155488241298",
     "until": "2027-01-04T17:30:00.000Z"
    }
   }
