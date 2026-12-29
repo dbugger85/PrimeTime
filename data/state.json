@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-29T13:41:06.682Z",
+ "lastFull": "2026-12-29T16:31:08.931Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -3504,6 +3504,13 @@
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/liverpool-coventry/s26122145245526544",
     "until": "2027-01-04T17:55:00.000Z"
+   }
+  },
+  "fb-401879178": {
+   "start": "2027-01-02T15:00Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/sunderland-hull/s26122111218410878",
+    "until": "2027-01-04T17:30:00.000Z"
    }
   }
  },
