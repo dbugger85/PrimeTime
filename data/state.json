@@ -5250,5 +5250,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401879186": {
+   "comp": "eng.1",
+   "teams": [
+    "Tottenham Hotspur",
+    "Brighton & Hove Albion"
+   ],
+   "played": [
+    17,
+    17
+   ],
+   "at": "2026-12-29T21:20:48.417Z"
+  }
+ }
 }
