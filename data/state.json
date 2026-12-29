@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-29T19:25:40.281Z",
+ "lastFull": "2026-12-29T22:15:53.630Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -650,10 +650,6 @@
   "fb-401882783": {
    "code": "title",
    "start": "2026-12-05T20:00Z"
-  },
-  "fb-401880129": {
-   "code": "title",
-   "start": "2026-11-27T20:00Z"
   },
   "fb-401880133": {
    "code": "title",
@@ -1459,10 +1455,6 @@
    "code": "title",
    "start": "2027-01-01T15:00Z"
   },
-  "fb-401880562": {
-   "code": "relegation",
-   "start": "2027-01-01T15:00Z"
-  },
   "fb-401880563": {
    "code": "title",
    "start": "2027-01-01T15:00Z"
@@ -1675,10 +1667,6 @@
    "code": "playoff",
    "start": "2026-12-29T20:15Z"
   },
-  "fb-401879665": {
-   "code": "title",
-   "start": "2027-01-01T15:00Z"
-  },
   "fb-401882745": {
    "code": "europe",
    "start": "2027-01-10T17:30Z"
@@ -1722,6 +1710,10 @@
   "fb-401884676": {
    "code": "title",
    "start": "2027-01-12T19:30Z"
+  },
+  "fb-401879659": {
+   "code": "relegation",
+   "start": "2027-01-01T15:00Z"
   }
  },
  "calTeams": {
@@ -2755,13 +2747,6 @@
   }
  },
  "links": {
-  "fb-401879225": {
-   "start": "2026-11-27T20:00Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/nottingham-forest-chelsea/s26111871645943280",
-    "until": "2026-11-29T23:00:00.000Z"
-   }
-  },
   "fb-401879227": {
    "start": "2026-11-28T15:00Z",
    "viaplay": {
@@ -3533,6 +3518,13 @@
     "url": "https://viaplay.no/sport/fotball/premier-league/nottingham-forest-fulham/s26122155488241298",
     "until": "2027-01-04T17:30:00.000Z"
    }
+  },
+  "fb-401878729": {
+   "start": "2027-01-02T17:30Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/bournemouth-aston-villa/s26122181991458213",
+    "until": "2027-01-04T20:30:00.000Z"
+   }
   }
  },
  "ratings": {
@@ -3807,19 +3799,19 @@
   "ppg": {
    "eng.1": {
     "Arsenal": 2.235294117647059,
-    "Manchester City": 2,
-    "Brighton & Hove Albion": 1.9411764705882353,
+    "Manchester City": 1.9444444444444444,
+    "Brighton & Hove Albion": 1.8888888888888888,
+    "Leeds United": 1.6666666666666667,
     "Liverpool": 1.7647058823529411,
     "Aston Villa": 1.6470588235294117,
-    "Leeds United": 1.588235294117647,
     "Brentford": 1.5294117647058822,
     "Chelsea": 1.5294117647058822,
-    "Hull City": 1.4705882352941178,
     "Newcastle United": 1.4705882352941178,
-    "Tottenham Hotspur": 1.3529411764705883,
+    "Hull City": 1.3888888888888888,
+    "Tottenham Hotspur": 1.3333333333333333,
     "AFC Bournemouth": 1.3529411764705883,
+    "Everton": 1.0555555555555556,
     "Nottingham Forest": 1.0588235294117647,
-    "Everton": 1.0588235294117647,
     "Sunderland": 1,
     "Coventry City": 0.9411764705882353,
     "Manchester United": 0.8235294117647058,
@@ -3968,30 +3960,30 @@
     "Le Havre AC": 0.5714285714285714
    },
    "eng.2": {
-    "Middlesbrough": 1.9565217391304348,
-    "Wolverhampton Wanderers": 1.8695652173913044,
-    "West Bromwich Albion": 1.8695652173913044,
-    "Stoke City": 1.826086956521739,
-    "Birmingham City": 1.6956521739130435,
-    "Swansea City": 1.565217391304348,
-    "West Ham United": 1.5217391304347827,
-    "Southampton": 1.5217391304347827,
-    "Sheffield United": 1.5217391304347827,
-    "Wrexham": 1.5217391304347827,
-    "Norwich City": 1.434782608695652,
-    "Queens Park Rangers": 1.434782608695652,
-    "Bolton Wanderers": 1.434782608695652,
-    "Portsmouth": 1.3043478260869565,
-    "Blackburn Rovers": 1.2608695652173914,
-    "Cardiff City": 1.2173913043478262,
-    "Charlton Athletic": 1.2173913043478262,
-    "Millwall": 1.173913043478261,
-    "Lincoln City": 0.9565217391304348,
-    "Watford": 0.9130434782608695,
-    "Derby County": 0.8695652173913043,
-    "Bristol City": 0.8695652173913043,
-    "Burnley": 0.7391304347826086,
-    "Preston North End": 0.6956521739130435
+    "Middlesbrough": 2,
+    "Stoke City": 1.875,
+    "Wolverhampton Wanderers": 1.8333333333333333,
+    "West Bromwich Albion": 1.7916666666666667,
+    "Birmingham City": 1.625,
+    "West Ham United": 1.5833333333333333,
+    "Swansea City": 1.5416666666666667,
+    "Norwich City": 1.5,
+    "Sheffield United": 1.5,
+    "Southampton": 1.4583333333333333,
+    "Wrexham": 1.4583333333333333,
+    "Queens Park Rangers": 1.4166666666666667,
+    "Bolton Wanderers": 1.375,
+    "Blackburn Rovers": 1.3333333333333333,
+    "Cardiff City": 1.2916666666666667,
+    "Millwall": 1.25,
+    "Portsmouth": 1.25,
+    "Charlton Athletic": 1.1666666666666667,
+    "Watford": 0.9166666666666666,
+    "Lincoln City": 0.9166666666666666,
+    "Derby County": 0.875,
+    "Burnley": 0.8333333333333334,
+    "Bristol City": 0.8333333333333334,
+    "Preston North End": 0.7916666666666666
    },
    "uefa.europa": {
     "Juventus": 2.6666666666666665,
