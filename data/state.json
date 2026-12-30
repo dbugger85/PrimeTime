@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-30T18:25:40.731Z",
+ "lastFull": "2026-12-30T21:15:51.423Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -606,10 +606,6 @@
   "fb-401843502": {
    "code": "title",
    "start": "2026-12-04T18:00Z"
-  },
-  "fb-401882789": {
-   "code": "title",
-   "start": "2026-11-28T20:00Z"
   },
   "fb-401882787": {
    "code": "relegation",
@@ -795,10 +791,6 @@
    "code": "relegation",
    "start": "2026-12-11T20:00Z"
   },
-  "fb-401874977": {
-   "code": "title",
-   "start": "2026-11-28T19:45Z"
-  },
   "fb-401875031": {
    "code": "relegation",
    "start": "2026-11-29T11:30Z"
@@ -850,22 +842,6 @@
   "fb-401874982": {
    "code": "relegation",
    "start": "2026-12-12T17:00Z"
-  },
-  "fb-401876391": {
-   "code": "relegation",
-   "start": "2026-11-28T19:45Z"
-  },
-  "fb-401876390": {
-   "code": "title",
-   "start": "2026-11-28T19:45Z"
-  },
-  "fb-401876388": {
-   "code": "relegation",
-   "start": "2026-11-28T19:45Z"
-  },
-  "fb-401876387": {
-   "code": "title",
-   "start": "2026-11-28T19:45Z"
   },
   "fb-401876393": {
    "code": "relegation",
