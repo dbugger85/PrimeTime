@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-30T12:40:51.224Z",
+ "lastFull": "2026-12-30T15:31:07.466Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -587,10 +587,6 @@
   "AL62943"
  ],
  "stakes": {
-  "fb-401843492": {
-   "code": "title",
-   "start": "2026-11-28T15:00Z"
-  },
   "fb-401843497": {
    "code": "europe",
    "start": "2026-11-28T17:00Z"
@@ -651,26 +647,6 @@
    "code": "title",
    "start": "2026-12-05T20:00Z"
   },
-  "fb-401880136": {
-   "code": "title",
-   "start": "2026-11-28T15:00Z"
-  },
-  "fb-401880134": {
-   "code": "relegation",
-   "start": "2026-11-28T15:00Z"
-  },
-  "fb-401880132": {
-   "code": "relegation",
-   "start": "2026-11-28T15:00Z"
-  },
-  "fb-401880127": {
-   "code": "title",
-   "start": "2026-11-28T15:00Z"
-  },
-  "fb-401880126": {
-   "code": "title",
-   "start": "2026-11-28T15:00Z"
-  },
   "fb-401880119": {
    "code": "title",
    "start": "2026-12-05T12:30Z"
@@ -726,10 +702,6 @@
   "fb-401882792": {
    "code": "relegation",
    "start": "2026-11-30T20:00Z"
-  },
-  "fb-401882796": {
-   "code": "relegation",
-   "start": "2026-11-28T13:00Z"
   },
   "fb-401915285": {
    "code": "top8",
@@ -830,10 +802,6 @@
   "fb-401882773": {
    "code": "relegation",
    "start": "2026-12-11T20:00Z"
-  },
-  "fb-401875081": {
-   "code": "relegation",
-   "start": "2026-11-28T14:00Z"
   },
   "fb-401874826": {
    "code": "title",
@@ -2755,20 +2723,6 @@
   }
  },
  "links": {
-  "fb-401879227": {
-   "start": "2026-11-28T15:00Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/leeds-coventry/s26111871440202951",
-    "until": "2026-11-30T17:30:00.000Z"
-   }
-  },
-  "fb-401879226": {
-   "start": "2026-11-28T15:00Z",
-   "viaplay": {
-    "url": "https://viaplay.no/sport/fotball/premier-league/man-united-brentford/s26111837360768851",
-    "until": "2026-11-30T18:30:00.000Z"
-   }
-  },
   "fb-401878752": {
    "start": "2026-11-28T17:30Z",
    "viaplay": {
@@ -2858,12 +2812,6 @@
    "viaplay": {
     "url": "https://viaplay.no/sport/fotball/premier-league/bournemouth-brighton/s26112345319631858",
     "until": "2026-12-04T22:45:00.000Z"
-   }
-  },
-  "fb-401843492": {
-   "start": "2026-11-28T15:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/bodoe-glimt-kfum-oslo-p4p4km9e"
    }
   },
   "fb-401879217": {
