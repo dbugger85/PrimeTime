@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2026-12-31T08:45:49.348Z",
+ "lastFull": "2026-12-31T11:40:54.918Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -792,10 +792,6 @@
   "fb-401882773": {
    "code": "relegation",
    "start": "2026-12-11T20:00Z"
-  },
-  "fb-401875031": {
-   "code": "relegation",
-   "start": "2026-11-29T11:30Z"
   },
   "fb-401874992": {
    "code": "relegation",
