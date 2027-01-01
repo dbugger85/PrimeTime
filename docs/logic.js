@@ -18,6 +18,7 @@ export function adviceText(a) {
   if (a?.code === 'watch') { // winter: the bibs (start numbers) where the top 3 started
     const bibs = joinAnd(a.ranges.map(([x, y]) => `${x}–${y}`));
     if (a.unit === 'bib') return `Watch bibs ${bibs}`;
+    if (a.unit === 'round') return `${a.ranges.length ? 'Watch round 1, then' : 'Skip round 1, then watch'} the last ${a.last} jumpers in round 2`;
     const run2 = a.last >= 30 ? 'all of run 2' : `the last ${a.last} in run 2`;
     return a.ranges.length ? `Run 1: bibs ${bibs}, then ${run2}` : `Skip run 1, then watch ${run2}`;
   }
@@ -31,6 +32,9 @@ export function adviceText(a) {
   if (a.unit === 'stage') return `Start after shooting ${r[0][1]}`; // biathlon: never the last shooting or the finish
   if (a.unit === 'leg') return `Start at leg ${r[0][1] + 1}`; // relays: never the last leg
   if (a.unit === 'run') return 'Skip run 1'; // alpine: run 2 decides it
+  if (a.unit === 'round') return 'Skip round 1'; // ski jumping
+  if (a.unit === 'quarterfinals') return 'Start from the semi-finals'; // cross-country sprints
+  if (a.unit === 'third' || a.unit === 'half') return `Skip the first ${a.unit}`; // cross-country mass starts
   if (a.unit === 'hole') return `Start at hole ${r[0][1] + 1}`; // golf: hole 7, 10 or 13, never later
   if (a.unit === 'lap') {
     return `Watch the start, then skip laps ${joinAnd(r.map(([x, y]) => `${x}–${y}`))}`;
@@ -123,7 +127,7 @@ export function isFavorite(e, favs, view) {
 export const favCount = (favs) => (favs ? favs.teams.length + favs.players.length + (favs.winter?.length ?? 0) + (favs.f1 ? 1 : 0) : 0);
 
 // "biathlon:women" -> "Biathlon (women)".
-const WINTER_NAMES = { biathlon: 'Biathlon', alpine: 'Alpine', 'cross-country': 'Cross-country' };
+const WINTER_NAMES = { biathlon: 'Biathlon', alpine: 'Alpine', 'cross-country': 'Cross-country', 'ski-jumping': 'Ski jumping' };
 export const winterLabel = (key) => { const [comp, g] = key.split(':'); return `${WINTER_NAMES[comp] ?? comp} (${g})`; };
 
 // Adds the name if it's missing, removes it if it's there. kind: 'teams' | 'players' | 'winter'.
@@ -208,7 +212,9 @@ export function stageDays(e) {
   return first.slice(0, 7) === last.slice(0, 7) ? `${fmt(first)}–${fmt(last, true)}` : `${fmt(first, true)}–${fmt(last, true)}`;
 }
 // The day heading in "Coming up".
-export const upcomingDay = (e, now = new Date()) => (e.status === 'live' ? 'Live now' : e.timeTbc ? `${stageDays(e)} · day not set yet` : dayLabel(e.start, now));
+// A FIS race can have its day but not its time yet (`until` is then the same day): an ordinary day heading.
+export const dayKnown = (e) => e.until === e.start.slice(0, 10);
+export const upcomingDay = (e, now = new Date()) => (e.status === 'live' ? 'Live now' : e.timeTbc && !dayKnown(e) ? `${stageDays(e)} · day not set yet` : dayLabel(e.start, now));
 
 // prefs: { sport, services[], leagues[], comp, days, minScore, sort, round, draw, hideWatched, favsOnly, favs }
 export function filterEvents(events, prefs, watched = new Set(), now = Date.now()) {

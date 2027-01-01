@@ -9,7 +9,7 @@ import { FORECASTS, OUTLOOKS, STAKES } from './prematch.mjs';
 const rights = JSON.parse(readFileSync(new URL('./rights/norway.json', import.meta.url)));
 
 export const ADVICE_CODES = ['full', 'highlights', 'skip', 'watch'];
-const UNITS = ['min', 'lap', 'set', 'stage', 'leg', 'run', 'bib', 'hole']; // stage, leg: biathlon; run: alpine; bib: winter; hole: golf
+const UNITS = ['min', 'lap', 'set', 'stage', 'leg', 'run', 'round', 'quarterfinals', 'third', 'half', 'bib', 'hole']; // stage, leg: biathlon; run: alpine; round: ski jumping; quarterfinals, third, half: cross-country; bib: winter; hole: golf
 
 // ctx { country, series, start } is used by entries with rules (winter sports):
 // the first rule whose conditions all match decides, otherwise `services`.
@@ -29,7 +29,7 @@ function cleanAdvice(a) {
   if (!UNITS.includes(a.unit)) throw new Error(`Unknown advice unit: ${a.unit}`);
   const ranges = a.ranges.slice(0, 3).map(([from, to]) => [Math.round(from), Math.round(to)]);
   // Watch tips: bibs to watch; alpine two-run races also `last` (run-2 starters), and no run-1 bibs means skip run 1.
-  if (a.code === 'watch') return a.unit === 'run' ? { code: 'watch', unit: 'run', ranges, last: Math.round(a.last) } : { code: 'watch', unit: a.unit, ranges };
+  if (a.code === 'watch') return a.unit === 'run' || a.unit === 'round' ? { code: 'watch', unit: a.unit, ranges, last: Math.round(a.last) } : { code: 'watch', unit: a.unit, ranges };
   return { code: 'skip', unit: a.unit, ranges };
 }
 
@@ -145,13 +145,16 @@ export const publishF1 = (race, scored) => ({
   ...f1Session(race),
 });
 
-// Winter sports: biathlon, alpine and cross-country races. No athlete names:
+// Winter sports: biathlon, alpine, cross-country and ski jumping. No athlete names:
 // start lists (pursuit order, mass start fields, run-2 order) give earlier results away.
 // The strip has a fixed length per race type, whatever happened.
+// Rounds on the programme: 2, a super team event 3, and the individual Ski Flying World Championships 4 (over two days).
+export const jumpingRounds = (race) => (/super team/i.test(race.name) ? 3 : race.series === 'Ski Flying World Championships' && !/team/i.test(race.name) ? 4 : 2);
 export function winterSegments(race, segments) {
   const n = race.comp === 'biathlon'
     ? (/relay/i.test(race.name) ? 4 : /sprint/i.test(race.name) ? 3 : 5)
-    : race.comp === 'alpine' && /slalom/i.test(race.name) ? 2 : 0;
+    : race.comp === 'alpine' && /slalom/i.test(race.name) ? 2
+      : race.comp === 'ski-jumping' ? jumpingRounds(race) : 0;
   return Array.from({ length: n }, (_, i) => segments[i] ?? 0);
 }
 

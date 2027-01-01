@@ -13,7 +13,7 @@ import { scoreF1, scoreQuali } from '../src/scoring/f1.mjs';
 import { trimFacts, publishFootball, publishTennis, publishF1, publishWinter, upcomingFootball, upcomingTennis, upcomingF1, upcomingWinter, servicesFor, ADVICE_CODES } from '../src/publish.mjs';
 import { factsFromRace as biathlonFacts } from '../src/sources/ibu.mjs';
 import * as fis from '../src/sources/fis.mjs';
-import { scoreBiathlon, scoreAlpine, scoreCrossCountry } from '../src/scoring/winter.mjs';
+import { scoreBiathlon, scoreAlpine, scoreCrossCountry, scoreJumping } from '../src/scoring/winter.mjs';
 import { STAKES, FORECASTS, OUTLOOKS } from '../src/prematch.mjs';
 import * as WEIGHTS from '../src/scoring/weights.mjs';
 import { liveFacts, liveWeightsFrom } from '../docs/live.js';
@@ -97,10 +97,11 @@ export function checkEvent(e) {
   }
   if (e.advice?.code === 'watch') {
     assert.equal(e.sport, 'winter', `${e.id}: bib tips are for winter races`);
-    assert.ok(['bib', 'run'].includes(e.advice.unit), `${e.id}: unit ${e.advice.unit}`);
-    assert.ok(e.advice.ranges.length <= 3 && (e.advice.unit === 'run' || e.advice.ranges.length >= 1));
-    assert.ok(e.advice.ranges.every(([a, b]) => Number.isInteger(a) && Number.isInteger(b) && a <= b && a % 10 === 1 && b % 10 === 0), `${e.id}: windows of ten bibs`);
-    if (e.advice.unit === 'run') assert.ok([10, 15, 20, 30].includes(e.advice.last), `${e.id}: run-2 starters ${e.advice.last}`);
+    assert.ok(['bib', 'run', 'round'].includes(e.advice.unit), `${e.id}: unit ${e.advice.unit}`);
+    assert.ok(e.advice.ranges.length <= 3 && (e.advice.unit !== 'bib' || e.advice.ranges.length >= 1));
+    if (e.advice.unit === 'round') assert.ok(['', '1,1'].includes(e.advice.ranges.join()), `${e.id}: only round 1 is ever named`);
+    else assert.ok(e.advice.ranges.every(([a, b]) => Number.isInteger(a) && Number.isInteger(b) && a <= b && a % 10 === 1 && b % 10 === 0), `${e.id}: windows of ten bibs`);
+    if (e.advice.unit !== 'bib') assert.ok([10, 15, 20, 30].includes(e.advice.last), `${e.id}: run-2 starters ${e.advice.last}`);
     else assert.equal(e.advice.last, undefined);
   }
   if (e.advice?.code === 'skip') {
@@ -109,8 +110,8 @@ export function checkEvent(e) {
     if (e.advice.unit === 'min') assert.ok(e.advice.ranges.every(([, b]) => b <= 75), `${e.id}: skips the ending`);
     if (e.advice.unit === 'set') assert.ok(e.advice.ranges.every(([, b]) => b <= 2), `${e.id}: skips a set that may not exist`);
     if (e.advice.unit === 'stage') assert.ok(e.advice.ranges.every(([, b]) => b <= e.segments.length - 2), `${e.id}: skips the last shooting or the finish`);
-    if (e.advice.unit === 'leg') assert.ok(e.advice.ranges.every(([, b]) => b <= e.segments.length - 1), `${e.id}: skips the last leg`);
-    if (e.advice.unit === 'run') assert.deepEqual(e.advice.ranges, [[1, 1]], `${e.id}: only run 1 can be skipped`);
+    if (e.advice.unit === 'leg') assert.ok(e.advice.ranges.every(([, b]) => b <= (e.comp === 'cross-country' ? 2 : e.segments.length - 1)), `${e.id}: skips the last leg`);
+    if (['run', 'round', 'quarterfinals', 'third', 'half'].includes(e.advice.unit)) assert.deepEqual(e.advice.ranges, [[1, 1]], `${e.id}: only run 1 can be skipped`);
     if (e.advice.unit === 'hole') assert.ok(e.advice.ranges.length === 1 && [[1, 6], [1, 9], [1, 12]].some((r) => r.join() === e.advice.ranges[0].join()), `${e.id}: golf only starts at hole 7, 10 or 13`);
     if (e.advice.unit === 'hole') assert.equal(e.sport, 'golf');
   }
@@ -118,7 +119,8 @@ export function checkEvent(e) {
   if (e.sport === 'football') assert.equal(e.segments.length, 6, 'fixed length, so extra time is not revealed');
   if (e.sport === 'tennis') assert.equal(e.segments.length, 0, 'no strip, so the number of sets is not revealed');
   if (e.sport === 'winter') {
-    const expected = e.comp === 'biathlon' ? (/relay/i.test(e.race) ? 4 : /sprint/i.test(e.race) ? 3 : 5) : e.comp === 'alpine' && /slalom/i.test(e.race) ? 2 : 0;
+    const expected = e.comp === 'biathlon' ? (/relay/i.test(e.race) ? 4 : /sprint/i.test(e.race) ? 3 : 5) : e.comp === 'alpine' && /slalom/i.test(e.race) ? 2
+      : e.comp === 'ski-jumping' ? (/super team/i.test(e.race) ? 3 : e.series === 'Ski Flying World Championships' && !/team/i.test(e.race) ? 4 : 2) : 0;
     assert.equal(e.segments.length, expected, `${e.id}: the strip length must only depend on the race type`);
     assert.ok(['women', 'men', 'mixed'].includes(e.gender));
   }
@@ -369,6 +371,12 @@ test('winter races: no athlete names, only safe fields, strips of fixed length',
   }
   const { race: cc, html } = fixture('winter/cross-country-oslo-2026-men-50km.json');
   checkEvent(publishWinter(race('cross-country', "Men's 50 km mass start free"), 'Cross-country', scoreCrossCountry(fis.crossCountryFacts(fis.resultFromPage(html), cc.discipline))));
+  for (const [f, name] of [['wisla-2025-men-large-hill', "Men's large hill"], ['oslo-2026-men-one-round', "Men's large hill"], ['titisee-neustadt-2026-men-team', "Men's team large hill"]]) {
+    const page = fis.jumpingFromPage(fixture(`winter/ski-jumping-${f}.json`).html);
+    const e = publishWinter(race('ski-jumping', name), 'Ski jumping', scoreJumping(fis.jumpingFacts(page)));
+    checkEvent(e); // two blocks even when the wind stopped the final round
+    for (const x of page.entries.slice(0, 5)) assert.doesNotMatch(JSON.stringify(e), new RegExp(x.name.split(' ')[0], 'i'));
+  }
   checkUpcoming(upcomingWinter({ ...race('biathlon', "Women's 10 km pursuit"), live: false }, 'Biathlon'));
   // A race whose day isn't known yet: only the flag and the stage's last day, never live.
   const tbc = upcomingWinter({ ...race('biathlon', "Women's sprint"), start: '2026-11-24T00:00:00.000Z', live: true, timeTbc: true, until: '2026-11-29' }, 'Biathlon');

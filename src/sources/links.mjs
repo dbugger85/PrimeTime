@@ -3,7 +3,7 @@
 // public (unofficial) JSON behind their web apps:
 //   TV 2 Play  ai.play.tv2.no/v4/…           football: the "Kommende kamper" and "Kamper i opptak" lists
 //   Viaplay    content.viaplay.no/pcdash-no/…  Premier League: upcoming matches (kept ~2 days after)
-//   NRK TV     psapi.nrk.no/tv/catalog/…       biathlon, alpine and cross-country: one episode per race
+//   NRK TV     psapi.nrk.no/tv/catalog/…       biathlon, alpine, cross-country and ski jumping: one episode per race
 // OPTIONAL, like FotMob: every function gives up quietly, and a card without a link
 // keeps the service's front page. Found links are remembered in state.links, so each
 // full build only asks about events that don't have one yet.
@@ -122,8 +122,8 @@ async function viaplayLinks(wanted) {
 }
 
 // ---- NRK TV (winter sports) ----
-const NRK_SERIES = { biathlon: 'skiskyting', alpine: 'alpint', 'cross-country': 'langrenn' };
-const NRK_GENDER = { women: /kvinner/, men: /menn/, mixed: /mix|mixed|singlemix/ };
+const NRK_SERIES = { biathlon: 'skiskyting', alpine: 'alpint', 'cross-country': 'langrenn', 'ski-jumping': 'hopp' };
+const NRK_GENDER = { women: /kvinner/, men: /menn/, mixed: /mix|mixed|singlemix|blandet/ };
 // Our race name -> what NRK's title says.
 const NRK_TYPES = [
   [/single mixed/i, /singlemix/], [/mixed relay/i, /mixstafett|mixed stafett/], [/relay/i, /stafett/],
@@ -137,7 +137,13 @@ export function nrkMatch(e, episodes) {
   const km = /(\d+(?:[.,]\d+)?)\s*km/i.exec(e.race)?.[1];
   const hits = episodes.filter((x) => {
     const t = (x.titles?.title ?? '').toLowerCase();
-    if (!t.endsWith(day) || !NRK_GENDER[e.gender]?.test(t)) return false;
+    // Since 2026/27 the date is no longer in the title.
+    const onDay = t.endsWith(day) || (!/\d{2}\.\d{2}\.\d{4}$/.test(t) && x.firstTransmissionDateDisplayValue === day);
+    // One programme for both sprints: "Sprint fri teknikk, finaler".
+    if (e.comp === 'cross-country' && /sprint/i.test(e.race)) return onDay && /sprint/.test(t) && /team/i.test(e.race) === /lagsprint|sprintstafett/.test(t) && !/prolog|kvalifisering/.test(t) && (NRK_GENDER[e.gender].test(t) || !/kvinner|menn/.test(t));
+    if (!onDay || !NRK_GENDER[e.gender]?.test(t)) return false;
+    if (e.comp === 'ski-jumping') return !/kvalifisering|prøve|før /.test(t) && /team/i.test(e.race) === /lag/.test(t);
+    if (e.comp === 'cross-country' && /relay/i.test(e.race)) return /stafett/.test(t);
     if (e.comp === 'cross-country') return km ? t.startsWith(`${km.replace('.', ',')} km`) || t.startsWith(`${km} km`) : false;
     if (!type?.test(t)) return false;
     return !/2\. omgang/.test(t); // two-run alpine races: link to run 1

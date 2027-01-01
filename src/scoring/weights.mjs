@@ -132,13 +132,15 @@ export const BIATHLON = {
   closeFinish: 2.2, //        … by 1–3 s
   fairlyCloseFinish: 1.4, //  … by 3–8 s
   someFight: 0.6, //          … by 8–15 s
+  // Individual races use three times these limits (6, 15, 30 and 60 s), since each miss costs a minute.
   clockUnder2: 2.5, //        against the clock: won by less than 2 s
   clockUnder5: 1.8, //        … by 2–5 s
   clockUnder10: 1.0, //       … by 5–10 s
   clockUnder20: 0.4, //       … by 10–20 s
-  closePodium: 0.8, //        third place close too (5 s head-to-head, 10 s against the clock)
+  closePodium: 0.8, //        third place close too (5 s head-to-head, 10 s against the clock, 30 s in an individual)
   openRace: 1.2, //           against the clock: 6 or more within 30 s of the winner
   fairlyOpenRace: 0.6, //     … 4–5 within 30 s
+  podiumFight: 0.6, //        head-to-head: 2nd or 3rd place decided by less than 1 s, when the podium wasn't close to the winner
   bigGroup: 0.8, //           head-to-head: 4 or more within 10 s at the finish
   leadChange: 0.5, //         each time the lead changed after a shooting (up to 2.5)
   leadChangesMax: 2.5, //     at most this much for lead changes in total
@@ -165,20 +167,58 @@ export const ALPINE = {
   bigMoverTop10: 0.5, //      two runs: someone climbed 10+ places into the top 10
 };
 
-// Cross-country skiing (FIS publishes only finish times, no split times).
+// Cross-country skiing, from FIS's result sheets (designed by Fable, tested on 121 races, 2027-01-01).
 export const CROSS_COUNTRY = {
   base: 2.5, //               every race starts with this
-  photoFinish: 3.0, //        mass start or pursuit: won by less than 0.5 s
+  photoFinish: 3.0, //        head-to-head (mass start, skiathlon, pursuit, relay, team sprint): won by less than 0.5 s
+  //                          team sprint uses 0.5 / 1.5 / 3 s for the three steps (short legs, small gaps)
   closeFinish: 2.2, //        … by 0.5–2 s
   fairlyCloseFinish: 1.2, //  … by 2–6 s
-  clockUnder3: 2.5, //        interval start: won by less than 3 s
-  clockUnder8: 1.6, //        … by 3–8 s
-  clockUnder15: 0.8, //       … by 8–15 s
-  bigGroup: 1.2, //           mass start or pursuit: 6 or more within 5 s at the finish
-  groupFinish: 0.6, //        … 3–5 within 5 s
-  closePodium: 0.8, //        third place within 2 s (mass start) or 10 s (interval start)
-  sprintFinal: 2.0, //        sprints: the final was close (top 3 within 1 s)
-  sprintTight: 1.0, //        … within 2 s
+  clockUnder3: 2.5, //        interval start: won by less than 3 s (5 km heats: 1 s)
+  clockUnder8: 1.6, //        … by 3–8 s (5 km heats: 1–3 s)
+  clockUnder15: 0.8, //       … by 8–15 s (5 km heats: 3–6 s)
+  sprintPhoto: 2.5, //        sprint final: won by less than 0.15 s
+  sprintClose: 1.6, //        … by 0.15–0.5 s
+  sprintFairlyClose: 0.8, //  … by 0.5–1 s
+  closePodium: 0.8, //        third place close to the winner: 2 s head-to-head, 10 s interval start, 3 s heats, 1 s sprint final
+  podiumFight: 0.6, //        head-to-head, clear winner: 2nd or 3rd place decided by less than 1 s
+  bigGroup: 1.2, //           head-to-head: 6 or more within 5 s at the finish
+  groupFinish: 0.6, //        … 3–5 within 5 s. Also: sprint final 4+ within 1 s; interval start 5+ within 15 s; heats 5+ within 5 s
+  comeback: 1.0, //           the winner came from behind: 10 s or more behind the lead in the second half (head-to-head), not first at the start (pursuit), or behind at the last checkpoint (interval start)
+  bigComeback: 1.5, //        … 30 s or more behind in the second half, or 4th or further back at the start of a pursuit
+  openLate: 0.6, //           interval start: the top two within 2 s at the last checkpoint
+  leadChange: 0.4, //         relay: each time the lead changed at an exchange (or between the last exchange and the finish)
+  leadChangesMax: 1.2, //     at most this much for lead changes in total
+  tightHeat: 0.2, //          sprint: each quarter-final or semi-final with its first three within 0.5 s
+  tightHeatsMax: 1.2, //      at most this much for tight heats
+  sprintSurprise: 0.8, //     sprint: the winner was 10th or worse in the qualification
+  favoritesOut: 0.5, //       sprint: four or more of the six fastest qualifiers missed the final
+  tourLeadChange: 1.2, //     Tour de Ski, from stage 3: a new overall leader after this stage
+  tourTight: 0.8, //          Tour de Ski: the top two overall within 10 s after this stage (from stage 3)
+  tourFairlyTight: 0.4, //    … within 30 s
+  tourChase: 0.6, //          Tour de Ski: the leader kept the lead but lost half of it or more (20 s or more)
+  tourFinalPhoto: 2.0, //     Tour de Ski, last stage: the Tour was won by less than 10 s
+  tourFinalClose: 1.2, //     … by 10–30 s
+  tourFinalFairlyClose: 0.6, // … by 30–60 s
+  tourMax: 2.0, //            at most this much for the Tour de Ski overall fight
+};
+
+// Ski jumping, in points. Team events have more jumps, so their limits are twice as wide.
+export const SKI_JUMPING = {
+  base: 2.5, //               every event starts with this
+  under1: 3.0, //             won by less than 1 point (about half a metre)
+  under3: 2.2, //             … by 1–3 points
+  under6: 1.2, //             … by 3–6 points
+  under10: 0.6, //            … by 6–10 points
+  closePodium: 0.8, //        third place within 5 points of the winner
+  tightBefore: 0.9, //        the top 5 within 8 points before the final round
+  closeBefore: 0.4, //        … within 15 points
+  leaderLost: 1.0, //         the leader before the final round didn't win
+  comeback: 1.2, //           won from 4th or worse before the final round
+  bigComeback: 1.8, //        … from 8th or worse
+  overallClose: 1.5, //       the Four Hills decided by less than 5 points (last stop only)
+  overallFairlyClose: 0.8, // … by 5–15 points
+  overallChanged: 0.8, //     the overall leader before the last stop lost the tournament
 };
 
 // The "Promising" / "Could be quiet" outlook on upcoming football (src/prematch.mjs), from the

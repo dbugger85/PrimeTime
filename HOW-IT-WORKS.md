@@ -76,11 +76,41 @@ The score never shows whether the driver on pole won: a pass for the lead counts
 
 ## Winter sports
 
-- **Biathlon:** how close the finish was (under 1 s is a photo finish) and how close third place was. Also lead changes after each shooting, the last shooting turning the race, comebacks in pursuits and mass starts, and chaos at the range.
-- **Alpine skiing:** the winning margin (under 0.05 s gets the most), a tight top 5, and in two-run races a comeback from 4th or worse after run 1. In one-run races, a skier starting 30th or later reaching the podium.
-- **Cross-country skiing:** the winning margin, a big group at the finish, and a close podium.
+### Cross-country skiing
 
-**Which part to watch:** races where skiers start one by one say which bibs (start numbers) to watch, like "Watch bibs 1–10 and 41–50": the windows of ten where the top 3 started. That's alpine downhill and super-G, biathlon sprints and individuals, and cross-country interval starts. Slalom and giant slalom say it per run, like "Run 1: bibs 1–10, then the last 15 in run 2". Run 2 starts in reverse order, so the leader after run 1 goes last. These tips give a small hint (a late window means someone from far back did well), which is accepted for being more useful. Head-to-head races (mass starts, pursuits, relays) keep "Watch it all" or a shooting/leg to start from.
+Every race starts at 2.5. What adds points:
+
+- **A close finish:** the closer first and second, the more, up to 3 points. Each race type has its own limits, because half a second is a lot in a sprint and nothing in a 10 km against the clock.
+- **The podium:** third place close to the winner, or second or third place decided by less than a second.
+- **A big group** at the finish.
+- **Comebacks:** the winner was 10 seconds or more behind in the second half, was behind at the last checkpoint of a race against the clock, or didn't start first in a pursuit.
+- **Sprints:** the final counts most. Each tight quarter-final and semi-final adds a little, and so do surprises: a winner who was slow in qualifying, or several favorites missing the final.
+- **Relays:** every time the lead changes at an exchange.
+- **The Tour de Ski:** from stage 3, up to 2 extra points when the overall lead changes hands or the fight for it is close. It counts most on the last stage.
+
+When the official result sheet has no checkpoint times, only the finish counts. Qualifying isn't included.
+
+### Biathlon
+
+Every race starts at 2. What adds points:
+
+- **A close finish and a close podium.** Individual races use wider limits, because each miss costs a full minute.
+- **Against the clock** (sprint and individual): how many finished within 30 seconds of the winner.
+- **Head to head** (pursuit, mass start and relays): every time the lead changes after a shooting, the leader after the last shooting not winning, comebacks, many misses at the last shooting, and second or third place decided by less than a second.
+
+Races scored before January 2027 don't have the wider limits for individuals or the extra points for second and third place.
+
+### Alpine skiing
+
+The winning margin (under 0.05 s gets the most), a tight top 5, and in two-run races a comeback from 4th or worse after run 1. In one-run races, a skier starting 30th or later reaching the podium.
+
+### Ski jumping
+
+The winning margin in points (under 1 point, about half a metre, gets the most), a close third place, and a tight top 5 before the final round. Also turnarounds: the leader before the final round didn't win, or someone won from 4th or worse. Team events have more jumps, so their limits are twice as wide. The last stop of the Four Hills Tournament (Hoppuka) gets extra if the overall title was close or changed hands. Qualifying isn't included.
+
+### Which part to watch
+
+Races where skiers start one by one say which bibs (start numbers) to watch, like "Watch bibs 1–10 and 41–50": the windows of ten where the top 3 started. That's alpine downhill and super-G, biathlon sprints and individuals, and cross-country interval starts. Slalom and giant slalom say it per run, like "Run 1: bibs 1–10, then the last 15 in run 2". Run 2 starts in reverse order, so the leader after run 1 goes last. Ski jumping works the same way, like "Watch round 1, then the last 10 jumpers in round 2"; whether to skip round 1 only depends on how close round 1 was. These tips give a small hint (a late window means someone from far back did well), which is accepted for being more useful. Head-to-head races (mass starts, pursuits, relays) keep "Watch it all" or a shooting/leg to start from. Cross-country sprints can say "Start from the semi-finals" when the quarter-finals were quiet, but never which heat to watch, and long mass starts can say "Skip the first third" when everyone was still together.
 
 Athlete names are never shown on winter cards, because start lists give earlier results away.
 
@@ -134,6 +164,6 @@ Under **Filters and settings → Custom scoring (football)** you can weigh the f
 
 The scores were checked against well-known matches: thrillers have to score above dull games, upsets above the same result the expected way round, and so on. Each change to the formula was back-tested on the last month of real matches, roughly 150, to keep the overall level steady. The "Excitement so far" number on live football was checked the same way: by the final whistle it's usually within about one point of the real score.
 
-The data is free and public: ESPN (match events, odds, line-ups, xG and match stats; FotMob before December 2026), OpenF1, IBU's official result sheets and start lists (biathlon; the race calendar comes from Wikipedia and start times also from the TV guide TV-kampen) and FIS (alpine and cross-country), plus the Elo ratings. All the weights are in [`src/scoring/weights.mjs`](src/scoring/weights.mjs), each with a plain-language note.
+The data is free and public: ESPN (match events, odds, line-ups, xG and match stats; FotMob before December 2026), OpenF1, IBU's official result sheets and start lists (biathlon; the race calendar comes from Wikipedia and start times also from the TV guide TV-kampen) and FIS (alpine, cross-country and ski jumping), plus the Elo ratings. All the weights are in [`src/scoring/weights.mjs`](src/scoring/weights.mjs), each with a plain-language note.
 
 Got an idea to make the scores better? [Suggest it](https://github.com/dbugger85/PrimeTime/issues/new?template=suggestion.yml).

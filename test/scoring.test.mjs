@@ -18,8 +18,9 @@ import { tablesFrom } from '../src/sources/espn-standings.mjs';
 import * as WEIGHTS from '../src/scoring/weights.mjs';
 import { factsFromRace as biathlonFacts, seconds } from '../src/sources/ibu.mjs';
 import * as fis from '../src/sources/fis.mjs';
-import { scoreBiathlon, scoreAlpine, scoreCrossCountry, biathlonAdvice, bibWindows } from '../src/scoring/winter.mjs';
-import { calendarDays } from '../src/sources/winter.mjs';
+import { scoreBiathlon, scoreAlpine, scoreCrossCountry, scoreJumping, biathlonAdvice, bibWindows } from '../src/scoring/winter.mjs';
+import { sheetFacts, tour, tourFacts } from '../src/sources/fis-sheets.mjs';
+import { calendarDays, jumpingName, isFourHills, raceName } from '../src/sources/winter.mjs';
 
 const fixture = (path) => JSON.parse(readFileSync(new URL(`./fixtures/${path}`, import.meta.url)));
 const fb = (id) => scoreFootball(factsFromSummary(fixture(`football/${id}.json`)));
@@ -360,8 +361,8 @@ test('winter bib tips: windows of ten around where the top 3 started', () => {
   assert.deepEqual(bibWindows([54, 62, 50]), [[41, 70]]);
   const sprint = { h2h: false, relay: false, gapP2: 4, gapP3: 6, within30: 5, missesByStage: [3, 3], topBibs: [46, 48, 22] };
   assert.deepEqual(scoreBiathlon(sprint).advice, { code: 'watch', unit: 'bib', ranges: [[21, 30], [41, 50]] });
-  assert.deepEqual(scoreCrossCountry({ massStart: false, sprint: false, gapP2: 2, gapP3: 5, within5: 2, topBibs: [54, 62, 50] }).advice, { code: 'watch', unit: 'bib', ranges: [[41, 70]] });
-  assert.equal(scoreCrossCountry({ massStart: true, sprint: false, gapP2: 0.2, gapP3: 1, within5: 7, topBibs: [1, 2, 3] }).advice.code, 'full', 'mass starts: no bibs');
+  assert.deepEqual(scoreCrossCountry({ kind: 'interval', h2h: false, gapP2: 2, gapP3: 5, within5: 2, topBibs: [54, 62, 50] }).advice, { code: 'watch', unit: 'bib', ranges: [[41, 70]] });
+  assert.equal(scoreCrossCountry({ kind: 'mass', h2h: true, gapP2: 0.2, gapP3: 1, within5: 7, topBibs: [1, 2, 3] }).advice.code, 'full', 'mass starts: no bibs');
   assert.deepEqual(scoreAlpine(fis.alpineFacts(fisPage('alpine-val-di-fassa-2026-women-downhill'))).advice, { code: 'watch', unit: 'bib', ranges: [[1, 20]] });
   assert.deepEqual(scoreAlpine(fis.alpineFacts(fisPage('alpine-gurgl-2025-men-slalom'))).advice, { code: 'watch', unit: 'run', ranges: [[1, 10], [21, 30]], last: 15 }, 'won from 14th after run 1');
 });
@@ -448,6 +449,85 @@ test('stakes add a little to the score, and say so', () => {
   const title = scoreFootball({ ...facts, stakes: 'title' });
   assert.ok(title.reasons.some(([, label]) => label === 'Title race before kick-off'));
   assert.ok(title.reasons.reduce((a, [p]) => a + p, 0) > plain.reasons.reduce((a, [p]) => a + p, 0));
+});
+
+test('cross-country sheets: sprint heats, relay exchanges, checkpoints and the Tour de Ski', () => {
+  const s = winter('cross-country-sheets');
+  const sprint = sheetFacts(s.sprint, '1.2km Sprint Final Classic');
+  assert.deepEqual([sprint.gapP2, sprint.gapP3, sprint.tightHeats, sprint.winnerQual], [0.58, 2.55, 3, 1]);
+  assert.equal(scoreCrossCountry(sprint).score, 4.4);
+  const relay = sheetFacts(s.relay, '4x7.5km Relay Classic/Free');
+  assert.deepEqual([relay.gapP2, relay.exchanges, scoreCrossCountry(relay).score], [50.9, 3, 2.9]);
+  const mass = sheetFacts(s.mass, '50km Mass Start Free');
+  assert.equal(mass.gapP2, 0.4);
+  assert.ok(mass.winnerBehindLate >= 10, 'the winner came from behind');
+  // The Tour: only from stage 3, and not when the race itself was the overall.
+  const t = tourFacts(tour(s.tourAfter), tour(s.tourBefore), { stage: 6, lastStage: true });
+  assert.deepEqual([t.gap, t.leaderChanged], [30.1, false]);
+  const climb = { kind: 'mass', h2h: true, gapP2: 6.6, gapP3: 20.4, gapP4: 25.4, within5: 1, topBibs: [3, 38, 9] };
+  assert.equal(scoreCrossCountry(climb).score, 2.5);
+  assert.equal(scoreCrossCountry(climb, t).score, 3.7);
+  assert.equal(scoreCrossCountry(climb, { ...t, stage: 2 }).score, 2.5);
+  assert.equal(scoreCrossCountry({ ...climb, kind: 'pursuit', gapP2: 30.5, gapP3: 45, gapP4: 50, topBibs: [1, 2, 3] }, t).score, 2.5);
+});
+
+test('cross-country: which races count, their names, and no score for a sprint without its sheet', () => {
+  const race = (discipline, category = 'WC') => fis.scoredRace('CC', { discipline, category });
+  assert.ok(race('1.3km Sprint Final Classic', 'SWC') && race('1.4km Team Sprint Free') && race('4x5km Relay Classic/Free') && race('5km Heat Mass Start Free', 'SWC'));
+  assert.ok(!race('1.3km Sprint Qualification Classic', 'SPWQ') && !race('Overall Standings'));
+  assert.deepEqual([raceName('women', '1.3km Sprint Final Classic'), raceName('men', '1.4km Team Sprint Free'), raceName('mixed', '4x5km Relay Classic/Free'), raceName('men', '5km Heat Mass Start Free')],
+    ["Women's sprint classic", "Men's team sprint free", 'Mixed 4x5 km relay classic/free', "Men's 5 km heat mass start free"]);
+  assert.equal(fis.crossCountryFacts({ rows: [{ times: [] }] }, 'Sprint Final Classic'), null);
+  const heats = scoreCrossCountry({ kind: 'heats', h2h: false, gapP2: 0.4, gapP3: 0.8, within5: 8, topBibs: [23, 7, 3] });
+  assert.deepEqual([heats.score, heats.advice.code], [6.4, 'full'], 'no bib tip: it would point at one heat');
+});
+
+test('biathlon: individual races use wider limits, and a fight for second counts', () => {
+  const ind = { h2h: false, gapP2: 14, gapP3: 29, within30: 3, missesByStage: [1, 1, 1, 1], topBibs: [1, 2, 3] };
+  assert.equal(scoreBiathlon({ ...ind, format: 'SP' }).score, 2.4);
+  assert.equal(scoreBiathlon({ ...ind, format: 'IN' }).score, 4.6);
+  const ms = { format: 'MS', h2h: true, gapP2: 20, gapP3: 20.4, gapP4: 30, within10: 1, leadChanges: 0, missesByStage: [1, 1, 1, 1] };
+  assert.equal(scoreBiathlon(ms).score, 2.6);
+});
+
+test('ski jumping: points per round, comebacks, team events and a stopped final round', () => {
+  const page = (name) => fis.jumpingFromPage(winter(`ski-jumping-${name}`).html);
+  const wisla = page('wisla-2025-men-large-hill');
+  for (const e of wisla.entries) assert.ok(Math.abs(e.rounds.reduce((a, b) => a + b, 0) - e.total) < 0.2, `${e.name}: the rounds add up to the total`);
+  assert.equal(wisla.entries[0].rounds.length, 2);
+  assert.equal(wisla.entries.at(-1).rounds.length, 1, 'not in the final round');
+  const f = fis.jumpingFacts(wisla);
+  assert.deepEqual([f.gapP2, f.gapP3, f.winnerBefore], [0.9, 5.5, 4]);
+  const team = fis.jumpingFacts(page('titisee-neustadt-2026-men-team'));
+  assert.deepEqual([team.team, team.rounds, team.gapP2], [true, 2, 13.8]);
+  const oslo = fis.jumpingFacts(page('oslo-2026-men-one-round'));
+  assert.deepEqual([oslo.rounds, oslo.winnerBefore], [1, undefined]);
+  assert.ok(scoreJumping(f).score > scoreJumping(oslo).score && scoreJumping(oslo).score > scoreJumping(team).score);
+});
+
+test('ski jumping: "Skip round 1" never depends on who won, and the Four Hills overall counts', () => {
+  const base = { team: false, rounds: 2, gapP2: 2, gapP3: 6, spreadBefore: 20, finalLast: 4 };
+  const won = scoreJumping({ ...base, winnerBefore: 1, leaderFinish: 1 });
+  const lost = scoreJumping({ ...base, winnerBefore: 2, leaderFinish: 2 });
+  assert.deepEqual(won.advice, { code: 'watch', unit: 'round', ranges: [], last: 10 });
+  assert.deepEqual(lost.advice, won.advice);
+  const stop = (...totals) => ({ entries: totals.map(([code, total]) => ({ code, total })) });
+  const overall = fis.overallFacts([stop(['a', 300], ['b', 290], ['c', 310]), stop(['a', 300], ['b', 295]), stop(['b', 300], ['a', 283])]);
+  assert.deepEqual(overall, { before: 15, final: 2, changed: true }); // c was missing at the second stop
+  assert.equal(Math.round(10 * (scoreJumping({ ...base, winnerBefore: 1, overall }).score - won.score)) / 10, 2.3);
+});
+
+test('ski jumping: FIS dates across New Year, mixed teams, and races without a time yet', () => {
+  const { calendarHtml, eventHtml } = winter('ski-jumping-calendar-2027');
+  const evs = fis.eventsFromCalendar(calendarHtml);
+  assert.deepEqual(evs.map((e) => [e.place, e.country]), [['Garmisch-Partenkirchen', 'GER'], ['Innsbruck', 'AUT']]);
+  assert.deepEqual(calendarDays(evs[0].dates).map((d) => d.toISOString().slice(0, 10)), ['2026-12-31', '2027-01-01']);
+  const scored = fis.racesFromEvent(eventHtml).filter((r) => fis.scoredRace('JP', r));
+  assert.deepEqual(scored.map((r) => [jumpingName(r.gender, r.discipline), r.start, r.category]).sort()[0], ["Men's large hill", null, 'WC']);
+  assert.ok(scored.some((r) => r.gender === 'mixed' && r.day === '2027-01-23'), 'the mixed team event is there');
+  assert.ok(scored.every((r) => !/Qualification/.test(r.discipline)));
+  assert.equal(jumpingName('women', 'Individual Flying Hill'), "Women's ski flying");
+  assert.ok(isFourHills('Oberstdorf', '2026-12-29') && !isFourHills('Oberstdorf', '2026-01-24'));
 });
 
 test('alpine: "Skip run 1" never depends on who won', () => {

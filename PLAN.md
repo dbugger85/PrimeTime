@@ -194,3 +194,17 @@ The owner noticed every card said "limited info: no xG". FotMob had answered `40
 - **Accepted:** Eliteserien and most national-team matches have no xG on ESPN, so they stay "limited info: no xG" (Eliteserien's season was over by then). Rejected: Understat (top 5 leagues only), Sofascore and other sites that block scripts.
 - **Catch-up:** the matches since 30 November were re-scored once with xG (89 of 97; the 8 left are Eliteserien). Pushed and live the same day.
 - **The e2e "no numbers in the hints" check** now allows the digit in "Top-4 race" and "Top-8 race" (the Champions League label tripped it); it still catches odds and percentages.
+
+## Ski jumping (2027-01-01, built)
+
+Owner's decisions: add ski jumping as a fourth winter sport, and keep Nordic combined out. Men, women and mixed; individual and team events; World Cup with the Four Hills Tournament and ski flying, World Championships and Olympics. Qualifying is left out.
+
+The score is in points: the winning margin, a close third place, a tight top 5 before the final round, and turnarounds in the final round. The last stop of the Four Hills gets a bonus when the overall was close or changed hands. Weights tested on 100 events from two seasons. How it works: CLAUDE.md, "Winter sports".
+
+Found along the way: NRK links had stopped matching this season, because NRK no longer puts the date in the title. Fixed for all winter sports.
+
+## Cross-country and biathlon scoring (2027-01-01, designed by Fable)
+
+The owner wants every cross-country race included, and asked Fable for better scoring. FIS's PDF result sheets turned out to have the times the web pages lack, so sprints, team sprints, relays and heat mass starts are now scored, and distance races also count comebacks from the checkpoints. The Tour de Ski's overall fight counts from stage 3. Biathlon only got wider limits for individuals and points for a fight for 2nd or 3rd. Weights and reasons: `CROSS_COUNTRY` and `BIATHLON` in weights.mjs, and CLAUDE.md, "Winter sports".
+
+Open: a new source for biathlon results if IBU's sheets stay closed (403 since 2027-01-01).

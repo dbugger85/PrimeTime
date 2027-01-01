@@ -96,6 +96,8 @@ test('day labels in Norwegian time', () => {
   // A biathlon race whose day isn't known yet: the stage's dates.
   const tbc = { status: 'upcoming', start: '2026-11-24T00:00:00.000Z', timeTbc: true, until: '2026-11-29' };
   assert.equal(upcomingDay(tbc, now), '24–29 Nov · day not set yet');
+  assert.equal(upcomingDay({ ...tbc, start: '2026-10-04T00:00:00.000Z', until: '2026-10-04' }, now), 'Sun 4 Oct', 'the day is known, only the time is missing');
+  assert.equal(adviceText({ code: 'watch', unit: 'round', ranges: [], last: 10 }), 'Skip round 1, then watch the last 10 jumpers in round 2');
   assert.equal(stageDays({ start: '2026-12-31T00:00:00.000Z', until: '2027-01-03' }), '31 Dec–3 Jan');
   assert.equal(upcomingDay({ status: 'upcoming', start: '2026-10-04T12:00:00Z' }, now), 'Sun 4 Oct');
 });

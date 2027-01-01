@@ -221,6 +221,7 @@ export function factsFromRace(race, d) {
     stages,
     gapP2: rows[1]?.behind ?? null,
     gapP3: rows[2]?.behind ?? null,
+    gapP4: rows[3]?.behind ?? null,
     within10: rows.filter((r) => r.behind <= 10).length,
     within30: rows.filter((r) => r.behind <= 30).length,
     topBibs: rows.slice(0, 3).map((r) => r.bib).filter(Number.isInteger), // sprint and individual go in bib order
@@ -251,6 +252,7 @@ function relayFacts(race, d) {
     stages: legs,
     gapP2: teams[1]?.behind ?? null,
     gapP3: teams[2]?.behind ?? null,
+    gapP4: teams[3]?.behind ?? null,
     within10: teams.filter((t) => t.behind <= 10).length,
     within30: teams.filter((t) => t.behind <= 30).length,
     leaders: leaderAfter,

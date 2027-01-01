@@ -170,6 +170,50 @@
       ],
       "source": "https://presse.viaplaygroup.no/post/viaplay-sikrer-rettighetene-til-a-vise-vintersport-til-2030-og-h ; https://www.nrk.no/norge/nrk-far-rettigheter-til-alle-skirenn-i-norge-fram-til-2030-1.17212441 ; https://www.langrenn.com/langrenn-allround/har-kjopt-rettighetene-til-ski-vm/"
     },
+    "ski-jumping": {
+      "services": [
+        "tv2play",
+        "viaplay"
+      ],
+      "validTo": "2030-04-30",
+      "note": "As for cross-country: from 2026/27 TV 2 and Viaplay share the FIS events abroad (sources disagree on who has which Four Hills stop, so both are shown), and events in Norway are on NRK. Falun 2027 World Championships: TV 2. Before 2026/27, events abroad are assumed to be on Viaplay, as for cross-country.",
+      "rules": [
+        {
+          "series": "Olympics",
+          "services": [
+            "nrk",
+            "hbomax"
+          ]
+        },
+        {
+          "series": "World Championships",
+          "services": [
+            "tv2play"
+          ]
+        },
+        {
+          "country": "NOR",
+          "before": "2026-07-01",
+          "services": [
+            "nrk",
+            "tv2play"
+          ]
+        },
+        {
+          "country": "NOR",
+          "services": [
+            "nrk"
+          ]
+        },
+        {
+          "before": "2026-07-01",
+          "services": [
+            "viaplay"
+          ]
+        }
+      ],
+      "source": "https://presse.viaplaygroup.no/post/viaplay-sikrer-rettighetene-til-a-vise-vintersport-til-2030-og-h ; https://www.nrk.no/norge/nrk-far-rettigheter-til-alle-skirenn-i-norge-fram-til-2030-1.17212441 ; https://www.langrenn.com/langrenn-allround/har-kjopt-rettighetene-til-ski-vm/"
+    },
     "alpine": {
       "services": [
         "tv2play",
