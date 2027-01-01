@@ -5245,5 +5245,19 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401879663": {
+   "comp": "eng.2",
+   "teams": [
+    "Burnley",
+    "Sheffield United"
+   ],
+   "played": [
+    24,
+    24
+   ],
+   "at": "2027-01-01T19:25:40.774Z"
+  }
+ }
 }
