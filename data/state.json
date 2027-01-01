@@ -5251,5 +5251,67 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1
+ "espnXg": 1,
+ "tablesPending": {
+  "fb-401879664": {
+   "comp": "eng.2",
+   "teams": [
+    "Bristol City",
+    "West Ham United"
+   ],
+   "played": [
+    24,
+    24
+   ],
+   "at": "2027-01-01T16:55:35.452Z"
+  },
+  "fb-401879659": {
+   "comp": "eng.2",
+   "teams": [
+    "Norwich City",
+    "Lincoln City"
+   ],
+   "played": [
+    24,
+    24
+   ],
+   "at": "2027-01-01T16:55:35.452Z"
+  },
+  "fb-401879657": {
+   "comp": "eng.2",
+   "teams": [
+    "Swansea City",
+    "Charlton Athletic"
+   ],
+   "played": [
+    24,
+    24
+   ],
+   "at": "2027-01-01T16:55:35.452Z"
+  },
+  "fb-401880562": {
+   "comp": "eng.2",
+   "teams": [
+    "Watford",
+    "Queens Park Rangers"
+   ],
+   "played": [
+    24,
+    24
+   ],
+   "at": "2027-01-01T16:55:35.452Z"
+  },
+  "fb-401880563": {
+   "comp": "eng.2",
+   "teams": [
+    "West Bromwich Albion",
+    "Stoke City"
+   ],
+   "played": [
+    24,
+    24
+   ],
+   "at": "2027-01-01T16:55:35.452Z"
+  }
+ }
 }
