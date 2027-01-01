@@ -5251,19 +5251,5 @@
  },
  "golfHeat": {},
  "xgRedo": [],
- "espnXg": 1,
- "tablesPending": {
-  "fb-401879665": {
-   "comp": "eng.2",
-   "teams": [
-    "Birmingham City",
-    "Portsmouth"
-   ],
-   "played": [
-    24,
-    24
-   ],
-   "at": "2027-01-01T17:05:41.991Z"
-  }
- }
+ "espnXg": 1
 }
