@@ -35,7 +35,7 @@ const SRC = {
   strength: 'PrimeTime (src/sources/ratings.mjs) from Elo plus league table points per game',
   espnTennis: 'ESPN tennis scoreboard API (site.api.espn.com/.../tennis/atp/scoreboard)',
   openf1: 'OpenF1 API (api.openf1.org/v1): sessions, results, overtakes, race control, positions, laps, pit, weather',
-  ibu: 'IBU result sheets (PDF, ibu.blob.core.windows.net/docs; before 2026-11 the biathlonresults.com API), race list from en.wikipedia.org',
+  ibu: 'biathlon.com.ua or German Wikipedia (races from 2027); before that IBU result sheets (PDF) and, before 2026-11, the biathlonresults.com API; race list from en.wikipedia.org',
   fis: 'FIS results web pages (fis-ski.com/DB/general)',
   espnGolf: 'ESPN golf leaderboard and scoreboard APIs (site.web.api.espn.com/.../golf/leaderboard, site.api.espn.com/.../golf/pga/scoreboard)',
   primetime: 'Computed by PrimeTime (src/scoring/*.mjs, weights in src/scoring/weights.mjs)',
@@ -150,7 +150,7 @@ function record({ ev, commit, reasons, result, facts, elo }) {
         ...(facts.stakes ? { 'facts.stakes': SRC.espnStandings } : {}),
       });
     }
-    if (ev.limited) r.limitedInfo = 'no xG from ESPN or FotMob; scored from shot counts';
+    if (ev.limited) r.limitedInfo = { winter: 'who led during the race is unknown; scored from the finish and the shooting', golf: 'no hole-by-hole scores; scored from the round totals' }[ev.sport] ?? 'no xG from ESPN or FotMob; scored from shot counts';
   } else if (ev.sport === 'tennis') {
     r.players = ev.players;
     r.draw = ev.draw;

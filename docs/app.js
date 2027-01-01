@@ -441,10 +441,13 @@ function card(e) {
     li.classList.add('custom');
     li.dataset.std = e.std;
   }
-  if (e.limited) { // football scored from shot counts only (no xG from ESPN or FotMob); golf from round totals (no hole-by-hole scores)
-    const golfLimited = e.sport === 'golf';
-    const tag = Object.assign(document.createElement('span'), { className: 'limited', textContent: golfLimited ? ' · limited info: no hole-by-hole scores' : ' · limited info: no xG' });
-    tag.title = golfLimited ? 'ESPN had no hole-by-hole scores for this round, so the score is based on the round totals only.' : 'No chance-quality (xG) data for this match, so the score is based on shot counts only.';
+  if (e.limited) { // football scored from shot counts only (no xG from ESPN or FotMob); golf from round totals (no hole-by-hole scores); biathlon without who led
+    const [what, why] = {
+      golf: ['no hole-by-hole scores', 'ESPN had no hole-by-hole scores for this round, so the score is based on the round totals only.'],
+      winter: ['finish and shooting only', 'There is no data on who led during this race, so the score is based on the finish and the shooting only.'],
+    }[e.sport] ?? ['no xG', 'No chance-quality (xG) data for this match, so the score is based on shot counts only.'];
+    const tag = Object.assign(document.createElement('span'), { className: 'limited', textContent: ` · limited info: ${what}` });
+    tag.title = why;
     li.querySelector('.meta').append(tag);
   }
 

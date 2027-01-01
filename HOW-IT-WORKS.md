@@ -98,6 +98,8 @@ Every race starts at 2. What adds points:
 - **Against the clock** (sprint and individual): how many finished within 30 seconds of the winner.
 - **Head to head** (pursuit, mass start and relays): every time the lead changes after a shooting, the leader after the last shooting not winning, comebacks, many misses at the last shooting, and second or third place decided by less than a second.
 
+Sometimes the data doesn't say who led during a race. Then only the finish and the shooting count, and the card says "limited info". Those scores are often a bit low.
+
 Races scored before January 2027 don't have the wider limits for individuals or the extra points for second and third place.
 
 ### Alpine skiing
@@ -164,6 +166,6 @@ Under **Filters and settings → Custom scoring (football)** you can weigh the f
 
 The scores were checked against well-known matches: thrillers have to score above dull games, upsets above the same result the expected way round, and so on. Each change to the formula was back-tested on the last month of real matches, roughly 150, to keep the overall level steady. The "Excitement so far" number on live football was checked the same way: by the final whistle it's usually within about one point of the real score.
 
-The data is free and public: ESPN (match events, odds, line-ups, xG and match stats; FotMob before December 2026), OpenF1, IBU's official result sheets and start lists (biathlon; the race calendar comes from Wikipedia and start times also from the TV guide TV-kampen) and FIS (alpine, cross-country and ski jumping), plus the Elo ratings. All the weights are in [`src/scoring/weights.mjs`](src/scoring/weights.mjs), each with a plain-language note.
+The data is free and public: ESPN (match events, odds, line-ups, xG and match stats; FotMob before December 2026), OpenF1, [biathlon.com.ua](https://www.biathlon.com.ua/en/) (biathlon results since January 2027, with German Wikipedia as backup; IBU's result sheets before that; the race calendar comes from Wikipedia and start times from the TV guide TV-kampen) and FIS (alpine, cross-country and ski jumping), plus the Elo ratings. All the weights are in [`src/scoring/weights.mjs`](src/scoring/weights.mjs), each with a plain-language note.
 
 Got an idea to make the scores better? [Suggest it](https://github.com/dbugger85/PrimeTime/issues/new?template=suggestion.yml).

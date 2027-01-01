@@ -207,4 +207,4 @@ Found along the way: NRK links had stopped matching this season, because NRK no 
 
 The owner wants every cross-country race included, and asked Fable for better scoring. FIS's PDF result sheets turned out to have the times the web pages lack, so sprints, team sprints, relays and heat mass starts are now scored, and distance races also count comebacks from the checkpoints. The Tour de Ski's overall fight counts from stage 3. Biathlon only got wider limits for individuals and points for a fight for 2nd or 3rd. Weights and reasons: `CROSS_COUNTRY` and `BIATHLON` in weights.mjs, and CLAUDE.md, "Winter sports".
 
-Open: a new source for biathlon results if IBU's sheets stay closed (403 since 2027-01-01).
+Biathlon results come from biathlon.com.ua since 2027-01-01, with German Wikipedia as backup (IBU closed its sheets). Open: see after the first races of January 2027 (Pokljuka) how fast biathlon.com.ua publishes.

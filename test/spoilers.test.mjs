@@ -27,7 +27,7 @@ const ALLOWED = {
   football: ['teams', 'lineups', 'stakes', 'limited'], // and 'forecast', but only on upcoming matches
   tennis: ['players', 'draw', 'round'],
   f1: ['circuit', 'session'],
-  winter: ['race', 'place', 'series', 'gender'],
+  winter: ['race', 'place', 'series', 'gender', 'limited'], // limited: biathlon without who led after each shooting
   golf: ['course', 'limited'], // replays: the final round, no names (upcoming cards have more, see checkGolf)
 };
 // Golf words that would give a result away on a card (on top of BANNED_WORDS).

@@ -80,6 +80,8 @@ const UPCOMING_DAYS = { football: 14, f1: 60, winter: 14, golf: 8 };
 // none yet, or was down) is tried again for 3 days, in case the xG turns up.
 const isCurrent = (id) => {
   const e = events.get(id);
+  // Biathlon scored from IBU's own sheets (before 2027) keeps its score: they can't be read again.
+  if (e?.comp === 'biathlon' && e.start < '2026-12-31') return true;
   if (!e || e.v !== SCORING_VERSIONS[e.sport]) return false;
   if (state.xgRedo.includes(id)) return false;
   return !(e.limited && now - new Date(e.start) < 3 * 864e5);

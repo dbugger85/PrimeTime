@@ -1,7 +1,7 @@
-// Biathlon results from IBU's official result sheets: the PDF files IBU publishes
-// for every race at ibu.blob.core.windows.net (the same files Wikipedia links to
-// as its sources). No key, no login, no robots.txt rules. IBU's JSON API at
-// biathlonresults.com answers 401 since 2026-11-09 and is not used any more.
+// Reads the text of IBU's PDF result sheets (rows from src/pdf.mjs). IBU closed them on 2027-01-01
+// (403, and its JSON API needs a key), so nothing here fetches anything: results now come from
+// biathlon-ua.mjs and biathlon-results.mjs. Kept for the race ids, for the tests, which check the
+// scoring on real sheets, and for an IBU source with IBU's permission.
 //
 //   docs/2526/BT/SWRL/CP03/SWMS/C73E_v1.pdf   the result: bib, misses per shooting, time, behind
 //   docs/2526/BT/SWRL/CP03/SWMS/C77D_v1.pdf   "Competition analysis" (pursuit, mass start): each
@@ -12,11 +12,6 @@
 // version (_v2); a few were first published as _v0. Which races exist, and when, comes from
 // Wikipedia (src/sources/biathlon-calendar.mjs).
 
-import { getBytes } from '../http.mjs';
-import { pdfRows } from '../pdf.mjs';
-
-const BASE = 'https://ibu.blob.core.windows.net/docs';
-const VERSIONS = [1, 2, 0];
 
 // Race types. Head-to-head races are pursuit, mass start and relays.
 const FORMATS = {
@@ -32,40 +27,6 @@ export const formatOf = (discipline) => FORMATS[discipline] ?? null;
 
 // IBU's race id, the same as the old API used ("BT2526SWRLCP03SWMS"), so ids stay the same.
 export const raceIdOf = (season, code, cat, disc) => `BT${season}SWRL${code}${cat}${disc}`;
-export const sheetUrl = (raceId, sheet, version) => `${BASE}/${raceId.slice(2, 6)}/BT/SWRL/${raceId.slice(10, 14)}/${raceId.slice(14)}/${sheet}_v${version}.pdf`;
-
-// The first sheet found of _v1, _v2 and _v0, or null while there's none. Sheets found are
-// kept for the rest of the run (listing a stage from its sheets, then scoring, reads each once).
-const found = new Map();
-async function fetchSheet(raceId, sheet) {
-  const key = `${raceId}/${sheet}`;
-  if (found.has(key)) return found.get(key);
-  for (const v of VERSIONS) {
-    const bytes = await getBytes(sheetUrl(raceId, sheet, v), { gapMs: 1000, missingOk: true });
-    if (bytes) {
-      const out = { url: sheetUrl(raceId, sheet, v), rows: pdfRows(bytes) };
-      found.set(key, out);
-      return out;
-    }
-  }
-  return null;
-}
-
-// Start lists ("C51"), usually out about a day before (a pursuit's only after its sprint):
-//   docs/2526/BT/SWRL/CP04/SMSP/C51A_v1.pdf -> "MEN 10km SPRINT / … \ THU 8 JAN 2026 \ START TIME: 11:30"
-const START_SHEETS = { SP: 'C51A', IN: 'C51A', SI: 'C51A', PU: 'C51C', MS: 'C51D2', RL: 'C51B2', SR: 'C51B2' };
-
-// When a race starts, from its start list: { start (local), title }, or null while there's none.
-// Only the header is read. The start order (bibs, names) is never kept: in a pursuit it's the
-// sprint result.
-export async function findStart(raceId, discipline) {
-  for (const v of VERSIONS) {
-    const bytes = await getBytes(sheetUrl(raceId, START_SHEETS[discipline], v), { gapMs: 1000, missingOk: true });
-    if (!bytes) continue;
-    return startFromRows(pdfRows(bytes));
-  }
-  return null;
-}
 
 // A start list's header -> { start (local), title }. Nothing below the header is looked at.
 export function startFromRows(rows) {
@@ -73,25 +34,6 @@ export function startFromRows(rows) {
   const start = sheetStart(head);
   const title = head.find((r) => /\b(SPRINT|PURSUIT|MASS START|INDIVIDUAL|RELAY)\b/.test(r.join(' ')))?.join(' ') ?? null;
   return start ? { start, title } : null;
-}
-
-// For a stage Wikipedia has no schedule for: does this race have a result sheet? Its title
-// ("WOMEN 12.5km MASS START") and local start, or null.
-export async function findRace(raceId, discipline) {
-  const sheet = await fetchSheet(raceId, formatOf(discipline).sheet);
-  if (!sheet) return null;
-  const start = sheetStart(sheet.rows);
-  const title = sheet.rows.find((r) => /\b(SPRINT|PURSUIT|MASS START|INDIVIDUAL|RELAY)\b/.test(r.join(' ')))?.join(' ');
-  return start ? { start, title } : null;
-}
-
-// Everything the scorer needs, or null while the result sheet isn't out.
-export async function fetchRaceData(race) {
-  const format = formatOf(race.discipline);
-  const result = await fetchSheet(race.raceId, format.sheet);
-  if (!result || !resultRows(result.rows).length && !relayTeams(result.rows).length) return null;
-  const analysis = format.analysis ? await fetchSheet(race.raceId, format.analysis) : null;
-  return { result: result.rows, analysis: analysis?.rows ?? null, urls: [result.url, analysis?.url].filter(Boolean) };
 }
 
 // "1:02:03.4", "25:31.8", "+12.6" -> seconds.

@@ -6,12 +6,15 @@
 //                             source mustn't stop the others)
 //   scoreRace(race)        -> the score, or null until the result is out
 //   noResult(race, state, now) -> what to do with a race that should be over but has no result:
-//                             'live' (keep it in "Coming up") or 'gone' (given up on)
+//                             'live' (keep it in "Coming up"), 'waiting' (hidden) or 'gone' (given up on)
 //
 // Biathlon: the race list from Wikipedia (biathlon-calendar.mjs), the results from
-// IBU's PDF result sheets (ibu.mjs). IBU's JSON API has answered 401 since 2026-11-09.
+// biathlon.com.ua (biathlon-ua.mjs), else German Wikipedia (biathlon-results.mjs). IBU's own
+// result sheets have been closed since 2027-01-01.
 
-import * as ibu from './ibu.mjs';
+import { raceIdOf } from './ibu.mjs';
+import * as biathlonUa from './biathlon-ua.mjs';
+import * as biathlonWiki from './biathlon-results.mjs';
 import * as calendar from './biathlon-calendar.mjs';
 import * as fis from './fis.mjs';
 import { sheetFacts, tour as tourStandings, tourFacts } from './fis-sheets.mjs';
@@ -68,7 +71,7 @@ export async function listRaces(now, state, { aheadDays = 14, keepDays = 400, on
   const failed = new Set();
 
   try {
-    for (const r of await calendar.listBiathlon(now, state, { aheadDays, keepDays, raceIdOf: ibu.raceIdOf, findRace: ibu.findRace, findStart: ibu.findStart, broadcastTimes: tvkampenTimes })) {
+    for (const r of await calendar.listBiathlon(now, state, { aheadDays, keepDays, raceIdOf, broadcastTimes: tvkampenTimes })) {
       races.push({
         id: `bt-${r.raceId}`, comp: 'biathlon', name: r.name, place: r.place, country: r.country,
         series: r.series, gender: r.gender, start: r.start, finished: r.finished, live: r.live, ref: r,
@@ -130,12 +133,11 @@ export async function listRaces(now, state, { aheadDays = 14, keepDays = 400, on
 
 export async function scoreRace(race) {
   if (race.comp === 'biathlon') {
-    const data = await ibu.fetchRaceData(race.ref);
-    if (!data) return null;
-    // Wikipedia's time can be off; the result sheet has the real start (local time).
-    const local = ibu.sheetStart(data.result);
-    if (local) race.start = calendar.utcFromLocal(local, race.country);
-    return scoreBiathlon(ibu.factsFromRace(race.ref, data));
+    for (const source of [biathlonUa, biathlonWiki]) {
+      const facts = await source.fetchFacts(race.ref).catch((err) => { console.log(`${race.id}: ${err.message}`); return null; });
+      if (facts) return scoreBiathlon(facts);
+    }
+    return null;
   }
   const html = await fis.fetchResultPage(race.ref.sector, race.ref.raceId);
   if (race.comp === 'ski-jumping') {
@@ -191,12 +193,14 @@ async function fourHillsOverall(race, lastPage) {
   return fis.overallFacts([...pages, lastPage]);
 }
 
-// A biathlon race that should be over but has no result sheet: still on (or the sheet is
-// late) for up to two days, then given up on (cancelled or moved), so its sheet isn't
-// looked for every build. FIS races have their "official" mark instead.
+// A biathlon race that should be over but has no result yet: LIVE for a few hours, then not shown but
+// still looked for every build (Wikipedia can take days), and after a week given up on (cancelled or
+// moved). FIS races have their "official" mark instead.
 export function noResult(race, state, now) {
   if (race.comp !== 'biathlon') return null;
-  if (now - Date.parse(race.start) < calendar.GIVE_UP_DAYS * 864e5) return 'live';
+  const age = now - Date.parse(race.start);
+  if (age < calendar.LIVE_HOURS * 3600e3) return 'live';
+  if (age < calendar.GIVE_UP_DAYS * 864e5) return 'waiting';
   state.biathlonGone ??= {};
   state.biathlonGone[race.ref.raceId] = race.start;
   return 'gone';

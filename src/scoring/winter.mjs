@@ -62,7 +62,7 @@ export function scoreBiathlon(f) {
   route.forEach((id, i) => { if (i && id !== route[i - 1]) blocks[i] += 3; });
   const finishPts = t.reasons.find(([, l]) => l.startsWith('Won by'))?.[0] ?? 0;
   blocks[blocks.length - 1] += 2 * finishPts + (f.lastShootingLeaderWon === false ? 3 : 0);
-  return { score, segments: heat(blocks), advice: biathlonAdvice(score, blocks, f), reasons: t.reasons, result: f.result };
+  return { score, segments: heat(blocks), advice: biathlonAdvice(score, blocks, f), reasons: t.reasons, result: f.result, ...(f.limited ? { limited: true } : {}) };
 }
 
 // Head-to-head races: skip quiet early shootings (or relay legs). The last
@@ -70,6 +70,7 @@ export function scoreBiathlon(f) {
 // clock get "Watch it all" or "Highlights are enough".
 export function biathlonAdvice(score, blocks, f) {
   if (score < 3) return { code: 'highlights' };
+  if (f.limited) return { code: f.h2h || score >= 5 ? 'full' : 'highlights' }; // who led isn't known: no skip tips
   if (!f.h2h && !f.relay && f.topBibs?.length) return { code: 'watch', unit: 'bib', ranges: bibWindows(f.topBibs) };
   if (score >= 9 || !f.h2h) return { code: score >= 5 ? 'full' : 'highlights' };
   const skippable = f.relay ? blocks.length - 1 : blocks.length - 2; // not the last leg; not the last shooting or the finish

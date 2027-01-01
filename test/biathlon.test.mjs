@@ -160,7 +160,6 @@ test('Wikipedia schedules: every race with its IBU code and start', () => {
   assert.equal(og.find((r) => r.cat + r.disc === 'SWPU').start, '2026-02-15T13:45:00.000Z', 'a second race on a day (rowspan), local UTC+1');
   const wch = cal.racesFromSchedule(wiki.wch2027, { country: 'EST' }, '2627');
   assert.equal(wch[0].start, '2027-02-10T15:10:00.000Z', 'UTC+2 from the page');
-  assert.equal(ibu.sheetUrl(ibu.raceIdOf('2627', 'CH__', 'MX', 'RL'), 'C73C', 1), 'https://ibu.blob.core.windows.net/docs/2627/BT/SWRL/CH__/MXRL/C73C_v1.pdf');
 });
 
 // listBiathlon with Wikipedia answered from the fixtures (no network).
@@ -188,10 +187,11 @@ test('race list: listed, finished by the clock, schedules of old stages cached, 
   const asked = [];
   await cal.listBiathlon(later, state, { ...opts, wikitext: fromFixtures(pages, asked) });
   assert.ok(asked.length && !asked.includes('2025–26 Biathlon World Cup – Stage 3'));
-  // A race with no result sheet: still live for two days, then given up on and no longer listed.
+  // A race with no result yet: live for four hours, then waited for out of sight, given up on after a week.
   const race = { comp: 'biathlon', start: ms.start, ref: ms };
-  assert.equal(noResult(race, state, new Date('2025-12-22T12:00:00Z')), 'live');
-  assert.equal(noResult(race, state, new Date('2025-12-24T12:00:00Z')), 'gone');
+  assert.equal(noResult(race, state, new Date('2025-12-21T14:30:00Z')), 'live');
+  assert.equal(noResult(race, state, new Date('2025-12-24T12:00:00Z')), 'waiting');
+  assert.equal(noResult(race, state, new Date('2025-12-29T12:00:00Z')), 'gone');
   const after = await cal.listBiathlon(later, state, opts);
   assert.ok(!after.some((r) => r.raceId === 'BT2526SWRLCP03SWMS'));
 });
@@ -287,5 +287,63 @@ test('Kontiolahti 2026: listed from the calendar, timed by TV-kampen, then by IB
   // TV-kampen down: the calendar and the start lists still work.
   const down = kontio(await cal.listBiathlon(soon, state, { ...base, broadcastTimes: async () => [], findStart: async () => null }));
   assert.equal(down.find((r) => r.raceId.endsWith('SMIN')).start, '2026-11-26T15:10:00.000Z');
-  assert.ok(down.find((r) => r.raceId.endsWith('SWSP')).timeTbc);
+  assert.equal(down.find((r) => r.raceId.endsWith('SWSP')).start, '2026-11-29T15:15:00.000Z', 'the TV guide\'s last time is remembered');
+
+  // The TV guide moves a race (Pokljuka 2027 swapped its days): the new time counts at once.
+  const moved = tv.map((t) => (t.cat + t.disc === 'SWSP' ? { ...t, start: '2026-11-28T10:00:00.000Z' } : t));
+  const after = kontio(await cal.listBiathlon(soon, state, { ...base, broadcastTimes: async () => moved }));
+  assert.equal(after.find((r) => r.raceId.endsWith('SWSP')).start, '2026-11-28T10:00:00.000Z');
+  // The stage is over, has no Wikipedia page and is gone from the TV guide: its races are still listed.
+  const over = kontio(await cal.listBiathlon(new Date('2026-12-01T12:00:00Z'), state, { ...base, broadcastTimes: async () => [] }));
+  assert.equal(over.length, 6);
+  assert.ok(over.every((r) => r.finished && !r.timeTbc));
+});
+
+// ---- Results: biathlon.com.ua, and German Wikipedia as the backup ---------------------------
+
+import * as ua from '../src/sources/biathlon-ua.mjs';
+import * as deWiki from '../src/sources/biathlon-results.mjs';
+const open = fixture('biathlon-open-sources');
+
+test('biathlon.com.ua: a mass start with the leader after each shooting, a relay with each leg', async () => {
+  const list = ua.racesFromList(open.list);
+  assert.equal(list.length, 12, 'two World Cup stops; the IBU Cup in between is left out');
+  assert.equal(ua.codesOf('Women 12.5 km Mass Start 60'), null);
+  const get = async (url) => {
+    const q = new URL(url).searchParams;
+    if (url.endsWith('/results/')) return open.list;
+    if (url.endsWith('id-5684')) return open.ms;
+    if (url.endsWith('id-5678')) return open.relay;
+    return q.get('race_id') === '5684' ? open.msLoops[q.get('loop') - 1] : open.relayLegs[q.get('stage') - 1];
+  };
+  const ms = await ua.fetchFacts({ cat: 'SM', discipline: 'MS', start: '2026-12-13T13:45:00.000Z' }, get);
+  assert.deepEqual([ms.gapP2, ms.gapP3, ms.leadChanges, ms.lastShootingLeaderWon, ms.winnerWorst, ms.topBibs], [2.5, 12.5, 3, true, 10, [8, 4, 9]]);
+  const scored = scoreBiathlon(ms);
+  assert.deepEqual([scored.score, scored.limited, scored.advice], [7.1, undefined, { code: 'skip', unit: 'stage', ranges: [[1, 1]] }], 'the same as from IBU\'s sheets');
+  const relay = await ua.fetchFacts({ cat: 'SM', discipline: 'RL', start: '2026-12-06T13:15:00.000Z' }, get);
+  assert.deepEqual([relay.gapP2, relay.leadChanges, relay.lastShootingLeaderWon, relay.missesByStage.length], [18.2, 0, true, 4]);
+  assert.match(relay.result, /^1\. Norway, 2\. Italy \+18\.2 s/);
+  assert.equal(await ua.fetchFacts({ cat: 'SM', discipline: 'SP', start: '2027-01-03T10:35:00.000Z' }, get), null, 'not there yet');
+  // No analysis page: scored on the finish and the shooting, and marked so.
+  const bare = ua.factsFrom('MS', ua.resultRows(open.ms), []);
+  assert.deepEqual([bare.limited, bare.leadChanges, bare.lastShootingLeaderWon], [true, 0, null]);
+});
+
+test('German Wikipedia: the top 10, limited, and no tip that would need the leaders', () => {
+  const races = deWiki.racesFromPage(open.wiki);
+  assert.deepEqual(races.map((r) => r.cat + r.disc).sort(), ['SMPU', 'SMRL', 'SMSP', 'SWPU', 'SWRL', 'SWSP']);
+  const pu = deWiki.factsFromPage(races, { cat: 'SW', discipline: 'PU' });
+  assert.deepEqual([pu.gapP2, pu.gapP3, pu.gapP4, pu.missesByStage, pu.winnerStart], [5.8, 17.4, 25.8, [10, 3, 7, 2], 6]);
+  const scored = scoreBiathlon(pu);
+  assert.equal(scored.limited, true);
+  assert.notEqual(scored.advice.code, 'skip');
+  assert.match(pu.result, /^1\. Julia Simon \(FRA\) \(1\+0\+0\+0\), 2\. Karoline Offigstad Knotten \(NOR\) \+5\.8 s/);
+  assert.equal(deWiki.factsFromPage(races, { cat: 'SW', discipline: 'MS' }), null);
+  // Half-filled or wrong tables aren't trusted.
+  assert.equal(deWiki.racesFromPage(open.wiki.replaceAll('+5,8', '+95,8')).some((r) => r.cat + r.disc === 'SWPU'), false);
+  const titles = ['Biathlon-Weltcup auf der Pokljuka 2026/27', 'Biathlon-Weltcup in Östersund 2025/26', 'Biathlon-Weltcup in Le Grand-Bornand 2025/26'];
+  assert.equal(deWiki.pageFor(titles, { season: '2627', code: 'CP04', place: 'Pokljuka' }), titles[0]);
+  assert.equal(deWiki.pageFor(titles, { season: '2526', code: 'CP01', place: 'Oestersund' }), titles[1]);
+  assert.equal(deWiki.pageFor(titles, { season: '2526', code: 'CP03', place: 'Annecy–Le Grand-Bornand' }), titles[2]);
+  assert.equal(deWiki.pageFor(titles, { season: '2627', code: 'CH__', place: 'Otepää' }), 'Biathlon-Weltmeisterschaften 2027');
 });

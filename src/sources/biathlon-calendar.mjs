@@ -4,7 +4,7 @@
 //   "2025–26 Biathlon World Cup"             -> the season's calendar: stages, places, dates
 //   "2025–26 Biathlon World Cup – Stage 3"   -> one stage's "Schedule of events" (date, time, race)
 //   "Biathlon World Championships 2027", "Biathlon at the 2026 Winter Olympics" -> their schedules
-// The results themselves come from IBU's result sheets (src/sources/ibu.mjs).
+// The results come from biathlon-ua.mjs or biathlon-results.mjs.
 //
 // Wikipedia is written by volunteers: a stage only shows up once someone has
 // written its page with a schedule (usually a few days before). Times are as the
@@ -201,8 +201,10 @@ function fixGenders(list) {
 
 // A race counts as over (so its result sheet is looked for) this long after its start.
 const RACE_HOURS = 2.5;
-// Give up on a race whose sheet hasn't come out this long after its start (cancelled or moved).
-export const GIVE_UP_DAYS = 2;
+// Without a result it stays LIVE until this long after its start,
+export const LIVE_HOURS = 4;
+// and is given up on (cancelled or moved) after this many days.
+export const GIVE_UP_DAYS = 7;
 
 // Start lists are looked for from this many days before a stage's first day until it's over.
 const PROBE_DAYS = 3;
@@ -210,8 +212,9 @@ const PROBE_DAYS = 3;
 // Every World Cup, World Championship and Olympic race of this season and the last, as
 // { raceId, season, code, cat, discipline, name, start, place, country, series, gender, finished, live,
 //   timeTbc, until }. Where each race's day and time come from, best first:
-//   1. its IBU start list (`findStart`, out about a day before), remembered in state.biathlonStarts;
-//   2. TV-kampen's TV guide (`broadcastTimes(series)`, src/sources/tvkampen.mjs), weeks ahead;
+//   1. an official start list (`findStart`; none since IBU closed), remembered in state.biathlonStarts;
+//   2. TV-kampen's TV guide (`broadcastTimes(series)`, src/sources/tvkampen.mjs), weeks ahead. It only
+//      lists coming races, so its latest time is remembered too (`tv: true`), and follows every change;
 //   3. the stage's Wikipedia page ("Schedule of events"), when someone has written it;
 //   4. only the season calendar: the stage's dates and race types (●). The race is listed with
 //      `timeTbc: true`, `start` = the stage's first day and `until` = its last day, and is never
@@ -246,7 +249,7 @@ export async function listBiathlon(now, state, { aheadDays = 14, keepDays = 400,
         const page = stage.page ? await wikitext(stage.page).catch((err) => { log(`biathlon: Wikipedia page "${stage.page}" failed: ${err.message}`); return null; }) : null;
         list = page ? racesFromSchedule(page, stage, season) : [];
         if (!list.length && over && findRace) list = await racesFromSheets(season, stage, raceIdOf, findRace);
-        if (!list.length && !over) list = candidatesOf(stage);
+        if (!list.length) list = candidatesOf(stage).filter((r) => !over || knownStart(state, season, stage, r, raceIdOf)); // over: only races the TV guide had
         if (!list.length) { log(`biathlon: no races found for ${stage.place} (${stage.code})`); continue; }
         if (now - stage.last > 2 * day && !list.some((r) => r.timeTbc)) state.biathlonStages[key] = { last: stage.last.toISOString(), races: list };
       }
@@ -263,9 +266,11 @@ export async function listBiathlon(now, state, { aheadDays = 14, keepDays = 400,
         if (onTv) r = { cat: r.cat, disc: onTv.disc, name: r.timeTbc ? raceName(onTv.title, onTv) : r.name, start: onTv.start };
         // The start list (official): remembered once found, else looked for (once a build) for races not yet over.
         let known = state.biathlonStarts[id];
-        if (!known && probe && (r.timeTbc || now - Date.parse(r.start) < RACE_HOURS * 3600e3)) {
-          known = await startOf(season, stage, r, raceIdOf, findStart);
-          if (known) state.biathlonStarts[id] = known;
+        if (known?.tv || (onTv && !known)) known = onTv ? { start: r.start, disc: r.disc, name: r.name, tv: true } : known;
+        if (known?.tv) state.biathlonStarts[id] = known;
+        if ((!known || known.tv) && probe && (r.timeTbc || now - Date.parse(r.start) < RACE_HOURS * 3600e3)) {
+          const official = await startOf(season, stage, r, raceIdOf, findStart);
+          if (official) known = state.biathlonStarts[id] = official;
         }
         if (known) r = { cat: r.cat, disc: known.disc, name: known.name ?? r.name, start: known.start };
         const raceId = raceIdOf(season, stage.code, r.cat, r.disc);
@@ -288,6 +293,8 @@ export async function listBiathlon(now, state, { aheadDays = 14, keepDays = 400,
   for (const [id, s] of Object.entries(state.biathlonStarts)) if (now - Date.parse(s.start) > keepDays * day) delete state.biathlonStarts[id];
   return races.sort((a, b) => a.start.localeCompare(b.start));
 }
+
+const knownStart = (state, season, stage, r, raceIdOf) => state.biathlonStarts[raceIdOf(season, stage.code, r.cat, r.disc)];
 
 // The calendar row's race types as races whose day isn't known yet.
 function candidatesOf(stage) {
