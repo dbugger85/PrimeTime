@@ -279,6 +279,7 @@ async function buildWinter() {
   for (const race of races) {
     const compName = winter.WINTER[race.comp].name;
     if (!race.finished) {
+      if (race.comp === 'biathlon' && events.has(race.id)) continue; // already scored by the live check
       if (new Date(race.start) - now < UPCOMING_DAYS.winter * 864e5) upcoming.push(upcomingWinter(race, compName));
       continue;
     }

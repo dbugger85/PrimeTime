@@ -8,7 +8,9 @@
 // Used since 2027-01-01, when IBU closed its result sheets. Read at one page a second, only for
 // finished races not yet scored: one page for a sprint, five small ones for the others.
 
+import { createHash } from 'node:crypto';
 import { getText } from '../http.mjs';
+import { LIVE_HOURS } from './biathlon-calendar.mjs';
 
 const SITE = 'https://www.biathlon.com.ua/en/';
 const H2H = new Set(['PU', 'MS', 'RL', 'SR']);
@@ -94,31 +96,66 @@ export function factsFrom(discipline, rows, orders = []) {
   };
 }
 
-// A complete, sensible result: places in order, gaps that never shrink, misses for the whole top 10.
-function complete(rows, relay) {
+// A complete, sensible result: every shooting (or relay leg) there, places in order, gaps that never shrink.
+function complete(rows, discipline) {
+  const relay = discipline === 'RL' || discipline === 'SR';
+  const shots = (r) => (relay ? r.loops : r.misses).length;
   return rows.length >= 6 && rows[0].rank === 1 && rows[0].behind === 0
-    && rows.slice(0, 10).every((r, i, a) => (relay ? r.loops : r.misses).length === (relay ? a[0].loops : a[0].misses).length
-      && (relay ? r.loops : r.misses).length >= 2 && (!i || (r.rank >= a[i - 1].rank && r.behind >= a[i - 1].behind)));
+    && rows.slice(0, 10).every((r, i, a) => shots(r) === (discipline === 'SP' ? 2 : 4) && (!i || (r.rank >= a[i - 1].rank && r.behind >= a[i - 1].behind)));
+}
+
+const readList = async (get) => racesFromList(await get(`${SITE}results/`, { gapMs: 1000 }));
+function findIn(races, ref) {
+  const day = Date.parse(ref.start.slice(0, 10));
+  return races.find((r) => r.cat === ref.cat && r.disc === ref.discipline && Math.abs(Date.parse(r.day) - day) <= 864e5) ?? null;
+}
+const readRows = async (race, get) => resultRows(await get(`${SITE}results/id-${race.id}`, { gapMs: 1000 }));
+
+// The order after each shooting or leg, as far as the analysis is out.
+async function readOrders(race, discipline, rows, get) {
+  const orders = [];
+  if (!H2H.has(discipline)) return orders;
+  const relay = discipline === 'RL' || discipline === 'SR';
+  for (let i = 1; i <= (relay ? rows[0].loops.length - 1 : rows[0].misses.length); i++) {
+    const order = orderFrom(await get(`${SITE}ajax_ShowStatistics.php?race_id=${race.id}&colordiv=0&parm_id=1&loop=${relay ? 0 : i}&start=0&limit=60&stage=${relay ? i : 0}`, { gapMs: 1000 }).catch(() => ''), relay);
+    if (!order.length) break;
+    orders.push(order);
+  }
+  return orders;
 }
 
 // The facts for a race of listBiathlon(), or null while its result isn't there.
 let list = null; // read once a run
 export async function fetchFacts(ref, get = getText) {
-  list ??= racesFromList(await get(`${SITE}results/`, { gapMs: 1000 }));
-  const day = Date.parse(ref.start.slice(0, 10));
-  const race = list.find((r) => r.cat === ref.cat && r.disc === ref.discipline && Math.abs(Date.parse(r.day) - day) <= 864e5);
-  if (!race) return null;
-  const relay = ref.discipline === 'RL' || ref.discipline === 'SR';
-  const rows = resultRows(await get(`${SITE}results/id-${race.id}`, { gapMs: 1000 }));
-  if (!complete(rows, relay)) return null;
-  const orders = [];
-  if (H2H.has(ref.discipline)) {
-    const n = relay ? rows[0].loops.length - 1 : rows[0].misses.length;
-    for (let i = 1; i <= n; i++) {
-      const order = orderFrom(await get(`${SITE}ajax_ShowStatistics.php?race_id=${race.id}&colordiv=0&parm_id=1&loop=${relay ? 0 : i}&start=0&limit=60&stage=${relay ? i : 0}`, { gapMs: 1000 }).catch(() => ''), relay);
-      if (!order.length) break; // no analysis (yet)
-      orders.push(order);
-    }
-  }
-  return factsFrom(ref.discipline, rows, orders);
+  list ??= await readList(get);
+  const race = findIn(list, ref);
+  const rows = race ? await readRows(race, get) : [];
+  if (!complete(rows, ref.discipline)) return null;
+  return factsFrom(ref.discipline, rows, await readOrders(race, ref.discipline, rows, get));
+}
+
+// ---- The quick check, every 5 minutes (scripts/live.mjs) ---------------------------------------
+
+// Looked for from this many minutes after the start (about when the last ones finish) until LIVE_HOURS after it.
+const FROM_MINUTES = { MS: 30, PU: 30, SR: 35, RL: 65, SP: 75, SI: 80, IN: 95 };
+export function inResultWindow(ref, now) {
+  const age = (now - Date.parse(ref.start)) / 60e3;
+  return age >= FROM_MINUTES[ref.discipline] && age <= LIVE_HOURS * 60;
+}
+
+// One look at a race: { facts, seen }. `seen` is what the looks before found: { start, listed, complete, mark }
+// (when it was first on their list, when its result was first complete, and a fingerprint of it), kept in
+// state.biathlonSeen, which also shows how fast the site is. The facts only come once two looks in a row
+// found the same complete result, so standings posted during a race are never scored.
+export async function look(ref, seen, now, get = getText) {
+  const race = findIn(await readList(get), ref);
+  if (!race) return { facts: null, seen };
+  const at = now.toISOString();
+  const next = { start: ref.start, listed: at, ...seen };
+  const rows = await readRows(race, get);
+  if (!complete(rows, ref.discipline)) return { facts: null, seen: next };
+  const mark = createHash('sha256').update(JSON.stringify(rows)).digest('hex').slice(0, 12);
+  if (next.mark !== mark) return { facts: null, seen: { ...next, complete: next.complete ?? at, mark } };
+  const facts = factsFrom(ref.discipline, rows, await readOrders(race, ref.discipline, rows, get));
+  return { facts: facts.limited ? null : facts, seen: next }; // the analysis isn't out: next look, or the full build
 }

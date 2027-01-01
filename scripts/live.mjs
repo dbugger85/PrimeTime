@@ -16,7 +16,9 @@ import * as tennis from '../src/sources/espn-tennis.mjs';
 import * as f1 from '../src/sources/openf1.mjs';
 import { xgFor } from '../src/sources/xg.mjs';
 import * as golf from '../src/sources/espn-golf.mjs';
-import { chancesOf, publishFootball, publishTennis, publishF1, upcomingFootball, upcomingTennis, upcomingGolf, lineupFields, trimFacts } from '../src/publish.mjs';
+import * as biathlon from '../src/sources/biathlon-ua.mjs';
+import { scoreBiathlon } from '../src/scoring/winter.mjs';
+import { chancesOf, publishFootball, publishTennis, publishF1, publishWinter, upcomingFootball, upcomingTennis, upcomingGolf, lineupFields, trimFacts } from '../src/publish.mjs';
 import { loadData, saveData, warn, saver } from '../src/store.mjs';
 import { noteFinished, refreshStandings } from '../src/standings.mjs';
 import { fetchStandings } from '../src/sources/espn-standings.mjs';
@@ -158,11 +160,34 @@ async function liveTennis() {
   upcoming = [...upcoming.filter((e) => e.sport !== 'tennis' || !fresh.has(e.compName)), ...current.flatMap(tennis.upcomingFromSlam).map(upcomingTennis)];
 }
 
-// Winter races: only the LIVE badge, by the clock. They're scored by the full
-// build (every 3 hours), which reads FIS's web pages at a gentle pace.
-function liveWinter() {
+// Winter races: the LIVE badge, by the clock. FIS races are scored by the full build (every 3 hours),
+// which reads FIS's web pages at a gentle pace. Biathlon is scored here once its result is out:
+// one page of biathlon.com.ua a run while a race should be over but isn't scored.
+let winterChanged = false; // what was seen of a result is saved too, so the next run can compare
+async function liveWinter() {
   for (const e of upcoming.filter((x) => x.sport === 'winter')) {
     if (!e.timeTbc && new Date(e.start).getTime() <= now.getTime()) e.status = 'live'; // timeTbc: the day isn't known yet
+  }
+  for (const [id, s] of Object.entries(data.state.biathlonSeen ?? {})) if (now - Date.parse(s.start) > 60 * 864e5) delete data.state.biathlonSeen[id];
+  for (const e of upcoming.filter((x) => x.comp === 'biathlon' && !x.timeTbc)) {
+    const raceId = e.id.slice(3); // bt-BT2627SWRLCP04SMRL
+    const ref = { cat: raceId.slice(14, 16), discipline: raceId.slice(16), start: e.start };
+    if (!biathlon.inResultWindow(ref, now)) continue;
+    const all = (data.state.biathlonSeen ??= {});
+    try {
+      const { facts: found, seen } = await biathlon.look(ref, all[raceId], now);
+      if (seen && JSON.stringify(seen) !== JSON.stringify(all[raceId])) { all[raceId] = seen; winterChanged = true; }
+      if (!found) continue;
+      const scored = scoreBiathlon(found);
+      const race = { id: e.id, comp: e.comp, name: e.race, place: e.place, series: e.series, gender: e.gender, start: e.start };
+      save({ ...publishWinter(race, e.compName, scored), services: e.services }, scored);
+      upcoming = upcoming.filter((x) => x.id !== e.id);
+      all[raceId] = { ...seen, scored: now.toISOString() };
+      winterChanged = true;
+      console.log(`scored ${e.race}, ${e.place} (result first seen ${seen.complete})`);
+    } catch (err) {
+      warn(`live biathlon ${raceId}: ${err.message}`); // try again next time
+    }
   }
 }
 
@@ -211,7 +236,7 @@ try {
 // A table that changed, or a match that stopped waiting, is saved (so the next run doesn't ask again).
 const pendingChanged = JSON.stringify(data.state.tablesPending ?? {}) !== pendingBefore;
 
-if (JSON.stringify([upcoming, [...events.keys()], [...golfFile]]) === before && !data.migrated && !tablesChanged && !pendingChanged) {
+if (JSON.stringify([upcoming, [...events.keys()], [...golfFile]]) === before && !data.migrated && !tablesChanged && !pendingChanged && !winterChanged) {
   console.log('live: nothing changed');
 } else {
   console.log(saveData({ events, upcoming, reasons, results, facts, standings, golf: golfFile, state: data.state }, now));

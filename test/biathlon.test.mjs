@@ -329,6 +329,36 @@ test('biathlon.com.ua: a mass start with the leader after each shooting, a relay
   assert.deepEqual([bare.limited, bare.leadChanges, bare.lastShootingLeaderWon], [true, 0, null]);
 });
 
+test('the quick check scores a result only when two looks in a row agree', async () => {
+  const ref = { cat: 'SM', discipline: 'MS', start: '2026-12-13T13:45:00.000Z' };
+  const at = (t) => new Date(`2026-12-13T${t}:00.000Z`);
+  assert.deepEqual(['14:00', '14:20', '17:40', '17:50'].map((t) => ua.inResultWindow(ref, at(t))), [false, true, true, false]);
+  const site = { list: '', ms: open.ms, loops: open.msLoops };
+  const get = async (url) => (url.endsWith('/results/') ? site.list : url.includes('/id-') ? site.ms : site.loops[new URL(url).searchParams.get('loop') - 1] ?? '');
+  let r = await ua.look(ref, undefined, at('14:20'), get);
+  assert.deepEqual(r, { facts: null, seen: undefined }, 'not on their list yet');
+  // Standings during the race: three shootings only.
+  site.list = open.list;
+  site.ms = open.ms.replace(/>(\d\+\d\+\d)\+\d</g, '>$1<');
+  r = await ua.look(ref, r.seen, at('14:25'), get);
+  assert.deepEqual([r.facts, r.seen.listed, r.seen.complete], [null, at('14:25').toISOString(), undefined]);
+  // Complete, but a correction comes before the next look: wait for it to settle.
+  site.ms = open.ms.replace('+2.5', '+2.6');
+  r = await ua.look(ref, r.seen, at('14:30'), get);
+  site.ms = open.ms;
+  r = await ua.look(ref, r.seen, at('14:35'), get);
+  assert.equal(r.facts, null);
+  // Settled, but who led isn't out yet; then it is.
+  site.loops = [];
+  r = await ua.look(ref, r.seen, at('14:40'), get);
+  assert.equal(r.facts, null);
+  site.loops = open.msLoops;
+  r = await ua.look(ref, r.seen, at('14:45'), get);
+  assert.equal(scoreBiathlon(r.facts).score, 7.1);
+  assert.deepEqual([r.seen.listed, r.seen.complete], [at('14:25').toISOString(), at('14:30').toISOString()]);
+  assert.ok(!/uldal|nor/i.test(JSON.stringify(r.seen)), 'nothing about the result in the state file');
+});
+
 test('German Wikipedia: the top 10, limited, and no tip that would need the leaders', () => {
   const races = deWiki.racesFromPage(open.wiki);
   assert.deepEqual(races.map((r) => r.cat + r.disc).sort(), ['SMPU', 'SMRL', 'SMSP', 'SWPU', 'SWRL', 'SWSP']);
