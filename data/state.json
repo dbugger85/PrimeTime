@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2027-01-01T16:25:35.103Z",
+ "lastFull": "2027-01-01T19:15:48.971Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -2754,12 +2754,6 @@
     "until": "2026-12-04T22:45:00.000Z"
    }
   },
-  "fb-401843496": {
-   "start": "2026-11-30T18:00Z",
-   "tv2play": {
-    "url": "https://play.tv2.no/sport/fotball/eliteserien-sjp7jjvc/lillestroem-hamkam-am8c8vn1"
-   }
-  },
   "fb-401843502": {
    "start": "2026-12-04T18:00Z",
    "tv2play": {
@@ -3909,30 +3903,30 @@
     "Le Havre AC": 0.5714285714285714
    },
    "eng.2": {
-    "Middlesbrough": 2,
-    "Stoke City": 1.875,
+    "Middlesbrough": 2.04,
+    "West Bromwich Albion": 1.84,
+    "Stoke City": 1.8,
     "Wolverhampton Wanderers": 1.76,
-    "West Bromwich Albion": 1.7916666666666667,
-    "Birmingham City": 1.625,
-    "West Ham United": 1.5833333333333333,
-    "Swansea City": 1.5416666666666667,
-    "Norwich City": 1.5,
+    "Birmingham City": 1.68,
+    "West Ham United": 1.64,
+    "Swansea City": 1.6,
+    "Norwich City": 1.56,
+    "Southampton": 1.52,
+    "Queens Park Rangers": 1.48,
     "Sheffield United": 1.5,
-    "Southampton": 1.4583333333333333,
-    "Wrexham": 1.4583333333333333,
-    "Queens Park Rangers": 1.4166666666666667,
+    "Bolton Wanderers": 1.44,
+    "Wrexham": 1.4,
     "Millwall": 1.32,
-    "Bolton Wanderers": 1.375,
-    "Blackburn Rovers": 1.3333333333333333,
-    "Cardiff City": 1.2916666666666667,
-    "Portsmouth": 1.25,
-    "Charlton Athletic": 1.1666666666666667,
-    "Watford": 0.9166666666666666,
-    "Lincoln City": 0.9166666666666666,
-    "Derby County": 0.875,
+    "Blackburn Rovers": 1.32,
+    "Cardiff City": 1.24,
+    "Portsmouth": 1.2,
+    "Charlton Athletic": 1.12,
+    "Watford": 0.88,
+    "Derby County": 0.88,
+    "Lincoln City": 0.88,
     "Burnley": 0.8333333333333334,
-    "Bristol City": 0.8333333333333334,
-    "Preston North End": 0.7916666666666666
+    "Bristol City": 0.8,
+    "Preston North End": 0.76
    },
    "uefa.europa": {
     "Juventus": 2.6666666666666665,
