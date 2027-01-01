@@ -9,7 +9,7 @@ import { matchesFromSlam, upcomingFromSlam } from '../src/sources/espn-tennis.mj
 import { factsFromRace, factsFromQuali } from '../src/sources/openf1.mjs';
 import { scoreFootball, footballAdvice } from '../src/scoring/football.mjs';
 import { scoreTennis, tennisAdvice } from '../src/scoring/tennis.mjs';
-import { publishTennis } from '../src/publish.mjs';
+import { publishTennis, upcomingTennis } from '../src/publish.mjs';
 import { scoreF1, f1Advice, scoreQuali } from '../src/scoring/f1.mjs';
 import { quietRuns, heat, SCORING_VERSIONS, fingerprint, finalScore, tally } from '../src/scoring/common.mjs';
 import { forecastOf, outlookOf, stakesFor } from '../src/prematch.mjs';
@@ -289,12 +289,15 @@ const biathlonOf = (name) => { const { race: r, result, analysis } = winter(name
 const biathlon = (name) => scoreBiathlon(biathlonOf(name));
 const fisPage = (name) => fis.resultFromPage(winter(name).html);
 
-test('ATP events: own names, best of three, men\'s singles only, on TV 2 Play', () => {
+test('ATP events: own names, best of three, men\'s singles only, on TV 2 Play to 2026 and VG+ Sport from 2027', () => {
   const event = fixture('tennis/atpfinals2025.json').events[0];
   const matches = matchesFromSlam(event);
   assert.equal(matches.length, 15, '12 group matches, 2 semifinals, the final');
   assert.ok(matches.every((m) => m.comp === 'tennis.atp' && m.tournament === 'ATP Finals' && m.bestOf === 3));
   assert.deepEqual(publishTennis(matches[0], scoreTennis(matches[0])).services, ['tv2play']);
+  const in2027 = { ...matches[0], start: '2027-03-04T19:00Z' };
+  assert.deepEqual(publishTennis(in2027, scoreTennis(in2027)).services, ['vgplus']);
+  assert.deepEqual(upcomingTennis(in2027).services, ['vgplus']);
   // Joint ATP/WTA events (Indian Wells, Madrid …): the women's draw is left out.
   const joint = { ...event, groupings: event.groupings.map((g) => ({ ...g, grouping: { ...g.grouping, slug: 'womens-singles' } })) };
   assert.equal(matchesFromSlam(joint).length, 0);
