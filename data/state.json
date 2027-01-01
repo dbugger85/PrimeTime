@@ -511,18 +511,15 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2027-01-01T07:50:44.863Z",
+ "lastFull": "2027-01-01T09:21:02.003Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
   "f1": "11.376e0bc0",
-  "winter": "3.1e4975a6",
+  "winter": "4.591989ce",
   "golf": "1.919824b7"
  },
  "winterEventsDone": [
-  "AL57999",
-  "AL58000",
-  "AL58001",
   "AL58031",
   "AL58002",
   "AL58003",
@@ -555,6 +552,21 @@
   "AL58030",
   "AL58206",
   "AL62771",
+  "AL62772",
+  "AL62773",
+  "AL62774",
+  "AL62938",
+  "AL62939",
+  "AL62810",
+  "AL62811",
+  "AL62940",
+  "AL62941",
+  "AL62812",
+  "AL62942",
+  "AL62813",
+  "AL62943",
+  "AL62997",
+  "AL62814",
   "CC58060",
   "CC58061",
   "CC58062",
@@ -569,24 +581,46 @@
   "CC58069",
   "CC58070",
   "CC58250",
-  "AL62772",
-  "AL62773",
-  "AL62774",
   "CC63002",
-  "AL62938",
   "CC63003",
-  "AL62939",
-  "AL62810",
-  "AL62811",
-  "AL62940",
   "CC63004",
-  "AL62941",
-  "AL62812",
-  "AL62942",
-  "AL62813",
-  "AL62943",
-  "AL62997",
-  "AL62814"
+  "JP58077",
+  "JP58078",
+  "JP58079",
+  "JP58080",
+  "JP58645",
+  "JP58081",
+  "JP58086",
+  "JP58103",
+  "JP58108",
+  "JP58110",
+  "JP58088",
+  "JP58109",
+  "JP58093",
+  "JP58098",
+  "JP58113",
+  "JP58117",
+  "JP58104",
+  "JP58121",
+  "JP58105",
+  "JP58123",
+  "JP58126",
+  "JP58107",
+  "JP58132",
+  "JP58129",
+  "JP58134",
+  "JP58135",
+  "JP58136",
+  "JP58137",
+  "JP58248",
+  "JP59495",
+  "JP63024",
+  "JP63025",
+  "JP63029",
+  "JP63026",
+  "JP63027",
+  "JP63028",
+  "JP63030"
  ],
  "stakes": {
   "fb-401843502": {
@@ -3344,6 +3378,102 @@
     "url": "https://viaplay.no/sport/fotball/premier-league/man-city-tottenham/s26122148862132155",
     "until": "2027-01-05T19:30:00.000Z"
    }
+  },
+  "bt-BT2627SWRLCP04SMSP": {
+   "start": "2027-01-02T10:25:00.000Z",
+   "nrk": {
+    "url": "https://tv.nrk.no/se?v=ISPO30200127"
+   }
+  },
+  "bt-BT2627SWRLCP04SWSP": {
+   "start": "2027-01-02T13:10:00.000Z",
+   "nrk": {
+    "url": "https://tv.nrk.no/se?v=ISPO30200227"
+   }
+  },
+  "bt-BT2627SWRLCP04SMRL": {
+   "start": "2027-01-03T10:35:00.000Z",
+   "nrk": {
+    "url": "https://tv.nrk.no/se?v=ISPO30200327"
+   }
+  },
+  "bt-BT2627SWRLCP04SWRL": {
+   "start": "2027-01-03T13:15:00.000Z",
+   "nrk": {
+    "url": "https://tv.nrk.no/se?v=ISPO30200427"
+   }
+  },
+  "bt-BT2627SWRLCP02SMRL": {
+   "start": "2026-12-06T13:15:00.000Z",
+   "nrk": {
+    "url": "https://tv.nrk.no/se?v=ISPO30211826"
+   }
+  },
+  "cc-52098": {
+   "start": "2026-12-06T11:30:00.000Z",
+   "nrk": {
+    "url": "https://tv.nrk.no/se?v=ISPO30490626"
+   }
+  },
+  "bt-BT2627SWRLCP02SWRL": {
+   "start": "2026-12-06T10:30:00.000Z",
+   "nrk": {
+    "url": "https://tv.nrk.no/se?v=ISPO30211726"
+   }
+  },
+  "cc-52099": {
+   "start": "2026-12-06T09:30:00.000Z",
+   "nrk": {
+    "url": "https://tv.nrk.no/se?v=ISPO30490526"
+   }
+  },
+  "bt-BT2627SWRLCP02SMPU": {
+   "start": "2026-12-05T13:30:00.000Z",
+   "nrk": {
+    "url": "https://tv.nrk.no/se?v=ISPO30211626"
+   }
+  },
+  "bt-BT2627SWRLCP02SWPU": {
+   "start": "2026-12-05T11:15:00.000Z",
+   "nrk": {
+    "url": "https://tv.nrk.no/se?v=ISPO30211526"
+   }
+  },
+  "bt-BT2627SWRLCP02SMSP": {
+   "start": "2026-12-04T13:15:00.000Z",
+   "nrk": {
+    "url": "https://tv.nrk.no/se?v=ISPO30211426"
+   }
+  },
+  "cc-52093": {
+   "start": "2026-12-04T11:15:00.000Z",
+   "nrk": {
+    "url": "https://tv.nrk.no/se?v=ISPO30490226"
+   }
+  },
+  "bt-BT2627SWRLCP02SWSP": {
+   "start": "2026-12-04T10:25:00.000Z",
+   "nrk": {
+    "url": "https://tv.nrk.no/se?v=ISPO30211326"
+   }
+  },
+  "cc-52092": {
+   "start": "2026-12-04T08:30:00.000Z",
+   "nrk": {
+    "url": "https://tv.nrk.no/se?v=ISPO30490126"
+   }
+  },
+  "cc-52097": {
+   "start": "2026-12-05T12:33:00.000Z",
+   "nrk": {
+    "url": "https://tv.nrk.no/se?v=ISPO30490426"
+   }
+  },
+  "cc-52096": {
+   "start": "2026-12-05T11:45:00.000Z",
+   "nrk": {
+    "url": "https://tv.nrk.no/se?v=ISPO30490426"
+   }
   }
  },
  "ratings": {
@@ -3412,21 +3542,21 @@
    },
    "nor.1": {
     "Bodo/Glimt": 1779,
-    "Viking FK": 1693,
-    "Molde": 1557,
-    "Tromso": 1571,
-    "Rosenborg": 1568,
-    "Lillestrom": 1515,
     "SK Brann": 1588,
     "Fredrikstad": null,
-    "KFUM Oslo": null,
-    "Sarpsborg FK": null,
-    "Vålerenga": null,
     "Hamarkameratene": null,
-    "Sandefjord": null,
-    "Aalesund": null,
+    "Haugesund": null,
+    "KFUM Oslo": null,
     "Kristiansund BK": null,
-    "IK Start": null
+    "Lillestrom": 1515,
+    "Molde": 1557,
+    "Rosenborg": 1568,
+    "Sandefjord": null,
+    "Sarpsborg FK": null,
+    "Stromsgodset": null,
+    "Tromso": 1571,
+    "Vålerenga": null,
+    "Viking FK": 1693
    },
    "esp.1": {
     "Barcelona": 2024,
@@ -3677,22 +3807,22 @@
     "Slovan Bratislava": 0
    },
    "nor.1": {
-    "Bodo/Glimt": 2.466666666666667,
-    "Viking FK": 2.3666666666666667,
-    "Rosenborg": 1.8,
-    "Lillestrom": 1.7,
-    "Tromso": 1.6666666666666667,
-    "Molde": 1.5,
-    "SK Brann": 1.3,
-    "Fredrikstad": 1.1666666666666667,
-    "Sandefjord": 1.1333333333333333,
-    "Sarpsborg FK": 1.1333333333333333,
-    "KFUM Oslo": 1.1333333333333333,
-    "Vålerenga": 1.1,
-    "Kristiansund BK": 1.1,
-    "Hamarkameratene": 1.0666666666666667,
-    "Aalesund": 0.9333333333333333,
-    "IK Start": 0.8333333333333334
+    "Bodo/Glimt": 0,
+    "SK Brann": 0,
+    "Fredrikstad": 0,
+    "Hamarkameratene": 0,
+    "Haugesund": 0,
+    "KFUM Oslo": 0,
+    "Kristiansund BK": 0,
+    "Lillestrom": 0,
+    "Molde": 0,
+    "Rosenborg": 0,
+    "Sandefjord": 0,
+    "Sarpsborg FK": 0,
+    "Stromsgodset": 0,
+    "Tromso": 0,
+    "Vålerenga": 0,
+    "Viking FK": 0
    },
    "esp.1": {
     "Barcelona": 2.8333333333333335,
