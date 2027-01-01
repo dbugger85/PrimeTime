@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2027-01-01T19:15:48.971Z",
+ "lastFull": "2027-01-01T22:10:43.518Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -698,10 +698,6 @@
   "fb-401880122": {
    "code": "relegation",
    "start": "2026-12-06T12:00Z"
-  },
-  "fb-401882792": {
-   "code": "relegation",
-   "start": "2026-11-30T20:00Z"
   },
   "fb-401915285": {
    "code": "top8",
@@ -3468,6 +3464,41 @@
    "nrk": {
     "url": "https://tv.nrk.no/se?v=ISPO30490426"
    }
+  },
+  "fb-401879177": {
+   "start": "2027-01-05T19:30Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/arsenal-brentford/s26122328477890964",
+    "until": "2027-01-07T22:00:00.000Z"
+   }
+  },
+  "fb-401879176": {
+   "start": "2027-01-05T19:30Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/brighton-bournemouth/s26122303216414124",
+    "until": "2027-01-07T22:00:00.000Z"
+   }
+  },
+  "fb-401879174": {
+   "start": "2027-01-05T19:30Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/everton-aston-villa/s26122383483366785",
+    "until": "2027-01-07T22:00:00.000Z"
+   }
+  },
+  "fb-401879169": {
+   "start": "2027-01-05T19:30Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/nottingham-forest-hull/s26122348391992778",
+    "until": "2027-01-07T22:00:00.000Z"
+   }
+  },
+  "fb-401878727": {
+   "start": "2027-01-05T20:15Z",
+   "viaplay": {
+    "url": "https://viaplay.no/sport/fotball/premier-league/sunderland-liverpool/s26122360266988877",
+    "until": "2027-01-07T23:15:00.000Z"
+   }
   }
  },
  "ratings": {
@@ -3744,8 +3775,8 @@
     "Arsenal": 2.2777777777777777,
     "Manchester City": 1.9444444444444444,
     "Brighton & Hove Albion": 1.8888888888888888,
+    "Leeds United": 1.736842105263158,
     "Liverpool": 1.8333333333333333,
-    "Leeds United": 1.6666666666666667,
     "Brentford": 1.6111111111111112,
     "Chelsea": 1.6111111111111112,
     "Aston Villa": 1.5555555555555556,
@@ -3754,7 +3785,7 @@
     "Hull City": 1.3888888888888888,
     "Tottenham Hotspur": 1.3333333333333333,
     "Nottingham Forest": 1.0555555555555556,
-    "Everton": 1.0555555555555556,
+    "Everton": 1,
     "Manchester United": 0.9444444444444444,
     "Sunderland": 0.9444444444444444,
     "Coventry City": 0.8888888888888888,
@@ -3913,7 +3944,7 @@
     "Norwich City": 1.56,
     "Southampton": 1.52,
     "Queens Park Rangers": 1.48,
-    "Sheffield United": 1.5,
+    "Sheffield United": 1.44,
     "Bolton Wanderers": 1.44,
     "Wrexham": 1.4,
     "Millwall": 1.32,
@@ -3921,10 +3952,10 @@
     "Cardiff City": 1.24,
     "Portsmouth": 1.2,
     "Charlton Athletic": 1.12,
+    "Burnley": 0.92,
     "Watford": 0.88,
     "Derby County": 0.88,
     "Lincoln City": 0.88,
-    "Burnley": 0.8333333333333334,
     "Bristol City": 0.8,
     "Preston North End": 0.76
    },
