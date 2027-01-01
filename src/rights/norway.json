@@ -1,5 +1,5 @@
 {
-  "_about": "Which Norwegian streaming services show each competition. No free automatic feed exists, so this is kept by hand. The build warns when an entry's validTo is less than 60 days away. Checked 2026-09-26. Winter sports use 'rules': the first rule whose conditions all match (country, series, before a date) decides; otherwise 'services'. Winter rights checked 2026-09-29.",
+  "_about": "Which Norwegian streaming services show each competition. No free automatic feed exists, so this is kept by hand. The build warns when an entry's validTo is less than 60 days away. Checked 2026-09-26. Winter sports use 'rules': the first rule whose conditions all match (country, series, before a date) decides; otherwise 'services'. Winter rights checked 2026-09-29, ATP 2027-01-01.",
   "services": {
     "viaplay": {
       "name": "Viaplay",

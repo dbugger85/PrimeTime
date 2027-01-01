@@ -208,3 +208,13 @@ Found along the way: NRK links had stopped matching this season, because NRK no 
 The owner wants every cross-country race included, and asked Fable for better scoring. FIS's PDF result sheets turned out to have the times the web pages lack, so sprints, team sprints, relays and heat mass starts are now scored, and distance races also count comebacks from the checkpoints. The Tour de Ski's overall fight counts from stage 3. Biathlon only got wider limits for individuals and points for a fight for 2nd or 3rd. Weights and reasons: `CROSS_COUNTRY` and `BIATHLON` in weights.mjs, and CLAUDE.md, "Winter sports".
 
 Biathlon results come from biathlon.com.ua since 2027-01-01, with German Wikipedia as backup (IBU closed its sheets). The live check looks every 5 minutes after a race. Open: see in `state.biathlonSeen` after Pokljuka (2–3 January 2027) how fast biathlon.com.ua publishes.
+
+## Later decisions (2027-01-01): biathlon sources, the quick check and ATP rights
+
+- **Biathlon sources** (the owner): biathlon.com.ua first, because it may be reused with a link (keep the links in the footer and the docs), then German Wikipedia (top 10 only, so "limited info"). Rejected: snow-online.de, whose terms forbid reuse. It would need their permission, and is the next thing to try if biathlon.com.ua is slow.
+- **The 5-minute biathlon check** (the owner said yes): the site shows no publish times, so PrimeTime measures them itself while it looks for results. A result is scored only when two looks in a row agree, so standings posted during a race are never scored. Rehearsed on the Le Grand-Bornand men's mass start: 7.1, the same as the full build.
+- **ATP tennis on VG+ Sport from 2027** (the owner said yes): VG bought the rights for three years. Matches from before 2027 keep TV 2 Play. VG gave no exact end date, so "to the end of 2029" is our reading.
+
+Still to check:
+1. After Pokljuka (relays 2 January, sprints 3 January 2027): the scores, that biathlon.com.ua gets new results, and how fast (`state.biathlonSeen`).
+2. After the first days of Indian Wells (3–14 March 2027): whether VG offers full ATP matches afterwards. If not, decide what finished ATP matches should show. Also whether ATP needs the VG+ Sport subscription, and whether VG shows every match (its article doesn't say).
