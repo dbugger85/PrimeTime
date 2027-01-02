@@ -5389,19 +5389,5 @@
    "newsMark": "0fbeef2d2278",
    "quick": "2027-01-02T14:40:43.474Z"
   }
- },
- "tablesPending": {
-  "fb-401882750": {
-   "comp": "esp.1",
-   "teams": [
-    "Rayo Vallecano",
-    "Atlético Madrid"
-   ],
-   "played": [
-    17,
-    18
-   ],
-   "at": "2027-01-02T14:55:34.811Z"
-  }
  }
 }
