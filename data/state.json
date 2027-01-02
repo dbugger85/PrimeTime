@@ -511,12 +511,12 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2027-01-02T12:31:22.212Z",
+ "lastFull": "2027-01-02T12:48:10.195Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
   "f1": "11.376e0bc0",
-  "winter": "4.591989ce",
+  "winter": "4.d8e3c719",
   "golf": "1.919824b7"
  },
  "winterEventsDone": [
