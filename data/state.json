@@ -5383,5 +5383,19 @@
    "newsMark": "eb165acbc818",
    "scored": "2027-01-02T13:01:07.195Z"
   }
+ },
+ "tablesPending": {
+  "fb-401875057": {
+   "comp": "ita.1",
+   "teams": [
+    "Cagliari",
+    "Genoa"
+   ],
+   "played": [
+    16,
+    16
+   ],
+   "at": "2027-01-02T13:25:46.007Z"
+  }
  }
 }
