@@ -121,7 +121,7 @@ export function checkEvent(e) {
   if (e.sport === 'winter') {
     const expected = e.comp === 'biathlon' ? (/relay/i.test(e.race) ? 4 : /sprint/i.test(e.race) ? 3 : 5) : e.comp === 'alpine' && /slalom/i.test(e.race) ? 2
       : e.comp === 'ski-jumping' ? (/super team/i.test(e.race) ? 3 : e.series === 'Ski Flying World Championships' && !/team/i.test(e.race) ? 4 : 2) : 0;
-    assert.equal(e.segments.length, expected, `${e.id}: the strip length must only depend on the race type`);
+    if (!(e.comp === 'biathlon' && e.limited && !e.segments.length)) assert.equal(e.segments.length, expected, `${e.id}: the strip length must only depend on the race type`);
     assert.ok(['women', 'men', 'mixed'].includes(e.gender));
   }
   if (e.sport === 'f1' && !quali) assert.equal(e.segments.length, 10, 'fixed length, so a shortened race is not revealed');

@@ -287,6 +287,7 @@ async function buildWinter() {
     try {
       const scored = await winter.scoreRace(race);
       if (!scored) { // no result yet; try next run
+        if (race.comp === 'biathlon' && events.has(race.id)) continue; // keep its quick score
         if (winter.noResult(race, state, now) === 'live') upcoming.push(upcomingWinter({ ...race, live: true }, compName));
         continue;
       }

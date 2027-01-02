@@ -17,6 +17,7 @@ import * as f1 from '../src/sources/openf1.mjs';
 import { xgFor } from '../src/sources/xg.mjs';
 import * as golf from '../src/sources/espn-golf.mjs';
 import * as biathlon from '../src/sources/biathlon-ua.mjs';
+import * as biathlonNews from '../src/sources/biathlon-news.mjs';
 import { scoreBiathlon } from '../src/scoring/winter.mjs';
 import { chancesOf, publishFootball, publishTennis, publishF1, publishWinter, upcomingFootball, upcomingTennis, upcomingGolf, lineupFields, trimFacts } from '../src/publish.mjs';
 import { loadData, saveData, warn, saver } from '../src/store.mjs';
@@ -162,31 +163,52 @@ async function liveTennis() {
 
 // Winter races: the LIVE badge, by the clock. FIS races are scored by the full build (every 3 hours),
 // which reads FIS's web pages at a gentle pace. Biathlon is scored here once its result is out:
-// one page of biathlon.com.ua a run while a race should be over but isn't scored.
+// one page of biathlon.com.ua a run while a race should be over but isn't fully scored, plus its
+// news page until there's a quick score from an article.
 let winterChanged = false; // what was seen of a result is saved too, so the next run can compare
 async function liveWinter() {
   for (const e of upcoming.filter((x) => x.sport === 'winter')) {
     if (!e.timeTbc && new Date(e.start).getTime() <= now.getTime()) e.status = 'live'; // timeTbc: the day isn't known yet
   }
   for (const [id, s] of Object.entries(data.state.biathlonSeen ?? {})) if (now - Date.parse(s.start) > 60 * 864e5) delete data.state.biathlonSeen[id];
-  for (const e of upcoming.filter((x) => x.comp === 'biathlon' && !x.timeTbc)) {
+  // Races without a score, and those with only a quick one (from a news article), to get the full one.
+  const waiting = [...upcoming, ...[...events.values()].filter((x) => x.limited && !upcoming.some((u) => u.id === x.id))];
+  for (const e of waiting.filter((x) => x.comp === 'biathlon' && !x.timeTbc)) {
     const raceId = e.id.slice(3); // bt-BT2627SWRLCP04SMRL
-    const ref = { cat: raceId.slice(14, 16), discipline: raceId.slice(16), start: e.start };
+    const ref = { code: raceId.slice(10, 14), cat: raceId.slice(14, 16), discipline: raceId.slice(16), start: e.start, place: e.place };
     if (!biathlon.inResultWindow(ref, now)) continue;
     const all = (data.state.biathlonSeen ??= {});
-    try {
-      const { facts: found, seen } = await biathlon.look(ref, all[raceId], now);
-      if (seen && JSON.stringify(seen) !== JSON.stringify(all[raceId])) { all[raceId] = seen; winterChanged = true; }
-      if (!found) continue;
+    const remember = (seen) => { if (seen && JSON.stringify(seen) !== JSON.stringify(all[raceId])) { all[raceId] = seen; winterChanged = true; } };
+    const publish = (found, when) => {
       const scored = scoreBiathlon(found);
       const race = { id: e.id, comp: e.comp, name: e.race, place: e.place, series: e.series, gender: e.gender, start: e.start };
       save({ ...publishWinter(race, e.compName, scored), services: e.services }, scored);
       upcoming = upcoming.filter((x) => x.id !== e.id);
-      all[raceId] = { ...seen, scored: now.toISOString() };
-      winterChanged = true;
-      console.log(`scored ${e.race}, ${e.place} (result first seen ${seen.complete})`);
+      remember({ ...all[raceId], [when]: now.toISOString() });
+    };
+    let full = null;
+    try {
+      const { facts: found, seen } = await biathlon.look(ref, all[raceId], now);
+      remember(seen);
+      full = found;
+      if (full) {
+        publish(full, 'scored');
+        console.log(`scored ${e.race}, ${e.place} (result first seen ${seen.complete})`);
+      }
     } catch (err) {
       warn(`live biathlon ${raceId}: ${err.message}`); // try again next time
+    }
+    if (full || events.has(e.id)) continue;
+    // The full result isn't out: a quick score from the site's news article, if there is one.
+    try {
+      const { facts: found, seen } = await biathlonNews.look(ref, all[raceId], now);
+      remember(seen);
+      if (found) {
+        publish(found, 'quick');
+        console.log(`quick score for ${e.race}, ${e.place} (article first seen ${seen.news})`);
+      }
+    } catch (err) {
+      warn(`live biathlon news ${raceId}: ${err.message}`);
     }
   }
 }

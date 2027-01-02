@@ -9,11 +9,13 @@
 //                             'live' (keep it in "Coming up"), 'waiting' (hidden) or 'gone' (given up on)
 //
 // Biathlon: the race list from Wikipedia (biathlon-calendar.mjs), the results from
-// biathlon.com.ua (biathlon-ua.mjs), else German Wikipedia (biathlon-results.mjs). IBU's own
+// biathlon.com.ua (biathlon-ua.mjs), else German Wikipedia (biathlon-results.mjs), else a news
+// article on biathlon.com.ua (biathlon-news.mjs, the quick score). IBU's own
 // result sheets have been closed since 2027-01-01.
 
 import { raceIdOf } from './ibu.mjs';
 import * as biathlonUa from './biathlon-ua.mjs';
+import * as biathlonNews from './biathlon-news.mjs';
 import * as biathlonWiki from './biathlon-results.mjs';
 import * as calendar from './biathlon-calendar.mjs';
 import * as fis from './fis.mjs';
@@ -133,7 +135,7 @@ export async function listRaces(now, state, { aheadDays = 14, keepDays = 400, on
 
 export async function scoreRace(race) {
   if (race.comp === 'biathlon') {
-    for (const source of [biathlonUa, biathlonWiki]) {
+    for (const source of [biathlonUa, biathlonWiki, biathlonNews]) {
       const facts = await source.fetchFacts(race.ref).catch((err) => { console.log(`${race.id}: ${err.message}`); return null; });
       if (facts) return scoreBiathlon(facts);
     }

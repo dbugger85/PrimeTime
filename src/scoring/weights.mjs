@@ -149,6 +149,12 @@ export const BIATHLON = {
   bigComebackPursuit: 1.5, // … from 11th or further back
   comebackMassStart: 0.8, //  mass start won by someone who was 8th or worse after a shooting
   chaosAtRange: 0.6, //       head-to-head: 5+ misses by the top 10 at the last shooting (3+ penalty loops in relays)
+  // Quick scores from a news article, which never says who led or how close the rest were: what those
+  // usually add, so the score isn't always too low (average of 87 races, 2025–27). Gone with the full result.
+  quickMassStart: 2.2,
+  quickPursuit: 1.5,
+  quickRelay: 1.0,
+  quickSprint: 0.5, //        (individual: nothing)
 };
 
 // Alpine skiing. Slalom and giant slalom have two runs; downhill and super-G one.

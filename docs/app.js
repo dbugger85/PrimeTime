@@ -444,7 +444,7 @@ function card(e) {
   if (e.limited) { // football scored from shot counts only (no xG from ESPN or FotMob); golf from round totals (no hole-by-hole scores); biathlon without who led
     const [what, why] = {
       golf: ['no hole-by-hole scores', 'ESPN had no hole-by-hole scores for this round, so the score is based on the round totals only.'],
-      winter: ['finish and shooting only', 'There is no data on who led during this race, so the score is based on the finish and the shooting only.'],
+      winter: ['finish and shooting only', 'There is no data on who led during this race, so the score is based on the finish and the shooting only. It can change if more comes in.'],
     }[e.sport] ?? ['no xG', 'No chance-quality (xG) data for this match, so the score is based on shot counts only.'];
     const tag = Object.assign(document.createElement('span'), { className: 'limited', textContent: ` · limited info: ${what}` });
     tag.title = why;

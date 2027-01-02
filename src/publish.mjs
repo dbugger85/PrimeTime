@@ -147,7 +147,7 @@ export const publishF1 = (race, scored) => ({
 
 // Winter sports: biathlon, alpine, cross-country and ski jumping. No athlete names:
 // start lists (pursuit order, mass start fields, run-2 order) give earlier results away.
-// The strip has a fixed length per race type, whatever happened.
+// The strip has a fixed length per race type, whatever happened (none at all on a quick biathlon score).
 // Rounds on the programme: 2, a super team event 3, and the individual Ski Flying World Championships 4 (over two days).
 export const jumpingRounds = (race) => (/super team/i.test(race.name) ? 3 : race.series === 'Ski Flying World Championships' && !/team/i.test(race.name) ? 4 : 2);
 export function winterSegments(race, segments) {
@@ -162,8 +162,9 @@ const winterFields = (race) => ({ race: race.name, place: race.place, series: ra
 const winterCtx = (race) => ({ country: race.country, series: race.series, start: race.start });
 
 export const publishWinter = (race, compName, scored) => ({
-  ...base(race.id, 'winter', race.comp, compName, race.start, { ...scored, segments: winterSegments(race, scored.segments) }, race.comp, winterCtx(race)),
+  ...base(race.id, 'winter', race.comp, compName, race.start, { ...scored, segments: scored.limited && !scored.segments.length ? [] : winterSegments(race, scored.segments) }, race.comp, winterCtx(race)),
   ...winterFields(race),
+  ...(scored.limited ? { limited: true } : {}), // biathlon without who led: shown on the card, and scored again when more is out
 });
 
 // Direct links to the match on a service (found by src/sources/links.mjs, kept in state.links).

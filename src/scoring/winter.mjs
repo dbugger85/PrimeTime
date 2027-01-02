@@ -54,6 +54,7 @@ export function scoreBiathlon(f) {
   if (f.format === 'MS' && f.winnerWorst >= 8) t.add(B.comebackMassStart, `The winner was ${ordinal(f.winnerWorst)} after one shooting`);
   const lastRange = f.missesByStage.at(-1) ?? 0;
   if (f.h2h && lastRange >= (f.relay ? 3 : 5)) t.add(B.chaosAtRange, f.relay ? `${plural(lastRange, 'penalty loop')} for the top 5 on the last leg` : `${plural(lastRange, 'miss', 'misses')} by the top 10 at the last shooting`);
+  if (f.noStrip) t.add({ MS: B.quickMassStart, PU: B.quickPursuit, RL: B.quickRelay, SR: B.quickRelay, SP: B.quickSprint }[f.format] ?? 0, 'Usual for this kind of race (not all details are in yet)');
   const score = finalScore(t.total);
 
   // Strip: relays one block per leg; others one per shooting, plus the finish.
@@ -62,7 +63,8 @@ export function scoreBiathlon(f) {
   route.forEach((id, i) => { if (i && id !== route[i - 1]) blocks[i] += 3; });
   const finishPts = t.reasons.find(([, l]) => l.startsWith('Won by'))?.[0] ?? 0;
   blocks[blocks.length - 1] += 2 * finishPts + (f.lastShootingLeaderWon === false ? 3 : 0);
-  return { score, segments: heat(blocks), advice: biathlonAdvice(score, blocks, f), reasons: t.reasons, result: f.result, ...(f.limited ? { limited: true } : {}) };
+  // A quick score from a news article doesn't know where the action was: no strip (`noStrip`).
+  return { score, segments: f.noStrip ? [] : heat(blocks), advice: biathlonAdvice(score, blocks, f), reasons: t.reasons, result: f.result, ...(f.limited ? { limited: true } : {}) };
 }
 
 // Head-to-head races: skip quiet early shootings (or relay legs). The last

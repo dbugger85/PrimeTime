@@ -218,3 +218,10 @@ Biathlon results come from biathlon.com.ua since 2027-01-01, with German Wikiped
 Still to check:
 1. After Pokljuka (relays 2 January, sprints 3 January 2027): the scores, that biathlon.com.ua gets new results, and how fast (`state.biathlonSeen`).
 2. After the first days of Indian Wells (3–14 March 2027): whether VG offers full ATP matches afterwards. If not, decide what finished ATP matches should show. Also whether ATP needs the VG+ Sport subscription, and whether VG shows every match (its article doesn't say).
+
+## Later decisions (2027-01-02): quick biathlon scores
+
+- **Quick score from news articles** (the owner said yes): on the first race day biathlon.com.ua had an article with the top 6 long before its result page. The app now scores from the article, marked "limited info", and replaces it when the full result is out.
+- **No strip on a quick score**: the articles don't say where in the race things happened.
+- **A typical amount is added for what's unknown** (lead changes and so on), because quick scores were otherwise about 1 point too low, and over 2 in mass starts.
+- Found on the way: winter cards never got their "limited info" mark, not with German Wikipedia either, so such scores would never have been replaced. Fixed.

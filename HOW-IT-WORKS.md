@@ -100,6 +100,8 @@ Every race starts at 2. What adds points:
 
 Sometimes the data doesn't say who led during a race. Then only the finish and the shooting count, and the card says "limited info". Those scores are often a bit low.
 
+The first score after a biathlon race is often a quick one, from a short news article that comes minutes after the finish. It has the time gaps at the top, but not who led. So we add what those missing details usually give in that kind of race (from 0.5 points in a sprint to 2.2 in a mass start), and the card says "limited info" and has no strip. When the full result is out, usually later the same day, the real score replaces it, and that can be a point or two higher or lower.
+
 Races scored before January 2027 don't have the wider limits for individuals or the extra points for second and third place.
 
 ### Alpine skiing

@@ -377,3 +377,54 @@ test('German Wikipedia: the top 10, limited, and no tip that would need the lead
   assert.equal(deWiki.pageFor(titles, { season: '2526', code: 'CP03', place: 'Annecy–Le Grand-Bornand' }), titles[2]);
   assert.equal(deWiki.pageFor(titles, { season: '2627', code: 'CH__', place: 'Otepää' }), 'Biathlon-Weltmeisterschaften 2027');
 });
+
+// ---- The quick score, from a news article on biathlon.com.ua ---------------------------------
+
+import * as news from '../src/sources/biathlon-news.mjs';
+import { publishWinter } from '../src/publish.mjs';
+import { checkEvent } from './spoilers.test.mjs';
+const articles = fixture('biathlon-news');
+const RELAY = { cat: 'SM', discipline: 'RL', start: '2027-01-02T10:25:00.000Z', place: 'Pokljuka', code: 'CP04' };
+const MASS = { cat: 'SM', discipline: 'MS', start: '2026-12-13T13:45:00.000Z', place: 'Le Grand-Bornand', code: 'CP03' };
+
+test('news: the article for a race, by place, race type and gender', () => {
+  const id = (ref) => /comments\/(\d+)/.exec(news.articleFor(articles.index, ref) ?? '')?.[1] ?? null;
+  assert.equal(id(RELAY), '14784');
+  assert.equal(id(MASS), '14758');
+  assert.equal(id({ ...RELAY, cat: 'SW' }), null, 'the women\'s relay has no article yet');
+  assert.equal(id({ ...RELAY, place: 'Kontiolahti', cat: 'MX', discipline: 'SR' }), '14692', 'not the mixed relay');
+  assert.equal(id({ ...RELAY, place: 'Somewhere new' }), null);
+  assert.equal(news.codesOf('Обертілліах-2026. Результати мас-старту-60 у жінок'), null, 'an IBU Cup race');
+  assert.deepEqual(news.codesOf('Контіолахті-2026. Результати індивідуальної гонки у жінок'), { cat: 'SW', disc: 'IN' });
+  assert.equal(news.codesOf('ЧУ-2026. Результати жіночого та чоловічого спринтів'), null, 'both genders in one');
+});
+
+test('news: only a sensible result of the right race and day', () => {
+  const rows = news.rowsFromArticle(articles.relay, RELAY);
+  assert.deepEqual(rows.map((r) => r.behind), [0, 6.3, 17.9, 29.1, 139.3, 155.5]);
+  assert.deepEqual(news.rowsFromArticle(articles.ms, MASS).map((r) => [r.behind, r.shots]), [[0, [0, 0, 1, 0]], [2.5, [0, 0, 0, 0]], [12.5, [0, 0, 0, 0]]], 'the Ukrainians further down don\'t count');
+  assert.equal(news.rowsFromArticle(articles.noList, { ...MASS, discipline: 'PU', start: '2026-12-12T13:45:00.000Z' }), null, 'a story without a result list');
+  assert.equal(news.rowsFromArticle(articles.relay, { ...RELAY, start: '2027-01-02T13:10:00.000Z' }), null, 'published before the start');
+  assert.equal(news.rowsFromArticle(articles.relay, { ...RELAY, start: '2025-12-31T10:25:00.000Z' }), null, 'another year');
+  assert.equal(news.rowsFromArticle(articles.relay, { ...RELAY, cat: 'SW' }), null);
+  assert.equal(news.rowsFromArticle(articles.relay.replace('+17,9', '+1,9'), RELAY), null, 'gaps that shrink');
+  assert.equal(news.rowsFromArticle(articles.relay.replace('3. ', '4. '), RELAY), null, 'a place missing');
+});
+
+test('news: a quick score after two looks that agree, limited, without a strip or a spoiler', async () => {
+  const get = async (url) => (url.endsWith('/news.php') ? articles.index : /14784/.test(url) ? articles.relay : /14758/.test(url) ? articles.ms : '<h1>BOTN Johan-Olav Smoerdal</h1>');
+  const first = await news.look(RELAY, undefined, new Date('2027-01-02T12:00:00Z'), get);
+  assert.equal(first.facts, null);
+  const second = await news.look(RELAY, first.seen, new Date('2027-01-02T12:05:00Z'), get);
+  assert.match(second.facts.result, /^1\. Czechia, 2\. France \+6\.3 s, 3\. Norway \+17\.9 s$/);
+  assert.equal(second.seen.news, '2027-01-02T12:00:00.000Z');
+  assert.doesNotMatch(JSON.stringify(second.seen), /czech|чех|6\.3/i, 'nothing about the result in the state file');
+  const scored = scoreBiathlon(second.facts);
+  assert.deepEqual([scored.score, scored.limited, scored.segments, scored.advice], [4.4, true, [], { code: 'full' }]);
+  const race = { id: 'bt-BT2627SWRLCP04SMRL', comp: 'biathlon', name: "Men's 4x7.5 km relay", place: 'Pokljuka', country: 'SLO', series: 'World Cup', gender: 'men', start: RELAY.start };
+  const event = publishWinter(race, 'Biathlon', scored);
+  checkEvent(event);
+  assert.deepEqual([event.segments, event.limited], [[], true], 'marked, so the full result replaces it');
+  const ms = await news.look(MASS, (await news.look(MASS, undefined, new Date(MASS.start), get)).seen, new Date(MASS.start), get);
+  assert.match(ms.facts.result, /2\. Botn Johan-Olav Smoerdal \+2\.5 s \(0\+0\+0\+0\)/, 'names in our letters');
+});
