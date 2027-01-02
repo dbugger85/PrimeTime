@@ -511,7 +511,7 @@
   "13-2026",
   "339-2026"
  ],
- "lastFull": "2027-01-02T12:48:10.195Z",
+ "lastFull": "2027-01-02T15:40:41.207Z",
  "versions": {
   "football": "21.6ebfc205",
   "tennis": "9.c615cf94",
@@ -1635,10 +1635,6 @@
    "code": "relegation",
    "start": "2027-01-02T15:00Z"
   },
-  "fb-401878727": {
-   "code": "relegation",
-   "start": "2027-01-05T20:15Z"
-  },
   "fb-401884675": {
    "code": "relegation",
    "start": "2027-01-14T19:30Z"
@@ -1658,10 +1654,6 @@
   "fb-401878724": {
    "code": "relegation",
    "start": "2027-01-16T12:30Z"
-  },
-  "fb-401879167": {
-   "code": "relegation",
-   "start": "2027-01-16T15:00Z"
   },
   "fb-401878723": {
    "code": "title",
@@ -1750,6 +1742,18 @@
   "fb-401880572": {
    "code": "relegation",
    "start": "2027-01-16T15:00Z"
+  },
+  "fb-401879176": {
+   "code": "title",
+   "start": "2027-01-05T19:30Z"
+  },
+  "fb-401879170": {
+   "code": "relegation",
+   "start": "2027-01-07T20:00Z"
+  },
+  "fb-401878725": {
+   "code": "relegation",
+   "start": "2027-01-16T17:30Z"
   }
  },
  "calTeams": {
@@ -3869,8 +3873,8 @@
   "ppg": {
    "eng.1": {
     "Arsenal": 2.2777777777777777,
+    "Brighton & Hove Albion": 1.9473684210526316,
     "Manchester City": 1.9444444444444444,
-    "Brighton & Hove Albion": 1.8888888888888888,
     "Leeds United": 1.736842105263158,
     "Liverpool": 1.8333333333333333,
     "Brentford": 1.6111111111111112,
@@ -3882,8 +3886,8 @@
     "Tottenham Hotspur": 1.3333333333333333,
     "Nottingham Forest": 1.0555555555555556,
     "Everton": 1,
-    "Manchester United": 0.9444444444444444,
     "Sunderland": 0.9444444444444444,
+    "Manchester United": 0.8947368421052632,
     "Coventry City": 0.8888888888888888,
     "Fulham": 0.7222222222222222,
     "Crystal Palace": 0.7222222222222222,
@@ -3948,7 +3952,7 @@
    "esp.1": {
     "Barcelona": 2.8333333333333335,
     "Real Madrid": 2.388888888888889,
-    "Atlético Madrid": 2.111111111111111,
+    "Atlético Madrid": 2.1578947368421053,
     "Real Betis": 1.8235294117647058,
     "Sevilla": 1.7058823529411764,
     "Athletic Club": 1.588235294117647,
@@ -3956,7 +3960,7 @@
     "Real Sociedad": 1.3888888888888888,
     "Alavés": 1.411764705882353,
     "Espanyol": 1.2352941176470589,
-    "Rayo Vallecano": 1.2352941176470589,
+    "Rayo Vallecano": 1.1666666666666667,
     "Racing Santander": 1.2352941176470589,
     "Deportivo": 1.1176470588235294,
     "Osasuna": 1.1176470588235294,
@@ -3998,10 +4002,10 @@
     "Bologna": 1.5625,
     "Atalanta": 1.4375,
     "Napoli": 1.3125,
+    "Cagliari": 1.1764705882352942,
     "Torino": 1.1875,
     "Monza": 1.1875,
-    "Cagliari": 1.0625,
-    "Genoa": 1.0625,
+    "Genoa": 1,
     "Sassuolo": 0.9375,
     "Lecce": 0.8125,
     "Fiorentina": 0.75,
