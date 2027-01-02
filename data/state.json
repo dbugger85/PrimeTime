@@ -5373,5 +5373,14 @@
  "golfHeat": {},
  "xgRedo": [],
  "espnXg": 1,
- "biathlonSeen": {}
+ "biathlonSeen": {
+  "BT2627SWRLCP04SMRL": {
+   "start": "2027-01-02T10:25:00.000Z",
+   "listed": "2027-01-02T12:57:49.921Z",
+   "complete": "2027-01-02T12:57:49.921Z",
+   "mark": "c79e7f4764d9",
+   "news": "2027-01-02T12:57:49.921Z",
+   "newsMark": "eb165acbc818"
+  }
+ }
 }
