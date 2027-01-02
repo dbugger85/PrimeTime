@@ -5397,5 +5397,19 @@
    "mark": "ec1aa4ca1565",
    "scored": "2027-01-02T15:15:52.484Z"
   }
+ },
+ "tablesPending": {
+  "fb-401875042": {
+   "comp": "ita.1",
+   "teams": [
+    "Torino",
+    "Venezia"
+   ],
+   "played": [
+    16,
+    16
+   ],
+   "at": "2027-01-02T15:55:35.840Z"
+  }
  }
 }
